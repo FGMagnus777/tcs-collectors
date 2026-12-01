@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-01",
-     279.77
+     279.78
     ]
    ],
    "source": "DefiLlama",
@@ -944,11 +944,11 @@
     ],
     [
      "2026-11-25",
-     68.24
+     67.89
     ],
     [
      "2026-11-26",
-     68.5
+     68.14
     ],
     [
      "2026-11-27",
@@ -964,22 +964,22 @@
     ],
     [
      "2026-11-30",
-     67.91
+     67.95
     ],
     [
      "2026-12-01",
-     67.01
+     67.74
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 2099.3,
-   "change_24h": -0.68,
-   "btc_dominance": 57.7,
+   "market_cap_usd_b": 2110.0,
+   "change_24h": 0.58,
+   "btc_dominance": 57.9,
    "eth_dominance": 9.8,
-   "as_of": "2026-12-01T02:26:17+00:00",
+   "as_of": "2026-12-01T19:39:05+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,97 +1068,97 @@
     {
      "id": "thinkingmachines/Inkling-2-Mini",
      "task": "image-text-to-text",
-     "likes": 6960,
-     "downloads": 241735,
+     "likes": 7091,
+     "downloads": 264829,
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
     },
     {
      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
      "task": "text-generation",
-     "likes": 1011,
-     "downloads": 659285,
+     "likes": 1089,
+     "downloads": 793413,
      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+     "id": "baidu/Unlimited-SVG",
+     "task": "image-text-to-text",
+     "likes": 680,
+     "downloads": 206,
+     "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
      "id": "SulphurAI/Sulphur-3",
      "task": "",
-     "likes": 1579,
-     "downloads": 966925,
+     "likes": 1612,
+     "downloads": 1033077,
      "url": "https://huggingface.co/SulphurAI/Sulphur-3"
-    },
-    {
-     "id": "unsloth/Inkling-2-Mini-GGUF",
-     "task": "image-text-to-text",
-     "likes": 1823,
-     "downloads": 4246128,
-     "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
     },
     {
      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
      "task": "image-to-image",
-     "likes": 515,
-     "downloads": 2958,
+     "likes": 576,
+     "downloads": 4002,
      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
-    },
-    {
-     "id": "Lightricks/LTX-2.5",
-     "task": "image-to-video",
-     "likes": 14120,
-     "downloads": 3074880,
-     "url": "https://huggingface.co/Lightricks/LTX-2.5"
     },
     {
      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
      "task": "text-generation",
-     "likes": 488,
-     "downloads": 171591,
+     "likes": 517,
+     "downloads": 201798,
      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
+    },
+    {
+     "id": "Lightricks/LTX-2.5",
+     "task": "image-to-video",
+     "likes": 14224,
+     "downloads": 3075785,
+     "url": "https://huggingface.co/Lightricks/LTX-2.5"
+    },
+    {
+     "id": "Amazon-FMR/Ergo",
+     "task": "text-generation",
+     "likes": 266,
+     "downloads": 41,
+     "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    {
+     "id": "unsloth/Inkling-2-Mini-GGUF",
+     "task": "image-text-to-text",
+     "likes": 1865,
+     "downloads": 4564134,
+     "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+    },
+    {
+     "id": "ibm-granite/granite-docling-v2-2b",
+     "task": "image-text-to-text",
+     "likes": 239,
+     "downloads": 602,
+     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
     },
     {
      "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
      "task": "text-to-image",
-     "likes": 514,
-     "downloads": 2688,
+     "likes": 538,
+     "downloads": 3190,
      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
     },
     {
-     "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-     "task": "image-text-to-text",
-     "likes": 1215,
-     "downloads": 1626620,
-     "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
-    },
-    {
-     "id": "llamaindex/OCRia-nano-1",
-     "task": "image-to-text",
-     "likes": 506,
-     "downloads": 14857,
-     "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
-    },
-    {
-     "id": "baidu/ERNIE-5.5-Flash-Preview",
-     "task": "text-generation",
-     "likes": 508,
-     "downloads": 5959,
-     "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
-    },
-    {
-     "id": "sand-ai/MAGI-2-preview",
-     "task": "image-text-to-video",
-     "likes": 506,
-     "downloads": 0,
-     "url": "https://huggingface.co/sand-ai/MAGI-2-preview"
+     "id": "mistralai/Mistral-Multimodal-Embed-1B",
+     "task": "feature-extraction",
+     "likes": 204,
+     "downloads": 932,
+     "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
     }
    ],
    "source": "Hugging Face",
    "url": "https://huggingface.co/models?sort=trending"
   },
   "arxiv": {
-   "today": 513,
+   "today": 632,
    "history": [
     [
      "2026-12-01",
-     513
+     632
     ]
    ],
    "categories": "cs.AI, cs.LG, cs.CL",
@@ -1176,6 +1176,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-01T02:25:28+00:00",
- "generated_at": "2026-12-01T02:25:28+00:00"
+ "fetched_at": "2026-12-01T19:40:02+00:00",
+ "generated_at": "2026-12-01T19:40:02+00:00"
 }

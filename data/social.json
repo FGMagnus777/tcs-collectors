@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-01T02:25:28+00:00",
+ "generated_at": "2026-12-01T19:40:02+00:00",
  "window_hours": 24,
  "queries_ok": 54,
  "bluesky": {
   "elections": {
-   "bluesky24": 7549,
+   "bluesky24": 8611,
    "capped": false,
    "queries": [
     "election",
@@ -13,7 +13,7 @@
    "error": false
   },
   "democracy": {
-   "bluesky24": 2992,
+   "bluesky24": 3592,
    "capped": false,
    "queries": [
     "authoritarianism",
@@ -22,7 +22,7 @@
    "error": false
   },
   "eu-protests": {
-   "bluesky24": 28,
+   "bluesky24": 8,
    "capped": false,
    "queries": [
     "Europe protest",
@@ -31,7 +31,7 @@
    "error": false
   },
   "markets": {
-   "bluesky24": 2144,
+   "bluesky24": 2347,
    "capped": false,
    "queries": [
     "oil prices",
@@ -41,7 +41,7 @@
    "error": false
   },
   "brics": {
-   "bluesky24": 24,
+   "bluesky24": 28,
    "capped": false,
    "queries": [
     "BRICS"
@@ -49,7 +49,7 @@
    "error": false
   },
   "uae-2071": {
-   "bluesky24": 477,
+   "bluesky24": 467,
    "capped": false,
    "queries": [
     "UAE",
@@ -58,7 +58,7 @@
    "error": false
   },
   "terror-finance": {
-   "bluesky24": 660,
+   "bluesky24": 801,
    "capped": false,
    "queries": [
     "terrorism",
@@ -67,7 +67,7 @@
    "error": false
   },
   "israel-iran-gaza": {
-   "bluesky24": 12233,
+   "bluesky24": 14946,
    "capped": false,
    "queries": [
     "Gaza",
@@ -77,7 +77,7 @@
    "error": false
   },
   "middle-east": {
-   "bluesky24": 648,
+   "bluesky24": 1263,
    "capped": false,
    "queries": [
     "Lebanon",
@@ -87,7 +87,7 @@
    "error": false
   },
   "russia-ukraine": {
-   "bluesky24": 5657,
+   "bluesky24": 5701,
    "capped": false,
    "queries": [
     "Ukraine"
@@ -95,7 +95,7 @@
    "error": false
   },
   "us-russia": {
-   "bluesky24": 1234,
+   "bluesky24": 932,
    "capped": false,
    "queries": [
     "Trump Putin"
@@ -103,7 +103,7 @@
    "error": false
   },
   "religion-culture": {
-   "bluesky24": 1297,
+   "bluesky24": 1330,
    "capped": false,
    "queries": [
     "religion",
@@ -112,7 +112,7 @@
    "error": false
   },
   "sky-sacred": {
-   "bluesky24": 23,
+   "bluesky24": 31,
    "capped": false,
    "queries": [
     "Artemis moon",
@@ -121,7 +121,7 @@
    "error": false
   },
   "ai": {
-   "bluesky24": 2420,
+   "bluesky24": 2923,
    "capped": false,
    "queries": [
     "artificial intelligence",
@@ -132,7 +132,7 @@
    "error": false
   },
   "web3": {
-   "bluesky24": 4665,
+   "bluesky24": 4597,
    "capped": false,
    "queries": [
     "crypto",
@@ -142,7 +142,7 @@
    "error": false
   },
   "companions": {
-   "bluesky24": 104,
+   "bluesky24": 90,
    "capped": false,
    "queries": [
     "AI companion",
@@ -162,7 +162,7 @@
    "error": false
   },
   "text-test": {
-   "bluesky24": 414,
+   "bluesky24": 835,
    "capped": false,
    "queries": [
     "BAAJA permitting bill",
@@ -171,7 +171,7 @@
    "error": false
   },
   "haiti": {
-   "bluesky24": 28,
+   "bluesky24": 32,
    "capped": false,
    "queries": [
     "Haiti gangs",
@@ -181,7 +181,7 @@
    "error": false
   },
   "case-001": {
-   "bluesky24": 64,
+   "bluesky24": 44,
    "capped": false,
    "queries": [
     "Shawn Ryan",
@@ -191,7 +191,7 @@
    "error": false
   },
   "case-005": {
-   "bluesky24": 3,
+   "bluesky24": 5,
    "capped": false,
    "queries": [
     "Harrison Arkansas",
@@ -201,7 +201,7 @@
    "error": false
   },
   "case-006": {
-   "bluesky24": 20,
+   "bluesky24": 29,
    "capped": false,
    "queries": [
     "BAAJA tribal consultation",
@@ -210,7 +210,7 @@
    "error": false
   },
   "case-007": {
-   "bluesky24": 117,
+   "bluesky24": 133,
    "capped": false,
    "queries": [
     "Iowa lead azide",
@@ -221,1264 +221,1223 @@
  },
  "forum_threads": [
   {
-   "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-   "url": "https://news.ycombinator.com/item?id=50698903",
-   "score": 806,
-   "comments": 406,
-   "published": "2026-11-30T12:24:47+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 1,
-   "trackers": [
-    "ai"
-   ],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50698903",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Cryptanalytic result from Anthropic: paper title leaked",
-   "url": "https://news.ycombinator.com/item?id=50701252",
-   "score": 523,
-   "comments": 710,
-   "published": "2026-11-30T15:41:36+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 2,
-   "trackers": [
-    "ai"
-   ],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50701252",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-   "url": "https://news.ycombinator.com/item?id=50699217",
-   "score": 484,
-   "comments": 160,
-   "published": "2026-11-30T13:00:19+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 3,
-   "trackers": [
-    "ai"
-   ],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50699217",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Roc version 0.1.0, eight years in the making",
-   "url": "https://news.ycombinator.com/item?id=50698834",
-   "score": 441,
-   "comments": 115,
-   "published": "2026-11-30T12:15:41+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 4,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50698834",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
-   "url": "https://news.ycombinator.com/item?id=50704546",
-   "score": 417,
-   "comments": 146,
-   "published": "2026-11-30T19:15:22+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 5,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50704546",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "We Must Pace the Frontier, Part 2",
-   "url": "https://news.ycombinator.com/item?id=50699609",
-   "score": 373,
-   "comments": 771,
-   "published": "2026-11-30T13:35:52+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 6,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50699609",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "A 5090 has more transistors than existed on the planet in 1972",
-   "url": "https://news.ycombinator.com/item?id=50703799",
-   "score": 328,
-   "comments": 145,
-   "published": "2026-11-30T18:28:15+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 7,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50703799",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
    "url": "https://news.ycombinator.com/item?id=50707834",
-   "score": 325,
-   "comments": 212,
+   "score": 784,
+   "comments": 428,
    "published": "2026-11-30T22:55:32+00:00",
    "source": "Hacker News",
    "community": "front page",
-   "rank": 8,
+   "rank": 1,
    "trackers": [
     "ai",
     "web3"
    ],
    "provenance": {
     "source_url": "https://news.ycombinator.com/item?id=50707834",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-   "url": "https://news.ycombinator.com/item?id=50699391",
-   "score": 319,
-   "comments": 36,
-   "published": "2026-11-30T13:15:32+00:00",
+   "title": "Advent of Code 2026",
+   "url": "https://news.ycombinator.com/item?id=50714945",
+   "score": 731,
+   "comments": 323,
+   "published": "2026-12-01T13:47:57+00:00",
    "source": "Hacker News",
    "community": "front page",
-   "rank": 9,
+   "rank": 2,
    "trackers": [],
    "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50699391",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://news.ycombinator.com/item?id=50714945",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "CrowdGPT – A Collaboratively Trained AI",
-   "url": "https://news.ycombinator.com/item?id=50705136",
-   "score": 314,
-   "comments": 120,
-   "published": "2026-11-30T19:48:01+00:00",
+   "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+   "url": "https://news.ycombinator.com/item?id=50707866",
+   "score": 663,
+   "comments": 520,
+   "published": "2026-11-30T22:58:26+00:00",
    "source": "Hacker News",
    "community": "front page",
-   "rank": 10,
+   "rank": 3,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50707866",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Bob's Company",
+   "url": "https://news.ycombinator.com/item?id=50712373",
+   "score": 463,
+   "comments": 263,
+   "published": "2026-12-01T08:46:34+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 4,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50712373",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+   "url": "https://news.ycombinator.com/item?id=50714812",
+   "score": 360,
+   "comments": 157,
+   "published": "2026-12-01T13:36:15+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 5,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50714812",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Anthropic suspended us in the most critical time of the year",
+   "url": "https://news.ycombinator.com/item?id=50716345",
+   "score": 326,
+   "comments": 231,
+   "published": "2026-12-01T15:41:50+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 6,
    "trackers": [
     "ai"
    ],
    "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50705136",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Behringer shuts down its German development center after 37 Years",
-   "url": "https://news.ycombinator.com/item?id=50705876",
-   "score": 222,
-   "comments": 137,
-   "published": "2026-11-30T20:35:08+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 11,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50705876",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "A Visual Guide to Agent Harnesses",
-   "url": "https://news.ycombinator.com/item?id=50702171",
-   "score": 181,
-   "comments": 25,
-   "published": "2026-11-30T16:45:17+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 12,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50702171",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Best Buy will officially sell physical media in stores again",
-   "url": "https://news.ycombinator.com/item?id=50707866",
-   "score": 172,
-   "comments": 110,
-   "published": "2026-11-30T22:58:26+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 13,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50707866",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-   "url": "https://news.ycombinator.com/item?id=50707904",
-   "score": 172,
-   "comments": 70,
-   "published": "2026-11-30T23:00:42+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 14,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50707904",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "People must remain in control of the future",
-   "url": "https://news.ycombinator.com/item?id=50704063",
-   "score": 152,
-   "comments": 239,
-   "published": "2026-11-30T18:49:06+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 16,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50704063",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-   "url": "https://news.ycombinator.com/item?id=50701430",
-   "score": 142,
-   "comments": 56,
-   "published": "2026-11-30T15:52:05+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 17,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50701430",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Usb2shell: Root on Linux from a USB Plug-In",
-   "url": "https://news.ycombinator.com/item?id=50706614",
-   "score": 136,
-   "comments": 51,
-   "published": "2026-11-30T21:26:04+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 18,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50706614",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-   "url": "https://news.ycombinator.com/item?id=50704595",
-   "score": 102,
-   "comments": 40,
-   "published": "2026-11-30T19:18:14+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 19,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50704595",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
-   "url": "https://news.ycombinator.com/item?id=50703504",
-   "score": 91,
-   "comments": 20,
-   "published": "2026-11-30T18:08:05+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 20,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50703504",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "ItaliaCiv",
-   "url": "https://news.ycombinator.com/item?id=50707363",
-   "score": 68,
-   "comments": 7,
-   "published": "2026-11-30T22:18:48+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 21,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50707363",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Opus 5.5 is the most condescending model",
-   "url": "https://news.ycombinator.com/item?id=50707829",
-   "score": 63,
-   "comments": 69,
-   "published": "2026-11-30T22:54:47+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 22,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50707829",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-   "url": "https://news.ycombinator.com/item?id=50707490",
-   "score": 56,
-   "comments": 17,
-   "published": "2026-11-30T22:27:19+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 23,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50707490",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-   "url": "https://news.ycombinator.com/item?id=50708657",
-   "score": 53,
-   "comments": 14,
-   "published": "2026-12-01T00:01:11+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 24,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50708657",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Rail Cube in Prolog",
-   "url": "https://news.ycombinator.com/item?id=50686625",
-   "score": 31,
-   "comments": 0,
-   "published": "2026-11-29T10:33:13+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 26,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50686625",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
-   "url": "https://news.ycombinator.com/item?id=50708988",
-   "score": 14,
-   "comments": 1,
-   "published": "2026-12-01T00:27:51+00:00",
-   "source": "Hacker News",
-   "community": "front page",
-   "rank": 29,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50708988",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://news.ycombinator.com/item?id=50716345",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
    "url": "https://news.ycombinator.com/item?id=50709211",
-   "score": 10,
-   "comments": 4,
+   "score": 299,
+   "comments": 176,
    "published": "2026-12-01T00:50:51+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 7,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50709211",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Goals don't work. Rely on your values",
+   "url": "https://news.ycombinator.com/item?id=50713342",
+   "score": 298,
+   "comments": 123,
+   "published": "2026-12-01T11:00:09+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 8,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50713342",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+   "url": "https://news.ycombinator.com/item?id=50710269",
+   "score": 276,
+   "comments": 55,
+   "published": "2026-12-01T03:08:58+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 9,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50710269",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Cryptopocalypse",
+   "url": "https://news.ycombinator.com/item?id=50716305",
+   "score": 266,
+   "comments": 137,
+   "published": "2026-12-01T15:37:49+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 10,
+   "trackers": [
+    "web3"
+   ],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50716305",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "C++ Needs to Catch Up",
+   "url": "https://news.ycombinator.com/item?id=50712143",
+   "score": 234,
+   "comments": 245,
+   "published": "2026-12-01T08:18:00+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 11,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50712143",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+   "url": "https://news.ycombinator.com/item?id=50715275",
+   "score": 217,
+   "comments": 121,
+   "published": "2026-12-01T14:13:59+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 12,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50715275",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "url": "https://news.ycombinator.com/item?id=50717029",
+   "score": 206,
+   "comments": 89,
+   "published": "2026-12-01T16:27:59+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 13,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50717029",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Show HN: A GUI for polishing the text your coding agent writes",
+   "url": "https://news.ycombinator.com/item?id=50713581",
+   "score": 175,
+   "comments": 80,
+   "published": "2026-12-01T11:29:50+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 14,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50713581",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Ty 1.0: an extremely fast Python type checker and language server",
+   "url": "https://news.ycombinator.com/item?id=50717444",
+   "score": 169,
+   "comments": 29,
+   "published": "2026-12-01T16:55:20+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 15,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50717444",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Cause of FAA systems failure that grounded flights identified, contractor says",
+   "url": "https://news.ycombinator.com/item?id=50710127",
+   "score": 137,
+   "comments": 119,
+   "published": "2026-12-01T02:45:29+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 17,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50710127",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://news.ycombinator.com/item?id=50718402",
+   "score": 105,
+   "comments": 79,
+   "published": "2026-12-01T17:52:30+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 19,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50718402",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Backblaze Sending the Names of Files on B2 to an Ad Tracker – Again",
+   "url": "https://news.ycombinator.com/item?id=50717723",
+   "score": 93,
+   "comments": 17,
+   "published": "2026-12-01T17:14:13+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 20,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50717723",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Nuclear magnetic resonance on a single atom with a local probe",
+   "url": "https://news.ycombinator.com/item?id=50699056",
+   "score": 83,
+   "comments": 9,
+   "published": "2026-11-30T12:41:56+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 21,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50699056",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Baggins End",
+   "url": "https://news.ycombinator.com/item?id=50713737",
+   "score": 71,
+   "comments": 34,
+   "published": "2026-12-01T11:48:09+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 23,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50713737",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://news.ycombinator.com/item?id=50717614",
+   "score": 65,
+   "comments": 9,
+   "published": "2026-12-01T17:06:27+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 24,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50717614",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+   "url": "https://news.ycombinator.com/item?id=50715415",
+   "score": 37,
+   "comments": 9,
+   "published": "2026-12-01T14:24:52+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 25,
+   "trackers": [
+    "ai"
+   ],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50715415",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Michael Caine has died",
+   "url": "https://news.ycombinator.com/item?id=50717648",
+   "score": 27,
+   "comments": 65,
+   "published": "2026-12-01T17:09:12+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 26,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50717648",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Return to the Boston Area After 50+ Years: What can we learn from VLDB 1975?",
+   "url": "https://news.ycombinator.com/item?id=50696271",
+   "score": 12,
+   "comments": 3,
+   "published": "2026-11-30T06:04:15+00:00",
+   "source": "Hacker News",
+   "community": "front page",
+   "rank": 28,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://news.ycombinator.com/item?id=50696271",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "ATProto's private data protocol is now in beta",
+   "url": "https://news.ycombinator.com/item?id=50719485",
+   "score": 10,
+   "comments": 0,
+   "published": "2026-12-01T19:07:37+00:00",
    "source": "Hacker News",
    "community": "front page",
    "rank": 30,
    "trackers": [],
    "provenance": {
-    "source_url": "https://news.ycombinator.com/item?id=50709211",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://news.ycombinator.com/item?id=50719485",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "The Big List of Slop",
+   "url": "https://lobste.rs/s/5kmyma/big_list_slop",
+   "score": 47,
+   "comments": 9,
+   "published": "2026-12-01T15:42:22+00:00",
+   "source": "Lobsters",
+   "community": "hottest",
+   "rank": 1,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lobste.rs/s/5kmyma/big_list_slop",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "“…and the proof is checked in Lean”",
+   "url": "https://lobste.rs/s/bmrool/proof_is_checked_lean",
+   "score": 44,
+   "comments": 8,
+   "published": "2026-12-01T12:26:10+00:00",
+   "source": "Lobsters",
+   "community": "hottest",
+   "rank": 2,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lobste.rs/s/bmrool/proof_is_checked_lean",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "ty 1.0: an extremely fast Python type checker and language server",
+   "url": "https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker",
+   "score": 25,
+   "comments": 2,
+   "published": "2026-12-01T17:11:20+00:00",
+   "source": "Lobsters",
+   "community": "hottest",
+   "rank": 3,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "Roc version 0.1.0, eight years in the making",
    "url": "https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making",
-   "score": 130,
-   "comments": 38,
+   "score": 174,
+   "comments": 50,
    "published": "2026-11-30T12:52:37+00:00",
    "source": "Lobsters",
    "community": "hottest",
-   "rank": 1,
+   "rank": 4,
    "trackers": [],
    "provenance": {
     "source_url": "https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "Advent of Code 2026",
-   "url": "https://lobste.rs/s/ckfcg1/advent_code_2026",
-   "score": 76,
-   "comments": 26,
-   "published": "2026-11-30T10:16:45+00:00",
+   "title": "age and post-quantum cryptography",
+   "url": "https://lobste.rs/s/r3jksp/age_post_quantum_cryptography",
+   "score": 27,
+   "comments": 0,
+   "published": "2026-12-01T14:56:05+00:00",
    "source": "Lobsters",
    "community": "hottest",
-   "rank": 2,
+   "rank": 5,
+   "trackers": [
+    "web3"
+   ],
+   "provenance": {
+    "source_url": "https://lobste.rs/s/r3jksp/age_post_quantum_cryptography",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Trace a recursive DNS lookup in your browser",
+   "url": "https://lobste.rs/s/owumrh/trace_recursive_dns_lookup_your_browser",
+   "score": 12,
+   "comments": 0,
+   "published": "2026-12-01T11:56:10+00:00",
+   "source": "Lobsters",
+   "community": "hottest",
+   "rank": 6,
    "trackers": [],
    "provenance": {
-    "source_url": "https://lobste.rs/s/ckfcg1/advent_code_2026",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lobste.rs/s/owumrh/trace_recursive_dns_lookup_your_browser",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "Now It Can Be Told",
    "url": "https://lobste.rs/s/jm6vtf/now_it_can_be_told",
-   "score": 23,
-   "comments": 15,
+   "score": 50,
+   "comments": 50,
    "published": "2026-11-30T20:51:01+00:00",
    "source": "Lobsters",
    "community": "hottest",
-   "rank": 3,
+   "rank": 7,
    "trackers": [],
    "provenance": {
     "source_url": "https://lobste.rs/s/jm6vtf/now_it_can_be_told",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Advent of Code 2026",
+   "url": "https://lobste.rs/s/ckfcg1/advent_code_2026",
+   "score": 103,
+   "comments": 37,
+   "published": "2026-11-30T10:16:45+00:00",
+   "source": "Lobsters",
+   "community": "hottest",
+   "rank": 8,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lobste.rs/s/ckfcg1/advent_code_2026",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "A Better UTF-8 Automaton",
    "url": "https://lobste.rs/s/mcodii/better_utf_8_automaton",
-   "score": 35,
-   "comments": 3,
+   "score": 69,
+   "comments": 4,
    "published": "2026-11-30T16:55:17+00:00",
    "source": "Lobsters",
    "community": "hottest",
-   "rank": 4,
+   "rank": 9,
    "trackers": [],
    "provenance": {
     "source_url": "https://lobste.rs/s/mcodii/better_utf_8_automaton",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free",
    "url": "https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer",
-   "score": 34,
-   "comments": 0,
+   "score": 59,
+   "comments": 4,
    "published": "2026-11-30T16:40:55+00:00",
-   "source": "Lobsters",
-   "community": "hottest",
-   "rank": 5,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Why I can't sell you a €1 email inbox",
-   "url": "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox",
-   "score": 132,
-   "comments": 28,
-   "published": "2026-11-29T20:18:12+00:00",
-   "source": "Lobsters",
-   "community": "hottest",
-   "rank": 6,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Post-quantum cryptography is breaking government censors",
-   "url": "https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking",
-   "score": 139,
-   "comments": 8,
-   "published": "2026-11-29T17:12:33+00:00",
-   "source": "Lobsters",
-   "community": "hottest",
-   "rank": 7,
-   "trackers": [
-    "web3"
-   ],
-   "provenance": {
-    "source_url": "https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-   "url": "https://lobste.rs/s/5tvkbt/uncovering_hidden_tcp_throttling_linux",
-   "score": 21,
-   "comments": 2,
-   "published": "2026-11-30T15:52:24+00:00",
-   "source": "Lobsters",
-   "community": "hottest",
-   "rank": 8,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lobste.rs/s/5tvkbt/uncovering_hidden_tcp_throttling_linux",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "“This message has been on the screen for almost two hours now.”",
-   "url": "https://lobste.rs/s/thxyni/this_message_has_been_on_screen_for_almost",
-   "score": 60,
-   "comments": 13,
-   "published": "2026-11-30T03:38:45+00:00",
-   "source": "Lobsters",
-   "community": "hottest",
-   "rank": 9,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lobste.rs/s/thxyni/this_message_has_been_on_screen_for_almost",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "My website is now its own social media account",
-   "url": "https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media",
-   "score": 20,
-   "comments": 8,
-   "published": "2026-11-30T11:25:14+00:00",
    "source": "Lobsters",
    "community": "hottest",
    "rank": 10,
    "trackers": [],
    "provenance": {
-    "source_url": "https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "You can use Touch ID for sudo",
-   "url": "https://lobste.rs/s/xsci5l/you_can_use_touch_id_for_sudo",
-   "score": 15,
-   "comments": 8,
-   "published": "2026-11-30T09:30:27+00:00",
+   "title": "AI Agents Shouldn't Have Permanent Database Credentials",
+   "url": "https://lobste.rs/s/acswjw/ai_agents_shouldn_t_have_permanent",
+   "score": 2,
+   "comments": 0,
+   "published": "2026-12-01T16:56:12+00:00",
    "source": "Lobsters",
    "community": "hottest",
    "rank": 11,
-   "trackers": [],
+   "trackers": [
+    "ai"
+   ],
    "provenance": {
-    "source_url": "https://lobste.rs/s/xsci5l/you_can_use_touch_id_for_sudo",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lobste.rs/s/acswjw/ai_agents_shouldn_t_have_permanent",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "The Math Behind Counter-Strike Surfing",
-   "url": "https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing",
-   "score": 26,
+   "title": "Killed any mutants lately?",
+   "url": "https://lobste.rs/s/t9cnft/killed_any_mutants_lately",
+   "score": 2,
    "comments": 0,
-   "published": "2026-11-30T13:58:44+00:00",
+   "published": "2026-12-01T16:41:19+00:00",
    "source": "Lobsters",
    "community": "hottest",
    "rank": 12,
    "trackers": [],
    "provenance": {
-    "source_url": "https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
-   "url": "https://lobste.rs/s/zoulel/initial_assessment_anthropic_s_findings",
-   "score": 4,
-   "comments": 4,
-   "published": "2026-11-30T23:04:07+00:00",
-   "source": "Lobsters",
-   "community": "hottest",
-   "rank": 13,
-   "trackers": [
-    "ai",
-    "web3"
-   ],
-   "provenance": {
-    "source_url": "https://lobste.rs/s/zoulel/initial_assessment_anthropic_s_findings",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Would you reconsider your Tufte CSS sidenotes?",
-   "url": "https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css",
-   "score": 51,
-   "comments": 13,
-   "published": "2026-11-29T16:39:03+00:00",
-   "source": "Lobsters",
-   "community": "hottest",
-   "rank": 14,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lobste.rs/s/t9cnft/killed_any_mutants_lately",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "Advent of Proof 2026 Edition",
    "url": "https://lobste.rs/s/k2tzvi/advent_proof_2026_edition",
-   "score": 6,
-   "comments": 0,
+   "score": 17,
+   "comments": 7,
    "published": "2026-11-30T22:07:15+00:00",
+   "source": "Lobsters",
+   "community": "hottest",
+   "rank": 13,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lobste.rs/s/k2tzvi/advent_proof_2026_edition",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "A design for a mechanical computer",
+   "url": "https://lobste.rs/s/uxlier/design_for_mechanical_computer",
+   "score": 5,
+   "comments": 0,
+   "published": "2026-12-01T14:34:46+00:00",
+   "source": "Lobsters",
+   "community": "hottest",
+   "rank": 14,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lobste.rs/s/uxlier/design_for_mechanical_computer",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+   "url": "https://lobste.rs/s/5tvkbt/uncovering_hidden_tcp_throttling_linux",
+   "score": 43,
+   "comments": 2,
+   "published": "2026-11-30T15:52:24+00:00",
    "source": "Lobsters",
    "community": "hottest",
    "rank": 15,
    "trackers": [],
    "provenance": {
-    "source_url": "https://lobste.rs/s/k2tzvi/advent_proof_2026_edition",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lobste.rs/s/5tvkbt/uncovering_hidden_tcp_throttling_linux",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "What are you doing this week?",
-   "url": "https://lobste.rs/s/pupf4s/what_are_you_doing_this_week",
-   "score": 12,
-   "comments": 20,
-   "published": "2026-11-30T09:50:46+00:00",
+   "title": "DuckDB Scales: DuckDB for the Long-Tail of Workloads",
+   "url": "https://lobste.rs/s/aqpucu/duckdb_scales_duckdb_for_long_tail",
+   "score": 1,
+   "comments": 1,
+   "published": "2026-12-01T17:50:44+00:00",
    "source": "Lobsters",
    "community": "hottest",
    "rank": 16,
    "trackers": [],
    "provenance": {
-    "source_url": "https://lobste.rs/s/pupf4s/what_are_you_doing_this_week",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lobste.rs/s/aqpucu/duckdb_scales_duckdb_for_long_tail",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "An O(N) implicit representation for the Koch Snowflake",
-   "url": "https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch",
-   "score": 16,
-   "comments": 1,
-   "published": "2026-11-30T12:18:39+00:00",
+   "title": "Advent of CVE - 24 daily security puzzles on a 100% static site",
+   "url": "https://lobste.rs/s/zlooiq/advent_cve_24_daily_security_puzzles_on",
+   "score": 3,
+   "comments": 0,
+   "published": "2026-12-01T09:14:30+00:00",
    "source": "Lobsters",
    "community": "hottest",
    "rank": 17,
    "trackers": [],
    "provenance": {
-    "source_url": "https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lobste.rs/s/zlooiq/advent_cve_24_daily_security_puzzles_on",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "The Math Behind Counter-Strike Surfing",
+   "url": "https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing",
+   "score": 47,
+   "comments": 3,
+   "published": "2026-11-30T13:58:44+00:00",
+   "source": "Lobsters",
+   "community": "hottest",
+   "rank": 18,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Why I can't sell you a €1 email inbox",
+   "url": "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox",
+   "score": 143,
+   "comments": 30,
+   "published": "2026-11-29T20:18:12+00:00",
+   "source": "Lobsters",
+   "community": "hottest",
+   "rank": 19,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "You can use Touch ID for sudo",
+   "url": "https://lobste.rs/s/xsci5l/you_can_use_touch_id_for_sudo",
+   "score": 22,
+   "comments": 11,
+   "published": "2026-11-30T09:30:27+00:00",
+   "source": "Lobsters",
+   "community": "hottest",
+   "rank": 20,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lobste.rs/s/xsci5l/you_can_use_touch_id_for_sudo",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "“This message has been on the screen for almost two hours now.”",
+   "url": "https://lobste.rs/s/thxyni/this_message_has_been_on_screen_for_almost",
+   "score": 75,
+   "comments": 14,
+   "published": "2026-11-30T03:38:45+00:00",
+   "source": "Lobsters",
+   "community": "hottest",
+   "rank": 21,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lobste.rs/s/thxyni/this_message_has_been_on_screen_for_almost",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "My website is now its own social media account",
+   "url": "https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media",
+   "score": 23,
+   "comments": 11,
+   "published": "2026-11-30T11:25:14+00:00",
+   "source": "Lobsters",
+   "community": "hottest",
+   "rank": 22,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "usb2shell: Root on Linux from a USB Plug-In",
    "url": "https://lobste.rs/s/mwpze1/usb2shell_root_on_linux_from_usb_plug",
-   "score": 8,
-   "comments": 1,
+   "score": 11,
+   "comments": 6,
    "published": "2026-11-30T17:34:10+00:00",
-   "source": "Lobsters",
-   "community": "hottest",
-   "rank": 18,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lobste.rs/s/mwpze1/usb2shell_root_on_linux_from_usb_plug",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "How Immutable is Your Immutable Root of Trust?",
-   "url": "https://lobste.rs/s/f3putv/how_immutable_is_your_immutable_root",
-   "score": 3,
-   "comments": 1,
-   "published": "2026-11-30T17:21:22+00:00",
-   "source": "Lobsters",
-   "community": "hottest",
-   "rank": 19,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lobste.rs/s/f3putv/how_immutable_is_your_immutable_root",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "What formal verification is in reality",
-   "url": "https://lobste.rs/s/lmslep/what_formal_verification_is_reality",
-   "score": 6,
-   "comments": 9,
-   "published": "2026-11-30T14:32:23+00:00",
-   "source": "Lobsters",
-   "community": "hottest",
-   "rank": 20,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lobste.rs/s/lmslep/what_formal_verification_is_reality",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Gram 3.6.1 released",
-   "url": "https://lobste.rs/s/6eokxr/gram_3_6_1_released",
-   "score": 45,
-   "comments": 5,
-   "published": "2026-11-29T23:39:30+00:00",
-   "source": "Lobsters",
-   "community": "hottest",
-   "rank": 21,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lobste.rs/s/6eokxr/gram_3_6_1_released",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "I ported my Vulkan game engine to macOS in one day",
-   "url": "https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one",
-   "score": 28,
-   "comments": 10,
-   "published": "2026-11-29T22:36:51+00:00",
-   "source": "Lobsters",
-   "community": "hottest",
-   "rank": 22,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Let me Give You Worms ·",
-   "url": "https://lobste.rs/s/1omqhv/let_me_give_you_worms",
-   "score": 4,
-   "comments": 1,
-   "published": "2026-11-30T14:27:32+00:00",
-   "source": "Lobsters",
-   "community": "hottest",
-   "rank": 23,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lobste.rs/s/1omqhv/let_me_give_you_worms",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "A decades-old bug in Knuth's long division",
-   "url": "https://lobste.rs/s/jdzzdn/decades_old_bug_knuth_s_long_division",
-   "score": 45,
-   "comments": 1,
-   "published": "2026-11-29T18:48:55+00:00",
    "source": "Lobsters",
    "community": "hottest",
    "rank": 24,
    "trackers": [],
    "provenance": {
-    "source_url": "https://lobste.rs/s/jdzzdn/decades_old_bug_knuth_s_long_division",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lobste.rs/s/mwpze1/usb2shell_root_on_linux_from_usb_plug",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "A Visual Guide to Agent Harnesses",
-   "url": "https://lobste.rs/s/3pbdks/visual_guide_agent_harnesses",
+   "title": "The Microcontrôland project",
+   "url": "https://lobste.rs/s/ewbkdu/microcontroland_project",
    "score": 1,
    "comments": 0,
-   "published": "2026-12-01T00:09:01+00:00",
+   "published": "2026-12-01T15:15:00+00:00",
    "source": "Lobsters",
    "community": "hottest",
    "rank": 25,
    "trackers": [],
    "provenance": {
-    "source_url": "https://lobste.rs/s/3pbdks/visual_guide_agent_harnesses",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lobste.rs/s/ewbkdu/microcontroland_project",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "An Alarming Spike in Ectopic Pregnancy Deaths Was Hiding in Plain Sight in a Federal Dataset",
-   "url": "https://lemmy.world/post/55021804",
-   "score": 276,
-   "comments": 14,
-   "published": "2026-11-30T04:26:57+00:00",
+   "title": "Home security video shows North Carolina officer pulling woman from her doorway after she says she flashed headlights to warn drivers about police",
+   "url": "https://lemmy.world/post/55072690",
+   "score": 217,
+   "comments": 16,
+   "published": "2026-12-01T12:12:01+00:00",
    "source": "Lemmy",
    "community": "news@lemmy.world",
    "rank": 1,
    "trackers": [],
    "provenance": {
-    "source_url": "https://lemmy.world/post/55021804",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.world/post/55072690",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "ACLU Sues Over Secretive Trump Administration Effort to ‘Unmask’ Online ICE Critics  - “The First Amendment guarantees our right to criticize the government, including anonymously.”",
-   "url": "https://infosec.pub/post/55570013",
-   "score": 212,
-   "comments": 13,
-   "published": "2026-11-30T16:46:50+00:00",
+   "title": "Investigation Finds That Graves Are Filling With African Children After Elon Musk’s USAID Cuts: \"I will take him to where the graves are, for this is the impact of his cuts.\"",
+   "url": "https://lemmy.world/post/55062813",
+   "score": 215,
+   "comments": 23,
+   "published": "2026-12-01T05:14:19+00:00",
    "source": "Lemmy",
    "community": "news@lemmy.world",
    "rank": 2,
    "trackers": [],
    "provenance": {
-    "source_url": "https://infosec.pub/post/55570013",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Two 12-year-old boys accused of trying to set homeless woman on fire while 9-year-old served as lookout",
-   "url": "https://lemmy.world/post/55047261",
-   "score": 160,
-   "comments": 29,
-   "published": "2026-11-30T19:15:04+00:00",
-   "source": "Lemmy",
-   "community": "news@lemmy.world",
-   "rank": 3,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.world/post/55047261",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "ICE agent dragged man from California grocery store like ‘a dog’, witness says",
-   "url": "https://lemmy.world/post/55040292",
-   "score": 153,
-   "comments": 15,
-   "published": "2026-11-30T16:14:33+00:00",
-   "source": "Lemmy",
-   "community": "news@lemmy.world",
-   "rank": 4,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.world/post/55040292",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Spain’s right triumphs, cheering Trump and sending shock waves across Europe",
-   "url": "https://lemmy.world/post/55035640",
-   "score": 129,
-   "comments": 48,
-   "published": "2026-11-30T14:15:22+00:00",
-   "source": "Lemmy",
-   "community": "news@lemmy.world",
-   "rank": 5,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.world/post/55035640",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
-   "url": "https://lemmy.world/post/55032564",
-   "score": 127,
-   "comments": 28,
-   "published": "2026-11-30T13:04:12+00:00",
-   "source": "Lemmy",
-   "community": "news@lemmy.world",
-   "rank": 6,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.world/post/55032564",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.world/post/55062813",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "Somali Uber Driver Dies After Minnesota Attack That Came as Trump Fomented Hate",
    "url": "https://lemmy.ca/post/74600263",
-   "score": 122,
+   "score": 185,
    "comments": 6,
    "published": "2026-11-30T20:42:19+00:00",
    "source": "Lemmy",
    "community": "news@lemmy.world",
-   "rank": 7,
+   "rank": 3,
    "trackers": [],
    "provenance": {
     "source_url": "https://lemmy.ca/post/74600263",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Musk’s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-   "url": "https://lemmy.world/post/55029370",
-   "score": 110,
-   "comments": 8,
-   "published": "2026-11-30T11:06:33+00:00",
-   "source": "Lemmy",
-   "community": "news@lemmy.world",
-   "rank": 8,
-   "trackers": [
-    "israel-iran-gaza",
-    "sky-sacred"
-   ],
-   "provenance": {
-    "source_url": "https://lemmy.world/post/55029370",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C.",
-   "url": "https://pawb.social/post/53484774",
-   "score": 103,
-   "comments": 7,
-   "published": "2026-11-30T03:57:48+00:00",
-   "source": "Lemmy",
-   "community": "news@lemmy.world",
-   "rank": 9,
-   "trackers": [
-    "ai"
-   ],
-   "provenance": {
-    "source_url": "https://pawb.social/post/53484774",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "China: State-imposed forced labour of Uyghurs and other Turkic and Muslim-majority peoples constitutes a crime against humanity, and businesses risk contributing to the crime, report says",
-   "url": "https://lemmy.sdf.org/post/62540621",
-   "score": 89,
-   "comments": 11,
-   "published": "2026-11-30T07:39:28+00:00",
-   "source": "Lemmy",
-   "community": "news@lemmy.world",
-   "rank": 10,
-   "trackers": [
-    "religion-culture"
-   ],
-   "provenance": {
-    "source_url": "https://lemmy.sdf.org/post/62540621",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "The ICE Agent [Gregory Morgan Jr.'s] Reckoning - After an ICE agent’s arrest, I did a deep dive into his background. I started to understand what we’re really dealing with.",
    "url": "https://infosec.pub/post/55576617",
-   "score": 80,
-   "comments": 5,
+   "score": 149,
+   "comments": 13,
    "published": "2026-11-30T19:49:55+00:00",
    "source": "Lemmy",
    "community": "news@lemmy.world",
-   "rank": 11,
+   "rank": 4,
    "trackers": [],
    "provenance": {
     "source_url": "https://infosec.pub/post/55576617",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
-   "url": "https://lemmy.world/post/55042249",
-   "score": 67,
-   "comments": 3,
-   "published": "2026-11-30T16:50:23+00:00",
+   "title": "ICE seized thousands of people in Minnesota. Then many vanished from the U.S.",
+   "url": "https://lemmy.world/post/55073990",
+   "score": 135,
+   "comments": 10,
+   "published": "2026-12-01T13:03:17+00:00",
    "source": "Lemmy",
    "community": "news@lemmy.world",
-   "rank": 12,
+   "rank": 5,
    "trackers": [],
    "provenance": {
-    "source_url": "https://lemmy.world/post/55042249",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.world/post/55073990",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Michael Caine, icon of British cinema, dies aged 93",
+   "url": "https://startrek.website/post/47499274",
+   "score": 118,
+   "comments": 12,
+   "published": "2026-12-01T18:07:12+00:00",
+   "source": "Lemmy",
+   "community": "news@lemmy.world",
+   "rank": 6,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://startrek.website/post/47499274",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "North Carolina police investigated after video shows woman dragged from home",
    "url": "https://lemmy.world/post/55050763",
-   "score": 61,
-   "comments": 5,
+   "score": 117,
+   "comments": 13,
    "published": "2026-11-30T20:32:40+00:00",
    "source": "Lemmy",
    "community": "news@lemmy.world",
-   "rank": 13,
+   "rank": 7,
    "trackers": [],
    "provenance": {
     "source_url": "https://lemmy.world/post/55050763",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Spain’s far-right party Vox refuses to enter coalition without mass deportations",
+   "url": "https://lemmy.world/post/55069291",
+   "score": 115,
+   "comments": 28,
+   "published": "2026-12-01T09:47:45+00:00",
+   "source": "Lemmy",
+   "community": "news@lemmy.world",
+   "rank": 8,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lemmy.world/post/55069291",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "US judge rules pro-Palestinian scholar Badar Khan Suri can be deported",
    "url": "https://lemmy.world/post/55051817",
-   "score": 57,
-   "comments": 10,
+   "score": 107,
+   "comments": 19,
    "published": "2026-11-30T21:05:49+00:00",
+   "source": "Lemmy",
+   "community": "news@lemmy.world",
+   "rank": 9,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lemmy.world/post/55051817",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+   "url": "https://lemmy.world/post/55073741",
+   "score": 104,
+   "comments": 9,
+   "published": "2026-12-01T12:57:13+00:00",
+   "source": "Lemmy",
+   "community": "news@lemmy.world",
+   "rank": 10,
+   "trackers": [
+    "web3"
+   ],
+   "provenance": {
+    "source_url": "https://lemmy.world/post/55073741",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Mamdani launches a promised crackdown on police violence",
+   "url": "https://lemmy.world/post/55077189",
+   "score": 92,
+   "comments": 3,
+   "published": "2026-12-01T14:27:57+00:00",
+   "source": "Lemmy",
+   "community": "news@lemmy.world",
+   "rank": 11,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lemmy.world/post/55077189",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+   "url": "https://lemmy.world/post/55085308",
+   "score": 73,
+   "comments": 7,
+   "published": "2026-12-01T17:51:56+00:00",
+   "source": "Lemmy",
+   "community": "news@lemmy.world",
+   "rank": 12,
+   "trackers": [
+    "israel-iran-gaza",
+    "middle-east"
+   ],
+   "provenance": {
+    "source_url": "https://lemmy.world/post/55085308",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Canadian police arrest 88 individuals after raiding a Marxist event for Palestine solidarity group in Toronto",
+   "url": "https://sh.itjust.works/post/70776527",
+   "score": 61,
+   "comments": 2,
+   "published": "2026-12-01T18:29:37+00:00",
+   "source": "Lemmy",
+   "community": "news@lemmy.world",
+   "rank": 13,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://sh.itjust.works/post/70776527",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Jensen Huang faces questioning by House leaders over affair with alleged Chinese spy",
+   "url": "https://lemmy.world/post/55073085",
+   "score": 57,
+   "comments": 3,
+   "published": "2026-12-01T12:24:05+00:00",
    "source": "Lemmy",
    "community": "news@lemmy.world",
    "rank": 14,
    "trackers": [],
    "provenance": {
-    "source_url": "https://lemmy.world/post/55051817",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.world/post/55073085",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "Anthropic to announce it has cracked advanced data protection encryption",
-   "url": "https://lemmy.world/post/55045643",
-   "score": 43,
-   "comments": 33,
-   "published": "2026-11-30T18:36:23+00:00",
+   "title": "The U.S. Forest Service Just Published Three Documents Detailing Supposed Sightings of Bigfoot Over 62 Years. What's Behind the Release?",
+   "url": "https://lemmy.zip/post/75978619",
+   "score": 46,
+   "comments": 13,
+   "published": "2026-12-01T09:27:31+00:00",
    "source": "Lemmy",
    "community": "news@lemmy.world",
    "rank": 15,
-   "trackers": [
-    "ai"
-   ],
-   "provenance": {
-    "source_url": "https://lemmy.world/post/55045643",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
-   "url": "https://lemmy.zip/post/75932539",
-   "score": 554,
-   "comments": 109,
-   "published": "2026-11-30T14:49:01+00:00",
-   "source": "Lemmy",
-   "community": "technology@lemmy.world",
-   "rank": 1,
-   "trackers": [
-    "markets"
-   ],
-   "provenance": {
-    "source_url": "https://lemmy.zip/post/75932539",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-   "url": "https://lemmy.dbzer0.com/post/79146979",
-   "score": 303,
-   "comments": 77,
-   "published": "2026-11-30T02:38:37+00:00",
-   "source": "Lemmy",
-   "community": "technology@lemmy.world",
-   "rank": 2,
-   "trackers": [
-    "ai"
-   ],
-   "provenance": {
-    "source_url": "https://lemmy.dbzer0.com/post/79146979",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
-   "url": "https://lemmy.world/post/55032522",
-   "score": 293,
-   "comments": 66,
-   "published": "2026-11-30T13:03:50+00:00",
-   "source": "Lemmy",
-   "community": "technology@lemmy.world",
-   "rank": 3,
-   "trackers": [
-    "ai"
-   ],
-   "provenance": {
-    "source_url": "https://lemmy.world/post/55032522",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Government Malware Was Just Sitting on the Apple App Store for Months",
-   "url": "https://pawb.social/post/53507885",
-   "score": 165,
-   "comments": 13,
-   "published": "2026-11-30T18:34:07+00:00",
-   "source": "Lemmy",
-   "community": "technology@lemmy.world",
-   "rank": 4,
    "trackers": [],
    "provenance": {
-    "source_url": "https://pawb.social/post/53507885",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.zip/post/75978619",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "Man who stole Meta glasses accidentally recorded himself with them, Canadian police say",
    "url": "https://programming.dev/post/60139642",
-   "score": 82,
-   "comments": 8,
+   "score": 142,
+   "comments": 14,
    "published": "2026-11-30T19:50:06+00:00",
    "source": "Lemmy",
    "community": "technology@lemmy.world",
-   "rank": 5,
+   "rank": 1,
    "trackers": [],
    "provenance": {
     "source_url": "https://programming.dev/post/60139642",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "Post-quantum cryptography is breaking government censors - Xetera",
-   "url": "https://feditown.com/post/3869805",
-   "score": 53,
-   "comments": 2,
-   "published": "2026-11-30T08:06:45+00:00",
+   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+   "url": "https://lemmy.world/post/55057084",
+   "score": 106,
+   "comments": 19,
+   "published": "2026-12-01T00:14:54+00:00",
    "source": "Lemmy",
    "community": "technology@lemmy.world",
-   "rank": 6,
-   "trackers": [
-    "web3"
-   ],
+   "rank": 2,
+   "trackers": [],
    "provenance": {
-    "source_url": "https://feditown.com/post/3869805",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.world/post/55057084",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
    "url": "https://feddit.online/c/technology@lemmy.world/p/2153317/the-us-lock-of-the-web-let-s-talk-about-let-s-encrypt",
-   "score": 50,
-   "comments": 4,
+   "score": 91,
+   "comments": 6,
    "published": "2026-11-30T20:52:07+00:00",
    "source": "Lemmy",
    "community": "technology@lemmy.world",
-   "rank": 7,
+   "rank": 3,
    "trackers": [],
    "provenance": {
     "source_url": "https://feddit.online/c/technology@lemmy.world/p/2153317/the-us-lock-of-the-web-let-s-talk-about-let-s-encrypt",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "Cyberpunk Vibes Intensify as Sketchy Solar Arrays Sweep the Nation: \"They're forcing us to do this.\"",
-   "url": "https://lemmy.world/post/55026346",
-   "score": 48,
-   "comments": 30,
-   "published": "2026-11-30T08:38:55+00:00",
+   "title": "Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+   "url": "https://lemmy.today/post/64151265",
+   "score": 73,
+   "comments": 6,
+   "published": "2026-12-01T08:59:23+00:00",
    "source": "Lemmy",
    "community": "technology@lemmy.world",
-   "rank": 8,
-   "trackers": [],
+   "rank": 4,
+   "trackers": [
+    "ai"
+   ],
    "provenance": {
-    "source_url": "https://lemmy.world/post/55026346",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.today/post/64151265",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "Anthropic to announce it has cracked advanced data protection encryption",
    "url": "https://programming.dev/post/60139641",
-   "score": 44,
-   "comments": 27,
+   "score": 59,
+   "comments": 52,
    "published": "2026-11-30T19:49:15+00:00",
    "source": "Lemmy",
    "community": "technology@lemmy.world",
-   "rank": 9,
+   "rank": 5,
    "trackers": [
     "ai"
    ],
    "provenance": {
     "source_url": "https://programming.dev/post/60139641",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
-   "url": "https://programming.dev/post/60123985",
-   "score": 43,
-   "comments": 3,
-   "published": "2026-11-30T13:19:25+00:00",
+   "title": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
+   "url": "https://lemmy.dbzer0.com/post/79220338",
+   "score": 45,
+   "comments": 5,
+   "published": "2026-12-01T18:18:58+00:00",
    "source": "Lemmy",
    "community": "technology@lemmy.world",
-   "rank": 10,
+   "rank": 6,
    "trackers": [
     "ai"
    ],
    "provenance": {
-    "source_url": "https://programming.dev/post/60123985",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.dbzer0.com/post/79220338",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-   "url": "https://programming.dev/post/60123983",
+   "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
+   "url": "https://infosec.pub/post/55607163",
+   "score": 34,
+   "comments": 8,
+   "published": "2026-12-01T14:11:14+00:00",
+   "source": "Lemmy",
+   "community": "technology@lemmy.world",
+   "rank": 7,
+   "trackers": [
+    "ai"
+   ],
+   "provenance": {
+    "source_url": "https://infosec.pub/post/55607163",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+   "url": "https://programming.dev/post/60182052",
    "score": 33,
+   "comments": 1,
+   "published": "2026-12-01T17:24:04+00:00",
+   "source": "Lemmy",
+   "community": "technology@lemmy.world",
+   "rank": 8,
+   "trackers": [
+    "ai"
+   ],
+   "provenance": {
+    "source_url": "https://programming.dev/post/60182052",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Alien Trilogy at 30: When Hollywood Met the DOS First-Person Shooter",
+   "url": "https://lemmy.world/post/55057023",
+   "score": 15,
    "comments": 0,
-   "published": "2026-11-30T13:19:13+00:00",
+   "published": "2026-12-01T00:09:43+00:00",
+   "source": "Lemmy",
+   "community": "technology@lemmy.world",
+   "rank": 9,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lemmy.world/post/55057023",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "SEO in 2027: What Actually Survives When Nobody Clicks Anymore | Comuniq",
+   "url": "https://lemmy.today/post/64129172",
+   "score": -26,
+   "comments": 9,
+   "published": "2026-11-30T21:28:06+00:00",
+   "source": "Lemmy",
+   "community": "technology@lemmy.world",
+   "rank": 10,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lemmy.today/post/64129172",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+   "url": "https://lemmy.world/post/55061521",
+   "score": -49,
+   "comments": 6,
+   "published": "2026-12-01T04:06:26+00:00",
    "source": "Lemmy",
    "community": "technology@lemmy.world",
    "rank": 11,
@@ -1486,238 +1445,172 @@
     "ai"
    ],
    "provenance": {
-    "source_url": "https://programming.dev/post/60123983",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Yes, Your AI Is a Sociopath",
-   "url": "https://lemmy.world/post/55056448",
-   "score": 22,
-   "comments": 5,
-   "published": "2026-11-30T23:41:06+00:00",
-   "source": "Lemmy",
-   "community": "technology@lemmy.world",
-   "rank": 12,
-   "trackers": [
-    "ai"
-   ],
-   "provenance": {
-    "source_url": "https://lemmy.world/post/55056448",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-   "url": "https://lemmy.world/post/55057084",
-   "score": 16,
-   "comments": 2,
-   "published": "2026-12-01T00:14:54+00:00",
-   "source": "Lemmy",
-   "community": "technology@lemmy.world",
-   "rank": 13,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.world/post/55057084",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "WordPress PHP Versions 2026: Over Half End of Life by January",
-   "url": "https://lemmy.blahaj.zone/post/51113886",
-   "score": 9,
-   "comments": 0,
-   "published": "2026-11-30T07:25:06+00:00",
-   "source": "Lemmy",
-   "community": "technology@lemmy.world",
-   "rank": 14,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.blahaj.zone/post/51113886",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Alien Trilogy at 30: When Hollywood Met the DOS First-Person Shooter",
-   "url": "https://lemmy.world/post/55057023",
-   "score": 5,
-   "comments": 0,
-   "published": "2026-12-01T00:09:43+00:00",
-   "source": "Lemmy",
-   "community": "technology@lemmy.world",
-   "rank": 15,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.world/post/55057023",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "“Human Rights Monitoring Is Not Terrorism”: Francesca Albanese on Being Denied Entry to Costa Rica",
-   "url": "https://lemmy.zip/post/75938101",
-   "score": 86,
-   "comments": 3,
-   "published": "2026-11-30T16:36:59+00:00",
-   "source": "Lemmy",
-   "community": "worldnews@lemmy.ml",
-   "rank": 1,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.zip/post/75938101",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Iraq assures Iran it will prevent hostile acts launched from its territory",
-   "url": "https://lemmy.ml/post/55921050",
-   "score": 36,
-   "comments": 1,
-   "published": "2026-11-30T07:39:31+00:00",
-   "source": "Lemmy",
-   "community": "worldnews@lemmy.ml",
-   "rank": 2,
-   "trackers": [
-    "israel-iran-gaza",
-    "middle-east"
-   ],
-   "provenance": {
-    "source_url": "https://lemmy.ml/post/55921050",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "United Nations rapporteur urges Mexico, other countries to sever ties with apartheid state",
-   "url": "https://lemmy.ml/post/55941612",
-   "score": 33,
-   "comments": 0,
-   "published": "2026-11-30T19:22:40+00:00",
-   "source": "Lemmy",
-   "community": "worldnews@lemmy.ml",
-   "rank": 3,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.ml/post/55941612",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.world/post/55061521",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "Cuba inaugurates second 50 MW battery storage system - Energy Storage",
    "url": "https://lemmy.ml/post/55946601",
-   "score": 29,
-   "comments": 3,
+   "score": 56,
+   "comments": 4,
    "published": "2026-11-30T21:29:06+00:00",
    "source": "Lemmy",
    "community": "worldnews@lemmy.ml",
-   "rank": 4,
+   "rank": 1,
    "trackers": [],
    "provenance": {
     "source_url": "https://lemmy.ml/post/55946601",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "US Pressures Iraq and Venezuela to Leave OPEC",
-   "url": "https://lemmy.ml/post/55938807",
-   "score": 18,
-   "comments": 0,
-   "published": "2026-11-30T18:01:35+00:00",
+   "title": "Inside The ADL’s Onslaught On Wikipedia To Infiltrate & Take Over The Platform",
+   "url": "https://lemmy.ca/post/74634635",
+   "score": 51,
+   "comments": 4,
+   "published": "2026-12-01T15:21:59+00:00",
    "source": "Lemmy",
    "community": "worldnews@lemmy.ml",
-   "rank": 5,
+   "rank": 2,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lemmy.ca/post/74634635",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "UN slams likely Israeli war crimes in Lebanon",
+   "url": "https://lemmy.zip/post/75987631",
+   "score": 38,
+   "comments": 9,
+   "published": "2026-12-01T13:57:26+00:00",
+   "source": "Lemmy",
+   "community": "worldnews@lemmy.ml",
+   "rank": 3,
    "trackers": [
-    "markets",
+    "israel-iran-gaza",
     "middle-east"
    ],
    "provenance": {
-    "source_url": "https://lemmy.ml/post/55938807",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.zip/post/75987631",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "Bolivia's economic crisis sparks fresh protests as diesel prices surge 83% and transport unions prepare a nationwide strike",
-   "url": "https://k.fe.derate.me/m/worldnews@lemmy.ml/t/939393",
-   "score": 11,
-   "comments": 0,
-   "published": "2026-11-30T16:49:27+00:00",
+   "title": "Iran Says Starlink Terminals Are ‘Legitimate Spoils of War’",
+   "url": "https://lemmy.ca/post/74636951",
+   "score": 30,
+   "comments": 4,
+   "published": "2026-12-01T16:13:43+00:00",
    "source": "Lemmy",
    "community": "worldnews@lemmy.ml",
-   "rank": 6,
-   "trackers": [],
+   "rank": 4,
+   "trackers": [
+    "israel-iran-gaza",
+    "sky-sacred"
+   ],
    "provenance": {
-    "source_url": "https://k.fe.derate.me/m/worldnews@lemmy.ml/t/939393",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.ca/post/74636951",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
-   "url": "https://lemmy.ml/post/55947329",
-   "score": 8,
-   "comments": 0,
-   "published": "2026-11-30T21:56:16+00:00",
+   "title": "US military kills six people in latest strike on boat in Caribbean",
+   "url": "https://lemmy.ca/post/74633857",
+   "score": 30,
+   "comments": 2,
+   "published": "2026-12-01T15:04:54+00:00",
    "source": "Lemmy",
    "community": "worldnews@lemmy.ml",
-   "rank": 7,
+   "rank": 5,
    "trackers": [],
    "provenance": {
-    "source_url": "https://lemmy.ml/post/55947329",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.ca/post/74633857",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "Iran's Foreign Ministry spokesman Esmaeil Baqaei has responded to a Washington Post report that Iran used Starlink terminals in attacks on US forces.",
    "url": "https://kbin.earth/m/worldnews@lemmy.ml/t/3429581",
-   "score": 7,
+   "score": 17,
    "comments": 0,
    "published": "2026-11-30T23:14:51+00:00",
    "source": "Lemmy",
    "community": "worldnews@lemmy.ml",
-   "rank": 8,
+   "rank": 6,
    "trackers": [
     "israel-iran-gaza",
     "sky-sacred"
    ],
    "provenance": {
     "source_url": "https://kbin.earth/m/worldnews@lemmy.ml/t/3429581",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "Qatar and Israel set for half a million AI chips amid Jensen Huang’s return to Nividia",
-   "url": "https://lemmy.ml/post/55946544",
-   "score": 7,
+   "title": "Yemeni army issues evacuation order for ‘all Saudi ports’",
+   "url": "https://lemmy.ml/post/55970561",
+   "score": 12,
    "comments": 0,
-   "published": "2026-11-30T21:27:12+00:00",
+   "published": "2026-12-01T13:34:49+00:00",
+   "source": "Lemmy",
+   "community": "worldnews@lemmy.ml",
+   "rank": 7,
+   "trackers": [
+    "middle-east"
+   ],
+   "provenance": {
+    "source_url": "https://lemmy.ml/post/55970561",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "UN Security Council deadlocked over election of next Secretary-General",
+   "url": "https://sh.itjust.works/post/70745298",
+   "score": 11,
+   "comments": 0,
+   "published": "2026-12-01T03:03:52+00:00",
+   "source": "Lemmy",
+   "community": "worldnews@lemmy.ml",
+   "rank": 8,
+   "trackers": [
+    "elections"
+   ],
+   "provenance": {
+    "source_url": "https://sh.itjust.works/post/70745298",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Mercosur Summit 2026: Lula-Milei Clash Looms in Montevideo",
+   "url": "https://lemmy.ml/post/55953705",
+   "score": 10,
+   "comments": 0,
+   "published": "2026-12-01T01:37:26+00:00",
    "source": "Lemmy",
    "community": "worldnews@lemmy.ml",
    "rank": 9,
-   "trackers": [
-    "israel-iran-gaza",
-    "middle-east",
-    "ai"
-   ],
+   "trackers": [],
    "provenance": {
-    "source_url": "https://lemmy.ml/post/55946544",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.ml/post/55953705",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "Nicaragua Backs Budget With US$734M Surplus",
    "url": "https://lemmy.ml/post/55951651",
-   "score": 6,
+   "score": 9,
    "comments": 0,
    "published": "2026-11-30T23:58:03+00:00",
    "source": "Lemmy",
@@ -1726,102 +1619,118 @@
    "trackers": [],
    "provenance": {
     "source_url": "https://lemmy.ml/post/55951651",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Qatar and Israel set for half a million AI chips amid Jensen Huang’s return to Nividia",
+   "url": "https://lemmy.ml/post/55946544",
+   "score": 9,
+   "comments": 0,
+   "published": "2026-11-30T21:27:12+00:00",
+   "source": "Lemmy",
+   "community": "worldnews@lemmy.ml",
+   "rank": 11,
+   "trackers": [
+    "israel-iran-gaza",
+    "middle-east",
+    "ai"
+   ],
+   "provenance": {
+    "source_url": "https://lemmy.ml/post/55946544",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
+   "url": "https://lemmy.ml/post/55947329",
+   "score": 7,
+   "comments": 0,
+   "published": "2026-11-30T21:56:16+00:00",
+   "source": "Lemmy",
+   "community": "worldnews@lemmy.ml",
+   "rank": 12,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lemmy.ml/post/55947329",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "Ukraine doubles strikes on Russian Iskander and S-400 launchers as Patriot interceptors run short",
    "url": "https://lemmy.org/post/6390986",
-   "score": 3,
+   "score": 4,
    "comments": 0,
    "published": "2026-11-30T21:58:50+00:00",
    "source": "Lemmy",
    "community": "worldnews@lemmy.ml",
-   "rank": 11,
+   "rank": 13,
    "trackers": [
     "russia-ukraine"
    ],
    "provenance": {
     "source_url": "https://lemmy.org/post/6390986",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "Mercosur Summit 2026: Lula-Milei Clash Looms in Montevideo",
-   "url": "https://lemmy.ml/post/55953705",
-   "score": 1,
-   "comments": 0,
-   "published": "2026-12-01T01:37:26+00:00",
-   "source": "Lemmy",
-   "community": "worldnews@lemmy.ml",
-   "rank": 12,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.ml/post/55953705",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Petition: Protect Children from Junk Food Ads in the EU",
-   "url": "https://scribe.disroot.org/post/12751563",
-   "score": 156,
-   "comments": 26,
-   "published": "2026-11-30T08:13:49+00:00",
+   "title": "EU Governments to Greenlight Chat Control 2.0 Mass Scanning mandate – Nearly 600 Scientists Issue Urgent Warning",
+   "url": "https://lemmy.ca/post/74638493",
+   "score": 71,
+   "comments": 7,
+   "published": "2026-12-01T16:51:20+00:00",
    "source": "Lemmy",
    "community": "europe@feddit.org",
    "rank": 1,
    "trackers": [],
    "provenance": {
-    "source_url": "https://scribe.disroot.org/post/12751563",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.ca/post/74638493",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "In Russia \"everything will be burned to war\": Over 6 trillion rubles pension savings of Russian citizens will be sent to Putin's military budget",
-   "url": "https://scribe.disroot.org/post/12752321",
-   "score": 150,
-   "comments": 33,
-   "published": "2026-11-30T09:24:27+00:00",
+   "title": "UK ministers rule out ban on bosses having sex with staff aged 16 and 17",
+   "url": "https://lemmy.zip/post/75984176",
+   "score": 68,
+   "comments": 25,
+   "published": "2026-12-01T12:30:35+00:00",
    "source": "Lemmy",
    "community": "europe@feddit.org",
    "rank": 2,
-   "trackers": [
-    "russia-ukraine"
-   ],
+   "trackers": [],
    "provenance": {
-    "source_url": "https://scribe.disroot.org/post/12752321",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.zip/post/75984176",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "Ukraine war: New report tracks more than 35,000 Ukrainian children forcibly taken from Ukraine to Russia and Belarus for \"Russian reeducation\", though the actual number \"might be much higher\"",
-   "url": "https://scribe.disroot.org/post/12752454",
-   "score": 90,
-   "comments": 5,
-   "published": "2026-11-30T10:03:39+00:00",
+   "title": "Ford to end car production in Germany after more than 100 years",
+   "url": "https://reddthat.com/post/77539321",
+   "score": 38,
+   "comments": 3,
+   "published": "2026-12-01T15:51:04+00:00",
    "source": "Lemmy",
    "community": "europe@feddit.org",
    "rank": 3,
-   "trackers": [
-    "russia-ukraine"
-   ],
+   "trackers": [],
    "provenance": {
-    "source_url": "https://scribe.disroot.org/post/12752454",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://reddthat.com/post/77539321",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "How Russian soldiers are escaping Putin’s war: Five deserters recount their journeys across borders, through forests with bears, and over the English Channel",
-   "url": "https://scribe.disroot.org/post/12758100",
-   "score": 42,
-   "comments": 5,
-   "published": "2026-11-30T17:00:48+00:00",
+   "title": "Putin signs Russia’s 2027–2029 war budget: Where will the money come from and what will it be spent on?",
+   "url": "https://scribe.disroot.org/post/12770095",
+   "score": 31,
+   "comments": 10,
+   "published": "2026-12-01T09:05:26+00:00",
    "source": "Lemmy",
    "community": "europe@feddit.org",
    "rank": 4,
@@ -1829,168 +1738,174 @@
     "russia-ukraine"
    ],
    "provenance": {
-    "source_url": "https://scribe.disroot.org/post/12758100",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Estonian PM to Europeans: \"How can you get tired of war sitting inside a heated room?\"",
-   "url": "https://scribe.disroot.org/post/12757487",
-   "score": 27,
-   "comments": 2,
-   "published": "2026-11-30T16:23:09+00:00",
-   "source": "Lemmy",
-   "community": "europe@feddit.org",
-   "rank": 5,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://scribe.disroot.org/post/12757487",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Today in Sweden: Moderate Party leader expected to win new term as PM",
-   "url": "https://lemmy.world/post/55030643",
-   "score": 26,
-   "comments": 11,
-   "published": "2026-11-30T11:59:13+00:00",
-   "source": "Lemmy",
-   "community": "europe@feddit.org",
-   "rank": 6,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.world/post/55030643",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Pro-Russia region in Moldova elects new governor who says he backs President Maia Sandu’s EU bid",
-   "url": "https://scribe.disroot.org/post/12757100",
-   "score": 23,
-   "comments": 0,
-   "published": "2026-11-30T15:53:10+00:00",
-   "source": "Lemmy",
-   "community": "europe@feddit.org",
-   "rank": 7,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://scribe.disroot.org/post/12757100",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Europe's Internet is about to get a whole lot better | Video",
-   "url": "https://lemmy.world/post/55029059",
-   "score": 13,
-   "comments": 6,
-   "published": "2026-11-30T10:53:52+00:00",
-   "source": "Lemmy",
-   "community": "europe@feddit.org",
-   "rank": 8,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.world/post/55029059",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Wind Energy: Taiwan’s ITRI, UK’s ORE Catapult Extend Offshore Wind Partnership",
-   "url": "https://scribe.disroot.org/post/12751702",
-   "score": 7,
-   "comments": 0,
-   "published": "2026-11-30T08:35:25+00:00",
-   "source": "Lemmy",
-   "community": "europe@feddit.org",
-   "rank": 9,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://scribe.disroot.org/post/12751702",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://scribe.disroot.org/post/12770095",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
    "title": "Polish president vetoes abortion law liberalization",
    "url": "https://lemmy.zip/post/75963407",
-   "score": 3,
-   "comments": 2,
+   "score": 25,
+   "comments": 5,
    "published": "2026-12-01T01:42:30+00:00",
+   "source": "Lemmy",
+   "community": "europe@feddit.org",
+   "rank": 5,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lemmy.zip/post/75963407",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "\"Chinese investments carry the risk of debt, environmental damage, political influence\": Bulgarian lawmaker warns of Beijing as partner, citing examples from Montenegro, Hungary, Serbia",
+   "url": "https://scribe.disroot.org/post/12771259",
+   "score": 24,
+   "comments": 0,
+   "published": "2026-12-01T10:42:57+00:00",
+   "source": "Lemmy",
+   "community": "europe@feddit.org",
+   "rank": 6,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://scribe.disroot.org/post/12771259",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Russia’s nationwide drone racing program presents itself as a sport for kids. Meduza found it’s linked to a company that makes drones for the war in Ukraine",
+   "url": "https://scribe.disroot.org/post/12771949",
+   "score": 22,
+   "comments": 2,
+   "published": "2026-12-01T11:39:17+00:00",
+   "source": "Lemmy",
+   "community": "europe@feddit.org",
+   "rank": 7,
+   "trackers": [
+    "russia-ukraine"
+   ],
+   "provenance": {
+    "source_url": "https://scribe.disroot.org/post/12771949",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Estonia's top court overturns decision to allow mobile device voting in 2027 election",
+   "url": "https://scribe.disroot.org/post/12770148",
+   "score": 16,
+   "comments": 1,
+   "published": "2026-12-01T09:09:58+00:00",
+   "source": "Lemmy",
+   "community": "europe@feddit.org",
+   "rank": 8,
+   "trackers": [
+    "elections"
+   ],
+   "provenance": {
+    "source_url": "https://scribe.disroot.org/post/12770148",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "EU Commission greenlights Cyprus bid to join Schengen",
+   "url": "https://infosec.pub/post/55617059",
+   "score": 14,
+   "comments": 1,
+   "published": "2026-12-01T18:34:09+00:00",
+   "source": "Lemmy",
+   "community": "europe@feddit.org",
+   "rank": 9,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://infosec.pub/post/55617059",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Russian Government Moves to Buy $1.34 Million in Chinese Luxury Sedans as Corporate Bankruptcies Surge",
+   "url": "https://scribe.disroot.org/post/12770429",
+   "score": 13,
+   "comments": 2,
+   "published": "2026-12-01T09:25:12+00:00",
    "source": "Lemmy",
    "community": "europe@feddit.org",
    "rank": 10,
    "trackers": [],
    "provenance": {
-    "source_url": "https://lemmy.zip/post/75963407",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://scribe.disroot.org/post/12770429",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   },
   {
-   "title": "Heart attack and stroke risk detectable decades in advance, research suggests",
-   "url": "https://lemmy.zip/post/75928694",
-   "score": 46,
-   "comments": 7,
-   "published": "2026-11-30T13:39:37+00:00",
-   "source": "Lemmy",
-   "community": "science@lemmy.world",
-   "rank": 1,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.zip/post/75928694",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Study finds GLP-1 medications may have an unexpected effect on drinking habits",
-   "url": "https://lemmy.zip/post/75928709",
-   "score": 44,
-   "comments": 5,
-   "published": "2026-11-30T13:42:15+00:00",
-   "source": "Lemmy",
-   "community": "science@lemmy.world",
-   "rank": 2,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.zip/post/75928709",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Why women are less willing than men to buy electric vehicles",
-   "url": "https://lemmy.today/post/64119496",
-   "score": 34,
-   "comments": 22,
-   "published": "2026-11-30T17:53:13+00:00",
-   "source": "Lemmy",
-   "community": "science@lemmy.world",
-   "rank": 3,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://lemmy.today/post/64119496",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "forums"
-   }
-  },
-  {
-   "title": "Science spies: researchers have long been at the centre of espionage",
-   "url": "https://lemmy.zip/post/75928610",
-   "score": 6,
+   "title": "Climate change impacts of food consumption in Norway and the influence of domestic production, imports, and dietary shifts",
+   "url": "https://lemmy.world/post/55069486",
+   "score": 4,
    "comments": 0,
-   "published": "2026-11-30T13:37:53+00:00",
+   "published": "2026-12-01T09:56:53+00:00",
    "source": "Lemmy",
-   "community": "science@lemmy.world",
-   "rank": 4,
+   "community": "europe@feddit.org",
+   "rank": 11,
    "trackers": [],
    "provenance": {
-    "source_url": "https://lemmy.zip/post/75928610",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://lemmy.world/post/55069486",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "Industrial AI blueprint",
+   "url": "https://lemmy.world/post/55087647",
+   "score": 3,
+   "comments": 0,
+   "published": "2026-12-01T18:52:40+00:00",
+   "source": "Lemmy",
+   "community": "europe@feddit.org",
+   "rank": 12,
+   "trackers": [
+    "ai"
+   ],
+   "provenance": {
+    "source_url": "https://lemmy.world/post/55087647",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "China blocks UK police investigation into embassy stun weapons, refuses to drop immunity as two embassy staff have been barred from returning as diplomats",
+   "url": "https://scribe.disroot.org/post/12770831",
+   "score": 3,
+   "comments": 0,
+   "published": "2026-12-01T09:57:26+00:00",
+   "source": "Lemmy",
+   "community": "europe@feddit.org",
+   "rank": 13,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://scribe.disroot.org/post/12770831",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "forums"
+   }
+  },
+  {
+   "title": "EU court adviser says Facebook can't call itself free if users pay in data",
+   "url": "https://lazysoci.al/post/57368841",
+   "score": 1,
+   "comments": 0,
+   "published": "2026-12-01T19:38:24+00:00",
+   "source": "Lemmy",
+   "community": "europe@feddit.org",
+   "rank": 14,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://lazysoci.al/post/57368841",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "forums"
    }
   }
@@ -1999,22 +1914,147 @@
   "Hacker News": 30,
   "Lobsters": 25,
   "Lemmy news@lemmy.world": 15,
-  "Lemmy technology@lemmy.world": 15,
-  "Lemmy worldnews@lemmy.ml": 12,
-  "Lemmy europe@feddit.org": 10,
-  "Lemmy science@lemmy.world": 4
+  "Lemmy technology@lemmy.world": 11,
+  "Lemmy worldnews@lemmy.ml": 13,
+  "Lemmy europe@feddit.org": 14,
+  "Lemmy science@lemmy.world": 0
  },
  "mastodon_links": [
+  {
+   "title": "New Evidence Shows Donald Trump Jr.’s Wedding Benefactor Works Closely With Russia’s Security Services",
+   "url": "https://www.propublica.org/article/umar-kremlev-don-jr-wedding-putin-ties",
+   "outlet": "ProPublica",
+   "accounts24": 159,
+   "uses24": 161,
+   "trackers": [
+    "us-russia"
+   ],
+   "provenance": {
+    "source_url": "https://www.propublica.org/article/umar-kremlev-don-jr-wedding-putin-ties",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "mastodon_links"
+   }
+  },
+  {
+   "title": "Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ And Batman Franchise Was 93",
+   "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+   "outlet": "Deadline",
+   "accounts24": 151,
+   "uses24": 152,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "mastodon_links"
+   }
+  },
+  {
+   "title": "AI won't kill open source. It'll just work the maintainers into the ground",
+   "url": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
+   "outlet": "theregister",
+   "accounts24": 112,
+   "uses24": 115,
+   "trackers": [
+    "ai"
+   ],
+   "provenance": {
+    "source_url": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "mastodon_links"
+   }
+  },
+  {
+   "title": "Another Trump-linked crypto company is struggling after deals with World Liberty Financial insiders",
+   "url": "https://www.citationneeded.news/ai-financial-dolomite-concrete/",
+   "outlet": "Citation Needed",
+   "accounts24": 100,
+   "uses24": 100,
+   "trackers": [
+    "web3"
+   ],
+   "provenance": {
+    "source_url": "https://www.citationneeded.news/ai-financial-dolomite-concrete/",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "mastodon_links"
+   }
+  },
   {
    "title": "Government Malware Was Just Sitting on the Apple App Store for Months",
    "url": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
    "outlet": "404 Media",
-   "accounts24": 7,
-   "uses24": 7,
+   "accounts24": 34,
+   "uses24": 35,
    "trackers": [],
    "provenance": {
     "source_url": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "mastodon_links"
+   }
+  },
+  {
+   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+   "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+   "outlet": "BleepingComputer",
+   "accounts24": 71,
+   "uses24": 71,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "mastodon_links"
+   }
+  },
+  {
+   "title": "Spain’s far-right party Vox refuses to enter coalition without mass deportations",
+   "url": "https://www.independent.co.uk/news/world/europe/spain-election-vox-coalition-deportations-b3094364.html",
+   "outlet": "The Independent",
+   "accounts24": 69,
+   "uses24": 70,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://www.independent.co.uk/news/world/europe/spain-election-vox-coalition-deportations-b3094364.html",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "mastodon_links"
+   }
+  },
+  {
+   "title": "The Origin of Student Debt: Reagan Adviser Warned Free College Would Create a Dangerous “Educated Proletariat”",
+   "url": "https://theintercept.com/2022/08/25/student-loans-debt-reagan/",
+   "outlet": "The Intercept",
+   "accounts24": 77,
+   "uses24": 78,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://theintercept.com/2022/08/25/student-loans-debt-reagan/",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "mastodon_links"
+   }
+  },
+  {
+   "title": "Michael Caine, icon of British cinema, dies aged 93",
+   "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies",
+   "outlet": "The Guardian",
+   "accounts24": 66,
+   "uses24": 67,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "mastodon_links"
+   }
+  },
+  {
+   "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
+   "url": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
+   "outlet": "The Guardian",
+   "accounts24": 62,
+   "uses24": 65,
+   "trackers": [
+    "israel-iran-gaza"
+   ],
+   "provenance": {
+    "source_url": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "mastodon_links"
    }
   },
@@ -2022,12 +2062,12 @@
    "title": "Mastodon 5.0 for Developers",
    "url": "https://blog.joinmastodon.org/2026/11/mastodon-5-0-for-devs/",
    "outlet": "Mastodon Blog",
-   "accounts24": 16,
-   "uses24": 16,
+   "accounts24": 43,
+   "uses24": 43,
    "trackers": [],
    "provenance": {
     "source_url": "https://blog.joinmastodon.org/2026/11/mastodon-5-0-for-devs/",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "mastodon_links"
    }
   },
@@ -2035,12 +2075,12 @@
    "title": "Trump Media Is in a World of Trouble",
    "url": "https://www.wired.com/story/trump-media-is-in-a-world-of-trouble/",
    "outlet": "WIRED",
-   "accounts24": 5,
-   "uses24": 5,
+   "accounts24": 44,
+   "uses24": 44,
    "trackers": [],
    "provenance": {
     "source_url": "https://www.wired.com/story/trump-media-is-in-a-world-of-trouble/",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "mastodon_links"
    }
   },
@@ -2048,12 +2088,12 @@
    "title": "More than 6 million UK adults would refuse vaccinations, study suggests",
    "url": "https://www.theguardian.com/society/2026/nov/30/millions-of-uk-adults-would-refuse-vaccinations-study-suggests",
    "outlet": "The Guardian",
-   "accounts24": 0,
-   "uses24": 0,
+   "accounts24": 3,
+   "uses24": 3,
    "trackers": [],
    "provenance": {
     "source_url": "https://www.theguardian.com/society/2026/nov/30/millions-of-uk-adults-would-refuse-vaccinations-study-suggests",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "mastodon_links"
    }
   },
@@ -2061,14 +2101,68 @@
    "title": "Trump’s crypto company scrambles to save a loan backed by its own token",
    "url": "https://www.citationneeded.news/world-liberty-dolomite-loan/",
    "outlet": "Citation Needed",
-   "accounts24": 0,
-   "uses24": 0,
+   "accounts24": 15,
+   "uses24": 15,
    "trackers": [
     "web3"
    ],
    "provenance": {
     "source_url": "https://www.citationneeded.news/world-liberty-dolomite-loan/",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "mastodon_links"
+   }
+  },
+  {
+   "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+   "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+   "outlet": "The Guardian",
+   "accounts24": 47,
+   "uses24": 50,
+   "trackers": [
+    "ai"
+   ],
+   "provenance": {
+    "source_url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "mastodon_links"
+   }
+  },
+  {
+   "title": "Michael Caine Dies at 93: Oscar-Winning Actor Appeared in More Than 100 Films",
+   "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+   "outlet": "The New York Times",
+   "accounts24": 42,
+   "uses24": 43,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "mastodon_links"
+   }
+  },
+  {
+   "title": "Michael Caine Dead: Christopher Nolan Regular and Oscar Winner Was 93",
+   "url": "https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/",
+   "outlet": "Variety",
+   "accounts24": 39,
+   "uses24": 43,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
+    "collector": "mastodon_links"
+   }
+  },
+  {
+   "title": "10 Senate Democrats Join Republicans in Confirming Trump Judge to Lifetime Seat | Common Dreams",
+   "url": "https://www.commondreams.org/news/democrats-help-confirm-trump-judge",
+   "outlet": "Common Dreams",
+   "accounts24": 37,
+   "uses24": 39,
+   "trackers": [],
+   "provenance": {
+    "source_url": "https://www.commondreams.org/news/democrats-help-confirm-trump-judge",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "mastodon_links"
    }
   },
@@ -2076,209 +2170,30 @@
    "title": "How to Vet a Nonprofit Before You Donate",
    "url": "https://www.propublica.org/article/how-to-research-nonprofit-charity-990",
    "outlet": "ProPublica",
-   "accounts24": 2,
-   "uses24": 2,
+   "accounts24": 11,
+   "uses24": 11,
    "trackers": [],
    "provenance": {
     "source_url": "https://www.propublica.org/article/how-to-research-nonprofit-charity-990",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "mastodon_links"
    }
   },
   {
-   "title": "UK ministers rule out ban on bosses having sex with staff aged 16 and 17",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff",
+   "title": "Global heating makes current El Niño six times more likely and more intense, study finds",
+   "url": "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
    "outlet": "The Guardian",
-   "accounts24": 20,
-   "uses24": 20,
+   "accounts24": 38,
+   "uses24": 39,
    "trackers": [],
    "provenance": {
-    "source_url": "https://www.theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "mastodon_links"
-   }
-  },
-  {
-   "title": "Anthropic to announce it has cracked advanced data protection encryption",
-   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-   "outlet": "The Guardian",
-   "accounts24": 9,
-   "uses24": 9,
-   "trackers": [
-    "ai"
-   ],
-   "provenance": {
-    "source_url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "mastodon_links"
-   }
-  },
-  {
-   "title": "Hospital are ‘saved’! Is this good? It depends …",
-   "url": "https://www.theguardian.com/commentisfree/picture/2026/nov/30/hospital-are-saved-is-this-good-it-depends",
-   "outlet": "The Guardian",
-   "accounts24": 0,
-   "uses24": 0,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://www.theguardian.com/commentisfree/picture/2026/nov/30/hospital-are-saved-is-this-good-it-depends",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "mastodon_links"
-   }
-  },
-  {
-   "title": "Kent pupil referred to Prevent after singing Irish protest song at school",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/30/kent-pupil-referred-prevent-singing-irish-protest-song-school-assembly",
-   "outlet": "The Guardian",
-   "accounts24": 2,
-   "uses24": 2,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://www.theguardian.com/uk-news/2026/nov/30/kent-pupil-referred-prevent-singing-irish-protest-song-school-assembly",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "mastodon_links"
-   }
-  },
-  {
-   "title": "CIA accused of decades-long cover-up over JFK assassination in new House report",
-   "url": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report",
-   "outlet": "The Guardian",
-   "accounts24": 6,
-   "uses24": 6,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "mastodon_links"
-   }
-  },
-  {
-   "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
-   "url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
-   "outlet": "The Guardian",
-   "accounts24": 1,
-   "uses24": 1,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "mastodon_links"
-   }
-  },
-  {
-   "title": "‘How is putting me in a bikini satire?’ MP Jess Asato on a ‘stream of horror’ – and why she’s suing Elon Musk’s Grok",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/nov/30/jess-asato-mp-interview-nudification-technology-suing-grok-elon-musk",
-   "outlet": "The Guardian",
-   "accounts24": 1,
-   "uses24": 1,
-   "trackers": [
-    "ai"
-   ],
-   "provenance": {
-    "source_url": "https://www.theguardian.com/lifeandstyle/2026/nov/30/jess-asato-mp-interview-nudification-technology-suing-grok-elon-musk",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "mastodon_links"
-   }
-  },
-  {
-   "title": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
-   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
-   "outlet": "The Guardian",
-   "accounts24": 7,
-   "uses24": 7,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "mastodon_links"
-   }
-  },
-  {
-   "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-   "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-   "outlet": "WIRED",
-   "accounts24": 11,
-   "uses24": 11,
-   "trackers": [
-    "ai"
-   ],
-   "provenance": {
-    "source_url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "mastodon_links"
-   }
-  },
-  {
-   "title": "Assault on women’s rights has reached ‘fever pitch’, leaders warn",
-   "url": "https://www.theguardian.com/global-development/2026/nov/30/assault-on-womens-rights-has-reached-fever-pitch-leaders-warn",
-   "outlet": "The Guardian",
-   "accounts24": 0,
-   "uses24": 0,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://www.theguardian.com/global-development/2026/nov/30/assault-on-womens-rights-has-reached-fever-pitch-leaders-warn",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "mastodon_links"
-   }
-  },
-  {
-   "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-   "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-   "outlet": "The Guardian",
-   "accounts24": 4,
-   "uses24": 4,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "mastodon_links"
-   }
-  },
-  {
-   "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-   "outlet": "The Verge",
-   "accounts24": 0,
-   "uses24": 0,
-   "trackers": [
-    "ai"
-   ],
-   "provenance": {
-    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "mastodon_links"
-   }
-  },
-  {
-   "title": "Support CYBER JOURNALISM With Our Cyber Monday Sale",
-   "url": "https://www.404media.co/support-cyber-journalism-with-our-cyber-monday-sale/",
-   "outlet": "404 Media",
-   "accounts24": 0,
-   "uses24": 0,
-   "trackers": [],
-   "provenance": {
-    "source_url": "https://www.404media.co/support-cyber-journalism-with-our-cyber-monday-sale/",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
-    "collector": "mastodon_links"
-   }
-  },
-  {
-   "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
-   "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
-   "outlet": "The New York Times",
-   "accounts24": 4,
-   "uses24": 4,
-   "trackers": [
-    "ai"
-   ],
-   "provenance": {
-    "source_url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
-    "fetched_at": "2026-12-01T02:25:28+00:00",
+    "source_url": "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
+    "fetched_at": "2026-12-01T19:40:02+00:00",
     "collector": "mastodon_links"
    }
   }
  ],
  "note": "Counts of public Bluesky posts matching each tracker's search terms in the past 24 hours (Bluesky reports at most 10,000 per term). Forum threads come from Hacker News, Lobsters and public Lemmy communities; Reddit is archived, not collected. Individual users are never named.",
  "collector": "social",
- "fetched_at": "2026-12-01T02:25:28+00:00"
+ "fetched_at": "2026-12-01T19:40:02+00:00"
 }
