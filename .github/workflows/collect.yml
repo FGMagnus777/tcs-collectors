@@ -1,0 +1,69 @@
+name: collect
+
+# Memento Fati's gate design, ported: cheap checks every 15 minutes, the full pipeline
+# only in an uncollected 3-hour UTC slot (~8 runs/day), GDELT block at most twice a day
+# (gated inside the runner via data/state.json). Public repo: Actions minutes are free.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gate — full run only in an uncollected 3-hour slot
+        id: gate
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          from datetime import datetime, timezone
+          due = True
+          try:
+              d = json.load(open("data/digest.json"))
+              started = datetime.fromisoformat(d["started_at"])
+              now = datetime.now(timezone.utc)
+              slot = now.replace(hour=(now.hour // 3) * 3, minute=0, second=0, microsecond=0)
+              due = started < slot
+          except Exception:
+              due = True
+          print("full run due:", due)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"due={'true' if due else 'false'}\n")
+          EOF
+
+      - name: Run collectors
+        if: steps.gate.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          COLLECTORS_STATE: ${{ github.workspace }}/data
+          COLLECTORS_SKIP: courtlistener
+        run: |
+          mkdir -p data
+          python3 run_collectors.py --force
+
+      - name: Commit outputs back to the repo
+        if: steps.gate.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          git config user.name "tcs-collectors bot"
+          git config user.email "actions@github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "no output changes"
+          else
+            git commit -m "collectors: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
