@@ -968,18 +968,18 @@
     ],
     [
      "2026-12-01",
-     67.74
+     67.72
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 2110.0,
-   "change_24h": 0.58,
-   "btc_dominance": 57.9,
-   "eth_dominance": 9.8,
-   "as_of": "2026-12-01T19:39:05+00:00",
+   "market_cap_usd_b": 2074.8,
+   "change_24h": -2.15,
+   "btc_dominance": 57.6,
+   "eth_dominance": 9.7,
+   "as_of": "2026-12-01T23:09:39+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,86 +1068,86 @@
     {
      "id": "thinkingmachines/Inkling-2-Mini",
      "task": "image-text-to-text",
-     "likes": 7091,
+     "likes": 7148,
      "downloads": 264829,
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
     },
     {
      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
      "task": "text-generation",
-     "likes": 1089,
+     "likes": 1137,
      "downloads": 793413,
      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
     },
     {
      "id": "baidu/Unlimited-SVG",
      "task": "image-text-to-text",
-     "likes": 680,
+     "likes": 758,
      "downloads": 206,
      "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
+     "id": "Amazon-FMR/Ergo",
+     "task": "text-generation",
+     "likes": 571,
+     "downloads": 41,
+     "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    {
      "id": "SulphurAI/Sulphur-3",
      "task": "",
-     "likes": 1612,
+     "likes": 1641,
      "downloads": 1033077,
      "url": "https://huggingface.co/SulphurAI/Sulphur-3"
     },
     {
      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
      "task": "image-to-image",
-     "likes": 576,
+     "likes": 603,
      "downloads": 4002,
      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
     },
     {
-     "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-     "task": "text-generation",
-     "likes": 517,
-     "downloads": 201798,
-     "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
-    },
-    {
-     "id": "Lightricks/LTX-2.5",
-     "task": "image-to-video",
-     "likes": 14224,
-     "downloads": 3075785,
-     "url": "https://huggingface.co/Lightricks/LTX-2.5"
-    },
-    {
-     "id": "Amazon-FMR/Ergo",
-     "task": "text-generation",
-     "likes": 266,
-     "downloads": 41,
-     "url": "https://huggingface.co/Amazon-FMR/Ergo"
-    },
-    {
      "id": "unsloth/Inkling-2-Mini-GGUF",
      "task": "image-text-to-text",
-     "likes": 1865,
+     "likes": 1892,
      "downloads": 4564134,
      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
     },
     {
      "id": "ibm-granite/granite-docling-v2-2b",
      "task": "image-text-to-text",
-     "likes": 239,
+     "likes": 267,
      "downloads": 602,
      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
     },
     {
-     "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
-     "task": "text-to-image",
-     "likes": 538,
-     "downloads": 3190,
-     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+     "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+     "task": "text-generation",
+     "likes": 543,
+     "downloads": 201798,
+     "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
     },
     {
      "id": "mistralai/Mistral-Multimodal-Embed-1B",
      "task": "feature-extraction",
-     "likes": 204,
+     "likes": 241,
      "downloads": 932,
      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+    },
+    {
+     "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+     "task": "text-to-image",
+     "likes": 563,
+     "downloads": 3190,
+     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+    },
+    {
+     "id": "Lightricks/LTX-2.5",
+     "task": "image-to-video",
+     "likes": 14265,
+     "downloads": 3075785,
+     "url": "https://huggingface.co/Lightricks/LTX-2.5"
     }
    ],
    "source": "Hugging Face",
@@ -1176,6 +1176,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-01T19:40:02+00:00",
- "generated_at": "2026-12-01T19:40:02+00:00"
+ "fetched_at": "2026-12-01T23:11:42+00:00",
+ "generated_at": "2026-12-01T23:11:42+00:00"
 }
