@@ -171,6 +171,10 @@ def main():
         youtube = C.youtube(engine.SOURCES.get("youtube", []), get, engine.parse_feed, classify, NOW)
         telegram = C.telegram(engine.SOURCES.get("telegram", []), get, classify, NOW)
         truth = engine.truth_social()
+        truth_transport = "direct public API"
+        if truth is None:
+            truth = engine.truth_social_archive()
+            truth_transport = "trumpstruth.org RSS archive"
         truth_ok = truth is not None
         if truth:
             telegram["posts"] = sorted(telegram["posts"] + truth, key=lambda p: p["published"], reverse=True)
@@ -181,9 +185,9 @@ def main():
         channels = {"collector": "channels", "fetched_at": RUN_TS, "generated_at": RUN_TS,
                     "youtube": youtube, "telegram": telegram,
                     "truth_social_ok": truth_ok,
-                    "truth_social": {"ok": truth_ok, "transport": "direct public API",
-                                     "fallback": None if truth_ok else "Apify transport (pending connection)",
-                                     "note": None if truth_ok else "Direct API did not answer from this VM (403 in probe); blocked is a routine state, no records fabricated."},
+                    "truth_social": {"ok": truth_ok, "transport": truth_transport,
+                                     "fallback": None if truth_ok else "Apify transport",
+                                     "note": None if truth_ok else "Direct API and the trumpstruth.org archive feed both failed to answer; blocked is a routine state, no records fabricated."},
                     "note": "Public YouTube uploads and public Telegram channel posts from the past 72 hours that match a tracker. Labels describe each channel's type; official and state channels are primary sources for what governments say, not proof that what they say is true."}
         if youtube["ok"] or telegram["ok"]:
             save_json(DATA / "channels.json", channels)
