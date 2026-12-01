@@ -618,3 +618,40 @@ def truth_social():
         except Exception:
             return None
     return out
+
+# ---------------- Truth Social fallback: Trump's Truth archive RSS (added 2026-12-01, Felicia's direction) ----------------
+# The direct API is refused (403) from this VM and from GitHub runners. The archive at
+# trumpstruth.org (Defending Democracy Together) republishes every @realDonaldTrump post within
+# minutes and preserves the original status URL/ID in truth: namespace extensions, so the record
+# shape is identical -- only the transport changes (Signal and Record rule). Media-only posts
+# (video with no text in the feed) are skipped here; their transcripts live on the archive's
+# status pages and belong to the media desk, not this text lane.
+TRUTH_ARCHIVE_FEED = "https://www.trumpstruth.org/feed"
+
+
+def truth_social_archive():
+    out = []
+    try:
+        raw = get(TRUTH_ARCHIVE_FEED)
+        if isinstance(raw, bytes):
+            raw = raw.decode("utf-8", "replace")
+        items = re.findall(r"<item>(.*?)</item>", raw, re.S)
+        for it in items:
+            dm = re.search(r"<description><!\[CDATA\[(.*?)\]\]></description>", it, re.S)
+            text_ = clean(dm.group(1)) if dm else ""
+            if text_ in ("", "View video", "View image"):
+                continue
+            pm = re.search(r"<pubDate>(.*?)</pubDate>", it)
+            d = parse_date(pm.group(1)) if pm else None
+            om = re.search(r"<truth:originalUrl>(.*?)</truth:originalUrl>", it)
+            url = om.group(1) if om else None
+            rm = re.search(r"<archive:removed>(.*?)</archive:removed>", it)
+            if rm and rm.group(1).strip() == "true":
+                continue
+            if text_ and d and d > NOW - timedelta(hours=72):
+                out.append({"text": text_[:300] + ("\u2026" if len(text_) > 300 else ""), "url": url, "channel": "Donald J. Trump on Truth Social",
+                            "kind": "Official account, sitting U.S. president", "published": d.isoformat(), "trackers": classify(text_)})
+    except Exception:
+        return None
+    return out
+
