@@ -4,10 +4,6 @@
    "unit": "USD billions",
    "points": [
     [
-     "2026-08-05",
-     294.9
-    ],
-    [
      "2026-08-06",
      295.01
     ],
@@ -481,7 +477,11 @@
     ],
     [
      "2026-12-02",
-     280.62
+     280.59
+    ],
+    [
+     "2026-12-03",
+     280.3
     ]
    ],
    "source": "DefiLlama",
@@ -490,10 +490,6 @@
   "tvl": {
    "unit": "USD billions",
    "points": [
-    [
-     "2026-08-05",
-     70.8
-    ],
     [
      "2026-08-06",
      71.26
@@ -912,7 +908,7 @@
     ],
     [
      "2026-11-18",
-     71.26
+     71.27
     ],
     [
      "2026-11-19",
@@ -944,7 +940,7 @@
     ],
     [
      "2026-11-26",
-     68.14
+     68.15
     ],
     [
      "2026-11-27",
@@ -968,23 +964,27 @@
     ],
     [
      "2026-12-02",
-     67.32
+     67.27
+    ],
+    [
+     "2026-12-03",
+     63.9
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 2071.6,
-   "change_24h": -4.74,
-   "btc_dominance": 57.6,
-   "eth_dominance": 9.8,
-   "as_of": "2026-12-02T15:52:48+00:00",
+   "market_cap_usd_b": 1923.8,
+   "change_24h": -9.95,
+   "btc_dominance": 55.7,
+   "eth_dominance": 10.2,
+   "as_of": "2026-12-03T17:37:00+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
   "hacks": {
-   "total_usd_m": 7346.7,
+   "total_usd_m": 7354.8,
    "count": 126,
    "rows": [
     {
@@ -1045,17 +1045,17 @@
     },
     {
      "date": "2026-11-16",
-     "name": "Lighter Perps",
+     "name": "Lighter user Key Compromise",
      "amount_m": 10.39,
      "technique": "API Key Compromised",
      "chain": "zkLighter"
     },
     {
-     "date": "2026-09-24",
-     "name": "Duelbits",
-     "amount_m": 7.0,
-     "technique": "Hot Wallet Key Compromised",
-     "chain": "Ethereum, BSC, Bitcoin, Tron"
+     "date": "2026-12-02",
+     "name": "ApeChain Bridge",
+     "amount_m": 9.87,
+     "technique": "Unbacked Mint",
+     "chain": "ApeChain, Ethereum"
     }
    ],
    "source": "DefiLlama hacks database",
@@ -1068,93 +1068,93 @@
     {
      "id": "Amazon-FMR/Ergo",
      "task": "text-generation",
-     "likes": 1278,
-     "downloads": 3035,
+     "likes": 1899,
+     "downloads": 10312,
      "url": "https://huggingface.co/Amazon-FMR/Ergo"
     },
     {
      "id": "baidu/Unlimited-SVG",
      "task": "image-text-to-text",
-     "likes": 1139,
-     "downloads": 5610,
+     "likes": 1518,
+     "downloads": 20060,
      "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
      "id": "thinkingmachines/Inkling-2-Mini",
      "task": "image-text-to-text",
-     "likes": 3820,
-     "downloads": 286752,
+     "likes": 3975,
+     "downloads": 300528,
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
     },
     {
      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
      "task": "text-generation",
-     "likes": 1020,
-     "downloads": 881090,
+     "likes": 1121,
+     "downloads": 962541,
      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
     },
     {
      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
      "task": "image-to-image",
-     "likes": 517,
-     "downloads": 5452,
+     "likes": 597,
+     "downloads": 7870,
      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
-    },
-    {
-     "id": "SulphurAI/Sulphur-3",
-     "task": "",
-     "likes": 1295,
-     "downloads": 1105896,
-     "url": "https://huggingface.co/SulphurAI/Sulphur-3"
     },
     {
      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
      "task": "text-generation",
-     "likes": 408,
-     "downloads": 230289,
+     "likes": 473,
+     "downloads": 261617,
      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
-    },
-    {
-     "id": "unsloth/Inkling-2-Mini-GGUF",
-     "task": "image-text-to-text",
-     "likes": 1660,
-     "downloads": 4862336,
-     "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
     },
     {
      "id": "Lightricks/LTX-2.5",
      "task": "image-to-video",
-     "likes": 13709,
-     "downloads": 3059203,
+     "likes": 13861,
+     "downloads": 3030400,
      "url": "https://huggingface.co/Lightricks/LTX-2.5"
     },
     {
-     "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
-     "task": "text-to-image",
-     "likes": 408,
-     "downloads": 3488,
-     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+     "id": "SulphurAI/Sulphur-3",
+     "task": "",
+     "likes": 1357,
+     "downloads": 1189108,
+     "url": "https://huggingface.co/SulphurAI/Sulphur-3"
     },
     {
      "id": "ibm-granite/granite-docling-v2-2b",
      "task": "image-text-to-text",
-     "likes": 280,
-     "downloads": 3088,
+     "likes": 368,
+     "downloads": 6054,
      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
     },
     {
-     "id": "inclusionAI/Ming-Image-0.2-Design",
-     "task": "text-to-image",
-     "likes": 265,
-     "downloads": 1979,
-     "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+     "id": "google/cellgemma-e4b",
+     "task": "text-generation",
+     "likes": 377,
+     "downloads": 6108,
+     "url": "https://huggingface.co/google/cellgemma-e4b"
+    },
+    {
+     "id": "unsloth/Inkling-2-Mini-GGUF",
+     "task": "image-text-to-text",
+     "likes": 1723,
+     "downloads": 5151924,
+     "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+    },
+    {
+     "id": "mistralai/Mistral-Multimodal-Embed-1B",
+     "task": "feature-extraction",
+     "likes": 305,
+     "downloads": 5017,
+     "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
     }
    ],
    "source": "Hugging Face",
    "url": "https://huggingface.co/models?sort=trending"
   },
   "arxiv": {
-   "today": 407,
+   "today": 267,
    "history": [
     [
      "2026-12-01",
@@ -1163,6 +1163,10 @@
     [
      "2026-12-02",
      407
+    ],
+    [
+     "2026-12-03",
+     267
     ]
    ],
    "categories": "cs.AI, cs.LG, cs.CL",
@@ -1180,6 +1184,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-02T15:47:24+00:00",
- "generated_at": "2026-12-02T15:47:24+00:00"
+ "fetched_at": "2026-12-03T17:37:01+00:00",
+ "generated_at": "2026-12-03T17:37:01+00:00"
 }
