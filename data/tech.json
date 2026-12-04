@@ -4,10 +4,6 @@
    "unit": "USD billions",
    "points": [
     [
-     "2026-08-06",
-     295.01
-    ],
-    [
      "2026-08-07",
      295.15
     ],
@@ -481,7 +477,11 @@
     ],
     [
      "2026-12-03",
-     280.3
+     280.29
+    ],
+    [
+     "2026-12-04",
+     279.47
     ]
    ],
    "source": "DefiLlama",
@@ -490,10 +490,6 @@
   "tvl": {
    "unit": "USD billions",
    "points": [
-    [
-     "2026-08-06",
-     71.26
-    ],
     [
      "2026-08-07",
      71.02
@@ -968,24 +964,28 @@
     ],
     [
      "2026-12-03",
-     63.9
+     66.48
+    ],
+    [
+     "2026-12-04",
+     62.09
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1923.8,
-   "change_24h": -9.95,
-   "btc_dominance": 55.7,
-   "eth_dominance": 10.2,
-   "as_of": "2026-12-03T17:37:00+00:00",
+   "market_cap_usd_b": 1834.7,
+   "change_24h": -8.4,
+   "btc_dominance": 55.9,
+   "eth_dominance": 10.3,
+   "as_of": "2026-12-04T09:19:32+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
   "hacks": {
-   "total_usd_m": 7354.8,
-   "count": 126,
+   "total_usd_m": 7354.3,
+   "count": 122,
    "rows": [
     {
      "date": "2026-10-29",
@@ -1066,95 +1066,95 @@
   "trending": {
    "rows": [
     {
+     "id": "Qwen/Qwen4-35B-A3B",
+     "task": "image-text-to-text",
+     "likes": 2505,
+     "downloads": 12,
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
      "id": "Amazon-FMR/Ergo",
      "task": "text-generation",
-     "likes": 1899,
+     "likes": 2097,
      "downloads": 10312,
      "url": "https://huggingface.co/Amazon-FMR/Ergo"
     },
     {
      "id": "baidu/Unlimited-SVG",
      "task": "image-text-to-text",
-     "likes": 1518,
+     "likes": 1677,
      "downloads": 20060,
      "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
      "id": "thinkingmachines/Inkling-2-Mini",
      "task": "image-text-to-text",
-     "likes": 3975,
+     "likes": 4079,
      "downloads": 300528,
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
     },
     {
+     "id": "unsloth/Qwen4-35B-A3B-GGUF",
+     "task": "image-text-to-text",
+     "likes": 713,
+     "downloads": 0,
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    },
+    {
      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
      "task": "text-generation",
-     "likes": 1121,
+     "likes": 1187,
      "downloads": 962541,
      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
     },
     {
      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
      "task": "image-to-image",
-     "likes": 597,
+     "likes": 674,
      "downloads": 7870,
      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
     },
     {
-     "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-     "task": "text-generation",
-     "likes": 473,
-     "downloads": 261617,
-     "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
-    },
-    {
      "id": "Lightricks/LTX-2.5",
      "task": "image-to-video",
-     "likes": 13861,
+     "likes": 13971,
      "downloads": 3030400,
      "url": "https://huggingface.co/Lightricks/LTX-2.5"
     },
     {
-     "id": "SulphurAI/Sulphur-3",
-     "task": "",
-     "likes": 1357,
-     "downloads": 1189108,
-     "url": "https://huggingface.co/SulphurAI/Sulphur-3"
-    },
-    {
      "id": "ibm-granite/granite-docling-v2-2b",
      "task": "image-text-to-text",
-     "likes": 368,
+     "likes": 440,
      "downloads": 6054,
      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
     },
     {
      "id": "google/cellgemma-e4b",
      "task": "text-generation",
-     "likes": 377,
+     "likes": 445,
      "downloads": 6108,
      "url": "https://huggingface.co/google/cellgemma-e4b"
     },
     {
-     "id": "unsloth/Inkling-2-Mini-GGUF",
-     "task": "image-text-to-text",
-     "likes": 1723,
-     "downloads": 5151924,
-     "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+     "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+     "task": "text-generation",
+     "likes": 522,
+     "downloads": 261617,
+     "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
     },
     {
-     "id": "mistralai/Mistral-Multimodal-Embed-1B",
-     "task": "feature-extraction",
-     "likes": 305,
-     "downloads": 5017,
-     "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+     "id": "unsloth/Inkling-2-Mini-GGUF",
+     "task": "image-text-to-text",
+     "likes": 1775,
+     "downloads": 5151924,
+     "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
     }
    ],
    "source": "Hugging Face",
    "url": "https://huggingface.co/models?sort=trending"
   },
   "arxiv": {
-   "today": 267,
+   "today": 298,
    "history": [
     [
      "2026-12-01",
@@ -1167,6 +1167,10 @@
     [
      "2026-12-03",
      267
+    ],
+    [
+     "2026-12-04",
+     298
     ]
    ],
    "categories": "cs.AI, cs.LG, cs.CL",
@@ -1184,6 +1188,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-03T17:37:01+00:00",
- "generated_at": "2026-12-03T17:37:01+00:00"
+ "fetched_at": "2026-12-04T09:17:55+00:00",
+ "generated_at": "2026-12-04T09:17:55+00:00"
 }
