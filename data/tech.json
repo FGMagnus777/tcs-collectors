@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-04",
-     279.47
+     279.5
     ]
    ],
    "source": "DefiLlama",
@@ -975,11 +975,11 @@
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1834.7,
-   "change_24h": -8.4,
-   "btc_dominance": 55.9,
+   "market_cap_usd_b": 1823.9,
+   "change_24h": -7.14,
+   "btc_dominance": 54.8,
    "eth_dominance": 10.3,
-   "as_of": "2026-12-04T09:19:32+00:00",
+   "as_of": "2026-12-04T18:11:25+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,86 +1068,86 @@
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 2505,
+     "likes": 3783,
      "downloads": 12,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "Amazon-FMR/Ergo",
      "task": "text-generation",
-     "likes": 2097,
+     "likes": 2178,
      "downloads": 10312,
      "url": "https://huggingface.co/Amazon-FMR/Ergo"
     },
     {
      "id": "baidu/Unlimited-SVG",
      "task": "image-text-to-text",
-     "likes": 1677,
+     "likes": 1740,
      "downloads": 20060,
      "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
-     "id": "thinkingmachines/Inkling-2-Mini",
-     "task": "image-text-to-text",
-     "likes": 4079,
-     "downloads": 300528,
-     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-    },
-    {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 713,
+     "likes": 1206,
      "downloads": 0,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
+     "id": "thinkingmachines/Inkling-2-Mini",
+     "task": "image-text-to-text",
+     "likes": 4109,
+     "downloads": 300528,
+     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
      "task": "text-generation",
-     "likes": 1187,
+     "likes": 1200,
      "downloads": 962541,
      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
     },
     {
      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
      "task": "image-to-image",
-     "likes": 674,
+     "likes": 691,
      "downloads": 7870,
      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
     },
     {
-     "id": "Lightricks/LTX-2.5",
-     "task": "image-to-video",
-     "likes": 13971,
-     "downloads": 3030400,
-     "url": "https://huggingface.co/Lightricks/LTX-2.5"
-    },
-    {
      "id": "ibm-granite/granite-docling-v2-2b",
      "task": "image-text-to-text",
-     "likes": 440,
+     "likes": 467,
      "downloads": 6054,
      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
     },
     {
+     "id": "Lightricks/LTX-2.5",
+     "task": "image-to-video",
+     "likes": 14055,
+     "downloads": 3030400,
+     "url": "https://huggingface.co/Lightricks/LTX-2.5"
+    },
+    {
      "id": "google/cellgemma-e4b",
      "task": "text-generation",
-     "likes": 445,
+     "likes": 468,
      "downloads": 6108,
      "url": "https://huggingface.co/google/cellgemma-e4b"
     },
     {
-     "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-     "task": "text-generation",
-     "likes": 522,
-     "downloads": 261617,
-     "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
+     "id": "mistralai/Mistral-Multimodal-Embed-1B",
+     "task": "feature-extraction",
+     "likes": 396,
+     "downloads": 5017,
+     "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
     },
     {
-     "id": "unsloth/Inkling-2-Mini-GGUF",
-     "task": "image-text-to-text",
-     "likes": 1775,
-     "downloads": 5151924,
-     "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+     "id": "poseljacob/Inkling-2-Mini-tweet-v5",
+     "task": "",
+     "likes": 343,
+     "downloads": 0,
+     "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5"
     }
    ],
    "source": "Hugging Face",
@@ -1188,6 +1188,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-04T09:17:55+00:00",
- "generated_at": "2026-12-04T09:17:55+00:00"
+ "fetched_at": "2026-12-04T18:12:19+00:00",
+ "generated_at": "2026-12-04T18:12:19+00:00"
 }
