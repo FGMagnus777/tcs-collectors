@@ -4,10 +4,6 @@
    "unit": "USD billions",
    "points": [
     [
-     "2026-08-07",
-     295.15
-    ],
-    [
      "2026-08-08",
      295.19
     ],
@@ -481,7 +477,7 @@
     ],
     [
      "2026-12-04",
-     279.5
+     279.51
     ]
    ],
    "source": "DefiLlama",
@@ -490,10 +486,6 @@
   "tvl": {
    "unit": "USD billions",
    "points": [
-    [
-     "2026-08-07",
-     71.02
-    ],
     [
      "2026-08-08",
      71.21
@@ -968,24 +960,24 @@
     ],
     [
      "2026-12-04",
-     62.09
+     58.02
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1823.9,
-   "change_24h": -7.14,
-   "btc_dominance": 54.8,
-   "eth_dominance": 10.3,
-   "as_of": "2026-12-04T18:11:25+00:00",
+   "market_cap_usd_b": 1655.4,
+   "change_24h": -15.76,
+   "btc_dominance": 53.2,
+   "eth_dominance": 10.2,
+   "as_of": "2026-12-05T01:02:33+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
   "hacks": {
-   "total_usd_m": 7354.3,
-   "count": 122,
+   "total_usd_m": 7036.6,
+   "count": 124,
    "rows": [
     {
      "date": "2026-10-29",
@@ -1000,13 +992,6 @@
      "amount_m": 387.0,
      "technique": "Hot Wallet Key Compromised",
      "chain": "Ethereum, XRP, Tron, Zcash"
-    },
-    {
-     "date": "2026-09-06",
-     "name": "Liquid Network",
-     "amount_m": 320.0,
-     "technique": "Unbacked Cross-Chain Mint",
-     "chain": "Liquid"
     },
     {
      "date": "2026-10-09",
@@ -1056,6 +1041,13 @@
      "amount_m": 9.87,
      "technique": "Unbacked Mint",
      "chain": "ApeChain, Ethereum"
+    },
+    {
+     "date": "2026-09-24",
+     "name": "Duelbits",
+     "amount_m": 7.0,
+     "technique": "Hot Wallet Key Compromised",
+     "chain": "Ethereum, BSC, Bitcoin, Tron"
     }
    ],
    "source": "DefiLlama hacks database",
@@ -1068,86 +1060,86 @@
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 3783,
-     "downloads": 12,
+     "likes": 4268,
+     "downloads": 33535,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "Amazon-FMR/Ergo",
      "task": "text-generation",
-     "likes": 2178,
-     "downloads": 10312,
+     "likes": 2239,
+     "downloads": 17772,
      "url": "https://huggingface.co/Amazon-FMR/Ergo"
     },
     {
      "id": "baidu/Unlimited-SVG",
      "task": "image-text-to-text",
-     "likes": 1740,
-     "downloads": 20060,
+     "likes": 1811,
+     "downloads": 23118,
      "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 1206,
-     "downloads": 0,
+     "likes": 1424,
+     "downloads": 3578373,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "thinkingmachines/Inkling-2-Mini",
      "task": "image-text-to-text",
-     "likes": 4109,
-     "downloads": 300528,
+     "likes": 3969,
+     "downloads": 326255,
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
     },
     {
      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
      "task": "text-generation",
-     "likes": 1200,
-     "downloads": 962541,
+     "likes": 1242,
+     "downloads": 1053547,
      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
     },
     {
      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
      "task": "image-to-image",
-     "likes": 691,
-     "downloads": 7870,
+     "likes": 721,
+     "downloads": 8980,
      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
     },
     {
      "id": "ibm-granite/granite-docling-v2-2b",
      "task": "image-text-to-text",
-     "likes": 467,
-     "downloads": 6054,
+     "likes": 504,
+     "downloads": 9540,
      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
-    },
-    {
-     "id": "Lightricks/LTX-2.5",
-     "task": "image-to-video",
-     "likes": 14055,
-     "downloads": 3030400,
-     "url": "https://huggingface.co/Lightricks/LTX-2.5"
     },
     {
      "id": "google/cellgemma-e4b",
      "task": "text-generation",
-     "likes": 468,
-     "downloads": 6108,
+     "likes": 516,
+     "downloads": 11348,
      "url": "https://huggingface.co/google/cellgemma-e4b"
-    },
-    {
-     "id": "mistralai/Mistral-Multimodal-Embed-1B",
-     "task": "feature-extraction",
-     "likes": 396,
-     "downloads": 5017,
-     "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
     },
     {
      "id": "poseljacob/Inkling-2-Mini-tweet-v5",
      "task": "",
-     "likes": 343,
+     "likes": 375,
      "downloads": 0,
      "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5"
+    },
+    {
+     "id": "google/medgemma-2-26B-A4B-it",
+     "task": "image-text-to-text",
+     "likes": 273,
+     "downloads": 2280,
+     "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+    },
+    {
+     "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+     "task": "",
+     "likes": 305,
+     "downloads": 0,
+     "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next"
     }
    ],
    "source": "Hugging Face",
@@ -1171,6 +1163,10 @@
     [
      "2026-12-04",
      298
+    ],
+    [
+     "2026-12-05",
+     298
     ]
    ],
    "categories": "cs.AI, cs.LG, cs.CL",
@@ -1188,6 +1184,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-04T18:12:19+00:00",
- "generated_at": "2026-12-04T18:12:19+00:00"
+ "fetched_at": "2026-12-05T00:55:09+00:00",
+ "generated_at": "2026-12-05T00:55:09+00:00"
 }
