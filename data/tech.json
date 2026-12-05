@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-05",
-     278.91
+     278.92
     ]
    ],
    "source": "DefiLlama",
@@ -968,18 +968,18 @@
     ],
     [
      "2026-12-05",
-     55.3
+     56.43
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1657.2,
-   "change_24h": -12.77,
-   "btc_dominance": 53.4,
+   "market_cap_usd_b": 1621.3,
+   "change_24h": -7.74,
+   "btc_dominance": 52.7,
    "eth_dominance": 9.9,
-   "as_of": "2026-12-05T17:35:31+00:00",
+   "as_of": "2026-12-05T23:26:34+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,86 +1068,86 @@
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 4967,
+     "likes": 5163,
      "downloads": 63617,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "Amazon-FMR/Ergo",
      "task": "text-generation",
-     "likes": 2325,
+     "likes": 2361,
      "downloads": 20274,
      "url": "https://huggingface.co/Amazon-FMR/Ergo"
     },
     {
-     "id": "baidu/Unlimited-SVG",
-     "task": "image-text-to-text",
-     "likes": 1890,
-     "downloads": 24016,
-     "url": "https://huggingface.co/baidu/Unlimited-SVG"
-    },
-    {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 1709,
+     "likes": 1808,
      "downloads": 7423061,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
+     "id": "baidu/Unlimited-SVG",
+     "task": "image-text-to-text",
+     "likes": 1928,
+     "downloads": 24016,
+     "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    },
+    {
      "id": "thinkingmachines/Inkling-2-Mini",
      "task": "image-text-to-text",
-     "likes": 3977,
+     "likes": 4001,
      "downloads": 335645,
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
     },
     {
      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
      "task": "text-generation",
-     "likes": 1264,
+     "likes": 1293,
      "downloads": 1100607,
      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
     },
     {
-     "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-     "task": "image-to-image",
-     "likes": 745,
-     "downloads": 9381,
-     "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
-    },
-    {
      "id": "ibm-granite/granite-docling-v2-2b",
      "task": "image-text-to-text",
-     "likes": 530,
+     "likes": 556,
      "downloads": 10472,
      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
     },
     {
+     "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+     "task": "image-to-image",
+     "likes": 782,
+     "downloads": 9381,
+     "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+    },
+    {
      "id": "google/cellgemma-e4b",
      "task": "text-generation",
-     "likes": 548,
+     "likes": 583,
      "downloads": 12619,
      "url": "https://huggingface.co/google/cellgemma-e4b"
     },
     {
-     "id": "Qwen/Qwen4-35B-A3B-FP8",
-     "task": "image-text-to-text",
-     "likes": 480,
-     "downloads": 36015,
-     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
-    },
-    {
      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 586,
+     "likes": 687,
      "downloads": 472538,
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
-     "id": "poseljacob/Inkling-2-Mini-tweet-v5",
-     "task": "",
-     "likes": 417,
-     "downloads": 0,
-     "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5"
+     "id": "google/medgemma-2-26B-A4B-it",
+     "task": "image-text-to-text",
+     "likes": 356,
+     "downloads": 3509,
+     "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+    },
+    {
+     "id": "openbmb/MiniCPM5-15B-A2.5B",
+     "task": "text-generation",
+     "likes": 732,
+     "downloads": 6248,
+     "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
     }
    ],
    "source": "Hugging Face",
@@ -1192,6 +1192,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-05T17:29:41+00:00",
- "generated_at": "2026-12-05T17:29:41+00:00"
+ "fetched_at": "2026-12-05T23:24:34+00:00",
+ "generated_at": "2026-12-05T23:24:34+00:00"
 }
