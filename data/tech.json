@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-05",
-     278.85
+     278.91
     ]
    ],
    "source": "DefiLlama",
@@ -728,7 +728,7 @@
     ],
     [
      "2026-10-06",
-     93.26
+     93.27
     ],
     [
      "2026-10-07",
@@ -812,7 +812,7 @@
     ],
     [
      "2026-10-27",
-     84.65
+     84.66
     ],
     [
      "2026-10-28",
@@ -924,7 +924,7 @@
     ],
     [
      "2026-11-24",
-     69.23
+     69.24
     ],
     [
      "2026-11-25",
@@ -960,7 +960,7 @@
     ],
     [
      "2026-12-03",
-     66.48
+     66.49
     ],
     [
      "2026-12-04",
@@ -968,18 +968,18 @@
     ],
     [
      "2026-12-05",
-     57.66
+     55.3
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1692.7,
-   "change_24h": -10.03,
-   "btc_dominance": 53.5,
-   "eth_dominance": 10.2,
-   "as_of": "2026-12-05T08:33:49+00:00",
+   "market_cap_usd_b": 1657.2,
+   "change_24h": -12.77,
+   "btc_dominance": 53.4,
+   "eth_dominance": 9.9,
+   "as_of": "2026-12-05T17:35:31+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,86 +1068,86 @@
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 4586,
-     "downloads": 33535,
+     "likes": 4967,
+     "downloads": 63617,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "Amazon-FMR/Ergo",
      "task": "text-generation",
-     "likes": 2277,
-     "downloads": 17772,
+     "likes": 2325,
+     "downloads": 20274,
      "url": "https://huggingface.co/Amazon-FMR/Ergo"
     },
     {
      "id": "baidu/Unlimited-SVG",
      "task": "image-text-to-text",
-     "likes": 1841,
-     "downloads": 23118,
+     "likes": 1890,
+     "downloads": 24016,
      "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 1537,
-     "downloads": 3578373,
+     "likes": 1709,
+     "downloads": 7423061,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "thinkingmachines/Inkling-2-Mini",
      "task": "image-text-to-text",
-     "likes": 3982,
-     "downloads": 326255,
+     "likes": 3977,
+     "downloads": 335645,
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
     },
     {
      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
      "task": "text-generation",
-     "likes": 1249,
-     "downloads": 1053547,
+     "likes": 1264,
+     "downloads": 1100607,
      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
     },
     {
      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
      "task": "image-to-image",
-     "likes": 729,
-     "downloads": 8980,
+     "likes": 745,
+     "downloads": 9381,
      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
     },
     {
      "id": "ibm-granite/granite-docling-v2-2b",
      "task": "image-text-to-text",
-     "likes": 515,
-     "downloads": 9540,
+     "likes": 530,
+     "downloads": 10472,
      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
     },
     {
      "id": "google/cellgemma-e4b",
      "task": "text-generation",
-     "likes": 529,
-     "downloads": 11348,
+     "likes": 548,
+     "downloads": 12619,
      "url": "https://huggingface.co/google/cellgemma-e4b"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B-FP8",
      "task": "image-text-to-text",
-     "likes": 455,
-     "downloads": 18379,
+     "likes": 480,
+     "downloads": 36015,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
+    },
+    {
+     "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "task": "image-text-to-text",
+     "likes": 586,
+     "downloads": 472538,
+     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
      "id": "poseljacob/Inkling-2-Mini-tweet-v5",
      "task": "",
-     "likes": 382,
+     "likes": 417,
      "downloads": 0,
      "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5"
-    },
-    {
-     "id": "google/medgemma-2-26B-A4B-it",
-     "task": "image-text-to-text",
-     "likes": 291,
-     "downloads": 2280,
-     "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
     }
    ],
    "source": "Hugging Face",
@@ -1192,6 +1192,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-05T08:36:03+00:00",
- "generated_at": "2026-12-05T08:36:03+00:00"
+ "fetched_at": "2026-12-05T17:29:41+00:00",
+ "generated_at": "2026-12-05T17:29:41+00:00"
 }
