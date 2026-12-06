@@ -1,7 +1,7 @@
 {
  "collector": "attention",
- "fetched_at": "2026-12-06T04:06:54+00:00",
- "generated_at": "2026-12-06T04:06:54+00:00",
+ "fetched_at": "2026-12-06T13:21:33+00:00",
+ "generated_at": "2026-12-06T13:21:33+00:00",
  "wikipedia": {
   "ok": 62,
   "total": 62,
@@ -4291,7 +4291,7 @@
     "LLM",
     "OpenAI"
    ],
-   "stories24": 210
+   "stories24": 187
   },
   "web3": {
    "queries": [
@@ -4299,13 +4299,13 @@
     "crypto",
     "stablecoin"
    ],
-   "stories24": 43
+   "stories24": 37
   },
   "markets": {
    "queries": [
     "stock market"
    ],
-   "stories24": 1
+   "stories24": 0
   },
   "democracy": {
    "queries": [
@@ -4497,7 +4497,7 @@
    }
   },
   "note": "Percent of all online news articles monitored by GDELT worldwide that match the query, daily average.",
-  "fetched_at": "2026-12-05T17:29:41+00:00"
+  "fetched_at": "2026-12-06T05:21:33+00:00"
  },
- "gdelt_ran": false
+ "gdelt_ran": true
 }
