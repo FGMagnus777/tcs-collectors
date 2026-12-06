@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-06",
-     278.07
+     278.11
     ]
    ],
    "source": "DefiLlama",
@@ -952,11 +952,11 @@
     ],
     [
      "2026-12-02",
-     67.27
+     67.26
     ],
     [
      "2026-12-03",
-     66.49
+     66.48
     ],
     [
      "2026-12-04",
@@ -968,24 +968,24 @@
     ],
     [
      "2026-12-06",
-     57.91
+     58.82
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1702.3,
-   "change_24h": 4.57,
-   "btc_dominance": 54.8,
-   "eth_dominance": 10.2,
-   "as_of": "2026-12-06T13:28:54+00:00",
+   "market_cap_usd_b": 1737.6,
+   "change_24h": 3.33,
+   "btc_dominance": 53.8,
+   "eth_dominance": 10.1,
+   "as_of": "2026-12-06T21:30:20+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
   "hacks": {
-   "total_usd_m": 7036.4,
-   "count": 123,
+   "total_usd_m": 7038.8,
+   "count": 127,
    "rows": [
     {
      "date": "2026-10-29",
@@ -1068,86 +1068,86 @@
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 5542,
+     "likes": 5776,
      "downloads": 102783,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "Amazon-FMR/Ergo",
      "task": "text-generation",
-     "likes": 2436,
+     "likes": 2482,
      "downloads": 22534,
      "url": "https://huggingface.co/Amazon-FMR/Ergo"
     },
     {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 1978,
+     "likes": 2078,
      "downloads": 11246009,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "baidu/Unlimited-SVG",
      "task": "image-text-to-text",
-     "likes": 2402,
+     "likes": 2466,
      "downloads": 25432,
      "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
      "id": "thinkingmachines/Inkling-2-Mini",
      "task": "image-text-to-text",
-     "likes": 4001,
+     "likes": 4016,
      "downloads": 350195,
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
     },
     {
      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 875,
+     "likes": 1051,
      "downloads": 1876298,
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
-     "id": "ibm-granite/granite-docling-v2-2b",
-     "task": "image-text-to-text",
-     "likes": 609,
-     "downloads": 12872,
-     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
-    },
-    {
-     "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-     "task": "text-generation",
-     "likes": 1317,
-     "downloads": 1163594,
-     "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
-    },
-    {
      "id": "google/cellgemma-e4b",
      "task": "text-generation",
-     "likes": 611,
+     "likes": 620,
      "downloads": 14517,
      "url": "https://huggingface.co/google/cellgemma-e4b"
     },
     {
-     "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-     "task": "image-to-image",
-     "likes": 833,
-     "downloads": 10023,
-     "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+     "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+     "task": "text-generation",
+     "likes": 1324,
+     "downloads": 1163594,
+     "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
     },
     {
-     "id": "google/medgemma-2-26B-A4B-it",
+     "id": "Qwen/Qwen4-35B-A3B-FP8",
      "task": "image-text-to-text",
-     "likes": 399,
-     "downloads": 5446,
-     "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+     "likes": 545,
+     "downloads": 62978,
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
+    },
+    {
+     "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "task": "text-generation",
+     "likes": 432,
+     "downloads": 0,
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
     },
     {
      "id": "openbmb/MiniCPM5-15B-A2.5B",
      "task": "text-generation",
-     "likes": 845,
+     "likes": 865,
      "downloads": 11332,
      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+    },
+    {
+     "id": "ibm-granite/granite-docling-v2-2b",
+     "task": "image-text-to-text",
+     "likes": 664,
+     "downloads": 12872,
+     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
     }
    ],
    "source": "Hugging Face",
@@ -1192,6 +1192,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-06T13:21:33+00:00",
- "generated_at": "2026-12-06T13:21:33+00:00"
+ "fetched_at": "2026-12-06T21:24:19+00:00",
+ "generated_at": "2026-12-06T21:24:19+00:00"
 }

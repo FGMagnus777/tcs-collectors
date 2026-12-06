@@ -1,7 +1,7 @@
 {
  "collector": "attention",
- "fetched_at": "2026-12-06T13:21:33+00:00",
- "generated_at": "2026-12-06T13:21:33+00:00",
+ "fetched_at": "2026-12-06T21:24:19+00:00",
+ "generated_at": "2026-12-06T21:24:19+00:00",
  "wikipedia": {
   "ok": 62,
   "total": 62,
@@ -4291,7 +4291,7 @@
     "LLM",
     "OpenAI"
    ],
-   "stories24": 187
+   "stories24": 194
   },
   "web3": {
    "queries": [
@@ -4299,24 +4299,24 @@
     "crypto",
     "stablecoin"
    ],
-   "stories24": 37
+   "stories24": 30
   },
   "markets": {
    "queries": [
     "stock market"
    ],
-   "stories24": 0
+   "stories24": 4
   },
   "democracy": {
    "queries": [
     "censorship",
     "surveillance"
    ],
-   "stories24": 2
+   "stories24": 3
   }
  },
  "gdelt": {
-  "ok": 5,
+  "ok": 6,
   "trackers": {
    "brics": {
     "query": "BRICS",
@@ -4355,14 +4355,6 @@
     "query": "\"artificial intelligence\"",
     "series": [
      [
-      "20261128",
-      2.7856
-     ],
-     [
-      "20261129",
-      2.6003
-     ],
-     [
       "20261130",
       3.4929
      ],
@@ -4384,7 +4376,7 @@
      ],
      [
       "20261205",
-      4.3825
+      4.0244
      ]
     ]
    },
@@ -4494,10 +4486,39 @@
       3.1157
      ]
     ]
+   },
+   "us-russia": {
+    "query": "Trump Putin",
+    "series": [
+     [
+      "20261130",
+      0.3022
+     ],
+     [
+      "20261201",
+      0.2333
+     ],
+     [
+      "20261202",
+      0.1449
+     ],
+     [
+      "20261203",
+      0.2451
+     ],
+     [
+      "20261204",
+      0.3129
+     ],
+     [
+      "20261205",
+      0.1966
+     ]
+    ]
    }
   },
   "note": "Percent of all online news articles monitored by GDELT worldwide that match the query, daily average.",
-  "fetched_at": "2026-12-06T05:21:33+00:00"
+  "fetched_at": "2026-12-06T21:24:19+00:00"
  },
  "gdelt_ran": true
 }
