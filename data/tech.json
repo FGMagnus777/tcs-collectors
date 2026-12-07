@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-07",
-     278.52
+     278.57
     ]
    ],
    "source": "DefiLlama",
@@ -964,22 +964,22 @@
     ],
     [
      "2026-12-06",
-     56.43
+     56.3
     ],
     [
      "2026-12-07",
-     58.37
+     59.7
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1747.4,
-   "change_24h": 2.73,
-   "btc_dominance": 54.0,
-   "eth_dominance": 10.2,
-   "as_of": "2026-12-07T02:41:31+00:00",
+   "market_cap_usd_b": 1728.6,
+   "change_24h": 0.86,
+   "btc_dominance": 55.0,
+   "eth_dominance": 10.4,
+   "as_of": "2026-12-07T12:13:00+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,93 +1068,93 @@
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 5897,
+     "likes": 6143,
      "downloads": 102783,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "Amazon-FMR/Ergo",
      "task": "text-generation",
-     "likes": 2495,
+     "likes": 2591,
      "downloads": 22534,
      "url": "https://huggingface.co/Amazon-FMR/Ergo"
     },
     {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 2145,
+     "likes": 2273,
      "downloads": 11246009,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "baidu/Unlimited-SVG",
      "task": "image-text-to-text",
-     "likes": 2497,
+     "likes": 2619,
      "downloads": 25432,
      "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
-     "id": "thinkingmachines/Inkling-2-Mini",
-     "task": "image-text-to-text",
-     "likes": 4030,
-     "downloads": 350195,
-     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-    },
-    {
      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 1105,
+     "likes": 1261,
      "downloads": 1876298,
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
-     "id": "google/cellgemma-e4b",
-     "task": "text-generation",
-     "likes": 636,
-     "downloads": 14517,
-     "url": "https://huggingface.co/google/cellgemma-e4b"
-    },
-    {
      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "task": "text-generation",
-     "likes": 559,
+     "likes": 710,
      "downloads": 0,
      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
     },
     {
+     "id": "google/cellgemma-e4b",
+     "task": "text-generation",
+     "likes": 678,
+     "downloads": 14517,
+     "url": "https://huggingface.co/google/cellgemma-e4b"
+    },
+    {
      "id": "Qwen/Qwen4-35B-A3B-FP8",
      "task": "image-text-to-text",
-     "likes": 554,
+     "likes": 611,
      "downloads": 62978,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
     },
     {
      "id": "google/medgemma-2-26B-A4B-it",
      "task": "image-text-to-text",
-     "likes": 467,
+     "likes": 519,
      "downloads": 5446,
      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
     },
     {
+     "id": "thinkingmachines/Inkling-2-Mini",
+     "task": "image-text-to-text",
+     "likes": 4545,
+     "downloads": 350195,
+     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
      "id": "openbmb/MiniCPM5-15B-A2.5B",
      "task": "text-generation",
-     "likes": 884,
+     "likes": 935,
      "downloads": 11332,
      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
     },
     {
-     "id": "strata-engine/Qwen4-35B-A3B-Strata",
-     "task": "text-generation",
-     "likes": 303,
-     "downloads": 593545,
-     "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata"
+     "id": "ibm-granite/granite-docling-v2-2b",
+     "task": "image-text-to-text",
+     "likes": 733,
+     "downloads": 12872,
+     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
     }
    ],
    "source": "Hugging Face",
    "url": "https://huggingface.co/models?sort=trending"
   },
   "arxiv": {
-   "today": 0,
+   "today": 262,
    "history": [
     [
      "2026-12-01",
@@ -1175,6 +1175,10 @@
     [
      "2026-12-05",
      298
+    ],
+    [
+     "2026-12-07",
+     262
     ]
    ],
    "categories": "cs.AI, cs.LG, cs.CL",
@@ -1192,6 +1196,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-07T02:42:52+00:00",
- "generated_at": "2026-12-07T02:42:52+00:00"
+ "fetched_at": "2026-12-07T12:07:48+00:00",
+ "generated_at": "2026-12-07T12:07:48+00:00"
 }
