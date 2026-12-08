@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-08",
-     279.43
+     279.39
     ]
    ],
    "source": "DefiLlama",
@@ -528,7 +528,7 @@
     ],
     [
      "2026-08-20",
-     77.69
+     77.7
     ],
     [
      "2026-08-21",
@@ -564,7 +564,7 @@
     ],
     [
      "2026-08-29",
-     82.53
+     82.54
     ],
     [
      "2026-08-30",
@@ -844,7 +844,7 @@
     ],
     [
      "2026-11-07",
-     80.21
+     80.22
     ],
     [
      "2026-11-08",
@@ -968,18 +968,18 @@
     ],
     [
      "2026-12-08",
-     59.11
+     58.8
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1736.2,
-   "change_24h": -2.82,
-   "btc_dominance": 55.3,
-   "eth_dominance": 10.2,
-   "as_of": "2026-12-08T12:27:13+00:00",
+   "market_cap_usd_b": 1749.1,
+   "change_24h": -3.17,
+   "btc_dominance": 54.3,
+   "eth_dominance": 10.0,
+   "as_of": "2026-12-08T23:49:08+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,86 +1068,86 @@
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 6686,
+     "likes": 6978,
      "downloads": 155467,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 2556,
+     "likes": 2696,
      "downloads": 17046819,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "Amazon-FMR/Ergo",
      "task": "text-generation",
-     "likes": 2664,
+     "likes": 2722,
      "downloads": 31798,
      "url": "https://huggingface.co/Amazon-FMR/Ergo"
     },
     {
-     "id": "baidu/Unlimited-SVG",
-     "task": "image-text-to-text",
-     "likes": 2742,
-     "downloads": 30993,
-     "url": "https://huggingface.co/baidu/Unlimited-SVG"
-    },
-    {
      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 1512,
+     "likes": 1669,
      "downloads": 4287411,
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "task": "image-text-to-text",
-     "likes": 912,
+     "likes": 1041,
      "downloads": 951905,
      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
     },
     {
+     "id": "baidu/Unlimited-SVG",
+     "task": "image-text-to-text",
+     "likes": 2817,
+     "downloads": 30993,
+     "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    },
+    {
      "id": "thinkingmachines/Inkling-2-Mini",
      "task": "image-text-to-text",
-     "likes": 4066,
+     "likes": 4124,
      "downloads": 382728,
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
     },
     {
-     "id": "google/cellgemma-e4b",
-     "task": "text-generation",
-     "likes": 699,
-     "downloads": 18170,
-     "url": "https://huggingface.co/google/cellgemma-e4b"
-    },
-    {
      "id": "CohereLabs/cohere-transcribe-2.0",
      "task": "automatic-speech-recognition",
-     "likes": 348,
+     "likes": 459,
      "downloads": 3334,
      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
     },
     {
      "id": "openbmb/MiniCPM5-15B-A2.5B",
      "task": "text-generation",
-     "likes": 981,
+     "likes": 1028,
      "downloads": 22164,
      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
     },
     {
+     "id": "black-forest-labs/flung-8b",
+     "task": "text-generation",
+     "likes": 387,
+     "downloads": 2890,
+     "url": "https://huggingface.co/black-forest-labs/flung-8b"
+    },
+    {
      "id": "google/medgemma-2-E4B-it",
      "task": "any-to-any",
-     "likes": 423,
+     "likes": 476,
      "downloads": 6873,
      "url": "https://huggingface.co/google/medgemma-2-E4B-it"
     },
     {
-     "id": "black-forest-labs/flung-8b",
-     "task": "text-generation",
-     "likes": 332,
-     "downloads": 2890,
-     "url": "https://huggingface.co/black-forest-labs/flung-8b"
+     "id": "sliderforthewin/Looped-Qwen4-35B-A3B",
+     "task": "",
+     "likes": 342,
+     "downloads": 0,
+     "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B"
     }
    ],
    "source": "Hugging Face",
@@ -1200,6 +1200,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-08T12:31:41+00:00",
- "generated_at": "2026-12-08T12:31:41+00:00"
+ "fetched_at": "2026-12-08T23:45:44+00:00",
+ "generated_at": "2026-12-08T23:45:44+00:00"
 }
