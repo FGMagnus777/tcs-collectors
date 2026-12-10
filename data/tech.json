@@ -4,10 +4,6 @@
    "unit": "USD billions",
    "points": [
     [
-     "2026-08-12",
-     295.27
-    ],
-    [
      "2026-08-13",
      295.36
     ],
@@ -482,6 +478,10 @@
     [
      "2026-12-09",
      280.21
+    ],
+    [
+     "2026-12-10",
+     280.78
     ]
    ],
    "source": "DefiLlama",
@@ -490,10 +490,6 @@
   "tvl": {
    "unit": "USD billions",
    "points": [
-    [
-     "2026-08-12",
-     70.81
-    ],
     [
      "2026-08-13",
      70.89
@@ -968,24 +964,28 @@
     ],
     [
      "2026-12-09",
-     60.46
+     58.76
+    ],
+    [
+     "2026-12-10",
+     59.25
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1840.4,
-   "change_24h": 1.56,
+   "market_cap_usd_b": 1746.9,
+   "change_24h": -3.02,
    "btc_dominance": 55.4,
-   "eth_dominance": 10.1,
-   "as_of": "2026-12-09T23:43:50+00:00",
+   "eth_dominance": 10.3,
+   "as_of": "2026-12-10T11:36:15+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
   "hacks": {
-   "total_usd_m": 7046.2,
-   "count": 126,
+   "total_usd_m": 7046.1,
+   "count": 127,
    "rows": [
     {
      "date": "2026-10-29",
@@ -1068,93 +1068,93 @@
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 7509,
-     "downloads": 185717,
+     "likes": 7706,
+     "downloads": 214555,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 3012,
-     "downloads": 19657794,
+     "likes": 3102,
+     "downloads": 22053345,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 2063,
-     "downloads": 5282855,
+     "likes": 2215,
+     "downloads": 6120465,
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "task": "image-text-to-text",
-     "likes": 1289,
-     "downloads": 1597387,
+     "likes": 1352,
+     "downloads": 2238683,
      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
     },
     {
      "id": "baidu/Unlimited-SVG",
      "task": "image-text-to-text",
-     "likes": 2985,
-     "downloads": 33180,
+     "likes": 3022,
+     "downloads": 35075,
      "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
      "id": "Amazon-FMR/Ergo",
      "task": "text-generation",
-     "likes": 2883,
-     "downloads": 35188,
+     "likes": 2909,
+     "downloads": 39690,
      "url": "https://huggingface.co/Amazon-FMR/Ergo"
     },
     {
      "id": "openbmb/MiniCPM5-15B-A2.5B",
      "task": "text-generation",
-     "likes": 1169,
-     "downloads": 28078,
+     "likes": 1198,
+     "downloads": 33718,
      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
     },
     {
      "id": "CohereLabs/cohere-transcribe-2.0",
      "task": "automatic-speech-recognition",
-     "likes": 669,
-     "downloads": 10709,
+     "likes": 724,
+     "downloads": 15019,
      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B-FP8",
      "task": "image-text-to-text",
-     "likes": 838,
-     "downloads": 141511,
+     "likes": 868,
+     "downloads": 156790,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
     },
     {
      "id": "google/medgemma-2-26B-A4B-it",
      "task": "image-text-to-text",
-     "likes": 746,
-     "downloads": 9070,
+     "likes": 779,
+     "downloads": 9906,
      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
     },
     {
-     "id": "strata-engine/Qwen4-35B-A3B-Strata",
-     "task": "text-generation",
-     "likes": 747,
-     "downloads": 1178393,
-     "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata"
+     "id": "ideogram-ai/Ideogram-4.6-dev",
+     "task": "image-to-image",
+     "likes": 474,
+     "downloads": 1481,
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
     },
     {
-     "id": "thinkingmachines/Inkling-2-Mini",
-     "task": "image-text-to-text",
-     "likes": 4182,
-     "downloads": 399778,
-     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+     "id": "Nanbeige/Nanbeige4.3-3B",
+     "task": "text-generation",
+     "likes": 542,
+     "downloads": 2847,
+     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
     }
    ],
    "source": "Hugging Face",
    "url": "https://huggingface.co/models?sort=trending"
   },
   "arxiv": {
-   "today": 352,
+   "today": 280,
    "history": [
     [
      "2026-12-01",
@@ -1187,6 +1187,10 @@
     [
      "2026-12-09",
      352
+    ],
+    [
+     "2026-12-10",
+     280
     ]
    ],
    "categories": "cs.AI, cs.LG, cs.CL",
@@ -1204,6 +1208,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-09T23:34:28+00:00",
- "generated_at": "2026-12-09T23:34:28+00:00"
+ "fetched_at": "2026-12-10T11:34:04+00:00",
+ "generated_at": "2026-12-10T11:34:04+00:00"
 }
