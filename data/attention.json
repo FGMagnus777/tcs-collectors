@@ -1,21 +1,17 @@
 {
  "collector": "attention",
- "fetched_at": "2026-12-10T11:34:04+00:00",
- "generated_at": "2026-12-10T11:34:04+00:00",
+ "fetched_at": "2026-12-11T04:45:11+00:00",
+ "generated_at": "2026-12-11T04:45:11+00:00",
  "wikipedia": {
   "ok": 62,
   "total": 62,
-  "through": "20261209",
+  "through": "20261210",
   "trackers": {
    "elections": [
     {
      "title": "2026 United States elections",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_elections",
      "series": [
-      [
-       "20261126",
-       23314
-      ],
       [
        "20261127",
        22102
@@ -67,19 +63,19 @@
       [
        "20261209",
        16384
+      ],
+      [
+       "20261210",
+       15275
       ]
      ],
-     "views_7d": 128756,
-     "change_7d": -14.8
+     "views_7d": 124416,
+     "change_7d": -15.6
     },
     {
      "title": "2026 United States Senate elections",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections",
      "series": [
-      [
-       "20261126",
-       13974
-      ],
       [
        "20261127",
        13480
@@ -131,19 +127,19 @@
       [
        "20261209",
        11218
+      ],
+      [
+       "20261210",
+       9980
       ]
      ],
-     "views_7d": 81106,
-     "change_7d": -13.3
+     "views_7d": 79671,
+     "change_7d": -12.4
     },
     {
      "title": "2026 United States House of Representatives elections",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
      "series": [
-      [
-       "20261126",
-       18747
-      ],
       [
        "20261127",
        17245
@@ -191,19 +187,23 @@
       [
        "20261208",
        12150
+      ],
+      [
+       "20261209",
+       11922
+      ],
+      [
+       "20261210",
+       10956
       ]
      ],
-     "views_7d": 107107,
-     "change_7d": 6.1
+     "views_7d": 99852,
+     "change_7d": -11.1
     },
     {
      "title": "2028 United States presidential election",
      "url": "https://en.wikipedia.org/wiki/2028_United_States_presidential_election",
      "series": [
-      [
-       "20261126",
-       8261
-      ],
       [
        "20261127",
        9115
@@ -255,19 +255,19 @@
       [
        "20261209",
        17657
+      ],
+      [
+       "20261210",
+       13308
       ]
      ],
-     "views_7d": 82935,
-     "change_7d": 31.7
+     "views_7d": 87542,
+     "change_7d": 38.0
     },
     {
      "title": "List of elections in 2026",
      "url": "https://en.wikipedia.org/wiki/List_of_elections_in_2026",
      "series": [
-      [
-       "20261126",
-       1440
-      ],
       [
        "20261127",
        1591
@@ -315,10 +315,18 @@
       [
        "20261208",
        1930
+      ],
+      [
+       "20261209",
+       1551
+      ],
+      [
+       "20261210",
+       1383
       ]
      ],
-     "views_7d": 11203,
-     "change_7d": -17.6
+     "views_7d": 10977,
+     "change_7d": -28.3
     }
    ],
    "democracy": [
@@ -326,10 +334,6 @@
      "title": "Authoritarianism",
      "url": "https://en.wikipedia.org/wiki/Authoritarianism",
      "series": [
-      [
-       "20261126",
-       654
-      ],
       [
        "20261127",
        676
@@ -381,19 +385,19 @@
       [
        "20261209",
        861
+      ],
+      [
+       "20261210",
+       787
       ]
      ],
-     "views_7d": 5741,
-     "change_7d": 12.3
+     "views_7d": 5705,
+     "change_7d": 8.0
     },
     {
      "title": "Democratic backsliding",
      "url": "https://en.wikipedia.org/wiki/Democratic_backsliding",
      "series": [
-      [
-       "20261126",
-       338
-      ],
       [
        "20261127",
        388
@@ -441,19 +445,23 @@
       [
        "20261208",
        456
+      ],
+      [
+       "20261209",
+       384
+      ],
+      [
+       "20261210",
+       524
       ]
      ],
-     "views_7d": 3057,
-     "change_7d": 30.5
+     "views_7d": 3013,
+     "change_7d": 1.9
     },
     {
      "title": "Freedom House",
      "url": "https://en.wikipedia.org/wiki/Freedom_House",
      "series": [
-      [
-       "20261126",
-       201
-      ],
       [
        "20261127",
        232
@@ -505,10 +513,14 @@
       [
        "20261209",
        211
+      ],
+      [
+       "20261210",
+       223
       ]
      ],
-     "views_7d": 1644,
-     "change_7d": -4.8
+     "views_7d": 1604,
+     "change_7d": -10.3
     }
    ],
    "eu-protests": [
@@ -516,10 +528,6 @@
      "title": "Protests against Donald Trump",
      "url": "https://en.wikipedia.org/wiki/Protests_against_Donald_Trump",
      "series": [
-      [
-       "20261126",
-       92
-      ],
       [
        "20261127",
        80
@@ -571,19 +579,19 @@
       [
        "20261209",
        112
+      ],
+      [
+       "20261210",
+       96
       ]
      ],
-     "views_7d": 748,
-     "change_7d": 26.1
+     "views_7d": 726,
+     "change_7d": 17.3
     },
     {
      "title": "General strike",
      "url": "https://en.wikipedia.org/wiki/General_strike",
      "series": [
-      [
-       "20261126",
-       93
-      ],
       [
        "20261127",
        104
@@ -635,10 +643,14 @@
       [
        "20261209",
        102
+      ],
+      [
+       "20261210",
+       89
       ]
      ],
-     "views_7d": 725,
-     "change_7d": -13.2
+     "views_7d": 674,
+     "change_7d": -23.6
     }
    ],
    "markets": [
@@ -646,10 +658,6 @@
      "title": "Bitcoin",
      "url": "https://en.wikipedia.org/wiki/Bitcoin",
      "series": [
-      [
-       "20261126",
-       2406
-      ],
       [
        "20261127",
        2680
@@ -704,16 +712,12 @@
       ]
      ],
      "views_7d": 39711,
-     "change_7d": 98.9
+     "change_7d": 126.2
     },
     {
      "title": "Cryptocurrency",
      "url": "https://en.wikipedia.org/wiki/Cryptocurrency",
      "series": [
-      [
-       "20261126",
-       1127
-      ],
       [
        "20261127",
        1052
@@ -761,19 +765,23 @@
       [
        "20261208",
        1434
+      ],
+      [
+       "20261209",
+       1333
+      ],
+      [
+       "20261210",
+       1173
       ]
      ],
-     "views_7d": 10593,
-     "change_7d": 41.5
+     "views_7d": 10377,
+     "change_7d": 14.3
     },
     {
      "title": "Federal Reserve",
      "url": "https://en.wikipedia.org/wiki/Federal_Reserve",
      "series": [
-      [
-       "20261126",
-       675
-      ],
       [
        "20261127",
        722
@@ -821,19 +829,23 @@
       [
        "20261208",
        1146
+      ],
+      [
+       "20261209",
+       3255
+      ],
+      [
+       "20261210",
+       3082
       ]
      ],
-     "views_7d": 6745,
-     "change_7d": 62.6
+     "views_7d": 11242,
+     "change_7d": 111.6
     },
     {
      "title": "Price of oil",
      "url": "https://en.wikipedia.org/wiki/Price_of_oil",
      "series": [
-      [
-       "20261126",
-       58
-      ],
       [
        "20261127",
        79
@@ -881,19 +893,23 @@
       [
        "20261208",
        152
+      ],
+      [
+       "20261209",
+       82
+      ],
+      [
+       "20261210",
+       89
       ]
      ],
-     "views_7d": 747,
-     "change_7d": 74.5
+     "views_7d": 690,
+     "change_7d": 15.4
     },
     {
      "title": "Stock market",
      "url": "https://en.wikipedia.org/wiki/Stock_market",
      "series": [
-      [
-       "20261126",
-       478
-      ],
       [
        "20261127",
        492
@@ -941,10 +957,18 @@
       [
        "20261208",
        492
+      ],
+      [
+       "20261209",
+       509
+      ],
+      [
+       "20261210",
+       580
       ]
      ],
-     "views_7d": 3342,
-     "change_7d": 24.7
+     "views_7d": 3430,
+     "change_7d": 7.1
     }
    ],
    "brics": [
@@ -952,10 +976,6 @@
      "title": "BRICS",
      "url": "https://en.wikipedia.org/wiki/BRICS",
      "series": [
-      [
-       "20261126",
-       1650
-      ],
       [
        "20261127",
        1647
@@ -1007,19 +1027,19 @@
       [
        "20261209",
        1973
+      ],
+      [
+       "20261210",
+       1871
       ]
      ],
-     "views_7d": 15709,
-     "change_7d": 31.2
+     "views_7d": 15633,
+     "change_7d": 27.4
     },
     {
      "title": "New Development Bank",
      "url": "https://en.wikipedia.org/wiki/New_Development_Bank",
      "series": [
-      [
-       "20261126",
-       174
-      ],
       [
        "20261127",
        156
@@ -1067,10 +1087,18 @@
       [
        "20261208",
        130
+      ],
+      [
+       "20261209",
+       142
+      ],
+      [
+       "20261210",
+       170
       ]
      ],
-     "views_7d": 1109,
-     "change_7d": 15.0
+     "views_7d": 1077,
+     "change_7d": -5.0
     }
    ],
    "uae-2071": [
@@ -1078,10 +1106,6 @@
      "title": "United Arab Emirates",
      "url": "https://en.wikipedia.org/wiki/United_Arab_Emirates",
      "series": [
-      [
-       "20261126",
-       5472
-      ],
       [
        "20261127",
        5764
@@ -1133,19 +1157,19 @@
       [
        "20261209",
        5762
+      ],
+      [
+       "20261210",
+       5171
       ]
      ],
-     "views_7d": 42923,
-     "change_7d": -10.0
+     "views_7d": 41490,
+     "change_7d": -15.0
     },
     {
      "title": "Mohamed bin Zayed Al Nahyan",
      "url": "https://en.wikipedia.org/wiki/Mohamed_bin_Zayed_Al_Nahyan",
      "series": [
-      [
-       "20261126",
-       2235
-      ],
       [
        "20261127",
        3191
@@ -1193,19 +1217,23 @@
       [
        "20261208",
        3211
+      ],
+      [
+       "20261209",
+       2715
+      ],
+      [
+       "20261210",
+       2248
       ]
      ],
-     "views_7d": 23044,
-     "change_7d": 41.0
+     "views_7d": 20514,
+     "change_7d": -5.0
     },
     {
      "title": "Abu Dhabi",
      "url": "https://en.wikipedia.org/wiki/Abu_Dhabi",
      "series": [
-      [
-       "20261126",
-       1554
-      ],
       [
        "20261127",
        1627
@@ -1253,10 +1281,18 @@
       [
        "20261208",
        2050
+      ],
+      [
+       "20261209",
+       1978
+      ],
+      [
+       "20261210",
+       1674
       ]
      ],
-     "views_7d": 18510,
-     "change_7d": 83.2
+     "views_7d": 17899,
+     "change_7d": 39.7
     }
    ],
    "terror-finance": [
@@ -1264,10 +1300,6 @@
      "title": "Islamic State",
      "url": "https://en.wikipedia.org/wiki/Islamic_State",
      "series": [
-      [
-       "20261126",
-       2973
-      ],
       [
        "20261127",
        2959
@@ -1315,19 +1347,23 @@
       [
        "20261208",
        5141
+      ],
+      [
+       "20261209",
+       3651
+      ],
+      [
+       "20261210",
+       3374
       ]
      ],
-     "views_7d": 28471,
-     "change_7d": 54.6
+     "views_7d": 29332,
+     "change_7d": 35.8
     },
     {
      "title": "Hezbollah",
      "url": "https://en.wikipedia.org/wiki/Hezbollah",
      "series": [
-      [
-       "20261126",
-       1444
-      ],
       [
        "20261127",
        1459
@@ -1379,19 +1415,19 @@
       [
        "20261209",
        2765
+      ],
+      [
+       "20261210",
+       2390
       ]
      ],
-     "views_7d": 16946,
-     "change_7d": 52.4
+     "views_7d": 17248,
+     "change_7d": 46.7
     },
     {
      "title": "Terrorism",
      "url": "https://en.wikipedia.org/wiki/Terrorism",
      "series": [
-      [
-       "20261126",
-       611
-      ],
       [
        "20261127",
        508
@@ -1439,19 +1475,23 @@
       [
        "20261208",
        727
+      ],
+      [
+       "20261209",
+       611
+      ],
+      [
+       "20261210",
+       738
       ]
      ],
-     "views_7d": 4804,
-     "change_7d": 39.0
+     "views_7d": 4799,
+     "change_7d": 14.3
     },
     {
      "title": "Terrorism financing",
      "url": "https://en.wikipedia.org/wiki/Terrorism_financing",
      "series": [
-      [
-       "20261126",
-       42
-      ],
       [
        "20261127",
        34
@@ -1499,10 +1539,18 @@
       [
        "20261208",
        34
+      ],
+      [
+       "20261209",
+       39
+      ],
+      [
+       "20261210",
+       36
       ]
      ],
-     "views_7d": 250,
-     "change_7d": 11.1
+     "views_7d": 260,
+     "change_7d": 4.8
     }
    ],
    "israel-iran-gaza": [
@@ -1510,10 +1558,6 @@
      "title": "Gaza war",
      "url": "https://en.wikipedia.org/wiki/Gaza_war",
      "series": [
-      [
-       "20261126",
-       3369
-      ],
       [
        "20261127",
        3186
@@ -1561,19 +1605,23 @@
       [
        "20261208",
        4766
+      ],
+      [
+       "20261209",
+       4165
+      ],
+      [
+       "20261210",
+       8330
       ]
      ],
-     "views_7d": 33282,
-     "change_7d": 55.6
+     "views_7d": 38073,
+     "change_7d": 48.0
     },
     {
      "title": "Hamas",
      "url": "https://en.wikipedia.org/wiki/Hamas",
      "series": [
-      [
-       "20261126",
-       2432
-      ],
       [
        "20261127",
        2433
@@ -1625,19 +1673,19 @@
       [
        "20261209",
        2628
+      ],
+      [
+       "20261210",
+       3083
       ]
      ],
-     "views_7d": 21947,
-     "change_7d": 13.1
+     "views_7d": 22064,
+     "change_7d": 10.6
     },
     {
      "title": "Israel",
      "url": "https://en.wikipedia.org/wiki/Israel",
      "series": [
-      [
-       "20261126",
-       7951
-      ],
       [
        "20261127",
        7875
@@ -1689,19 +1737,19 @@
       [
        "20261209",
        11864
+      ],
+      [
+       "20261210",
+       39198
       ]
      ],
-     "views_7d": 81231,
-     "change_7d": 32.8
+     "views_7d": 111434,
+     "change_7d": 79.1
     },
     {
      "title": "Iran",
      "url": "https://en.wikipedia.org/wiki/Iran",
      "series": [
-      [
-       "20261126",
-       6549
-      ],
       [
        "20261127",
        6655
@@ -1749,19 +1797,19 @@
       [
        "20261208",
        6718
+      ],
+      [
+       "20261209",
+       6684
       ]
      ],
-     "views_7d": 45548,
-     "change_7d": 17.4
+     "views_7d": 45235,
+     "change_7d": 15.3
     },
     {
      "title": "Benjamin Netanyahu",
      "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
      "series": [
-      [
-       "20261126",
-       9894
-      ],
       [
        "20261127",
        9291
@@ -1809,19 +1857,23 @@
       [
        "20261208",
        20710
+      ],
+      [
+       "20261209",
+       20573
+      ],
+      [
+       "20261210",
+       158409
       ]
      ],
-     "views_7d": 132494,
-     "change_7d": 84.8
+     "views_7d": 286025,
+     "change_7d": 227.8
     },
     {
      "title": "Ali Khamenei",
      "url": "https://en.wikipedia.org/wiki/Ali_Khamenei",
      "series": [
-      [
-       "20261126",
-       2822
-      ],
       [
        "20261127",
        2733
@@ -1869,10 +1921,18 @@
       [
        "20261208",
        3373
+      ],
+      [
+       "20261209",
+       3339
+      ],
+      [
+       "20261210",
+       3223
       ]
      ],
-     "views_7d": 21650,
-     "change_7d": 21.9
+     "views_7d": 22254,
+     "change_7d": 6.5
     }
    ],
    "middle-east": [
@@ -1880,10 +1940,6 @@
      "title": "Houthis",
      "url": "https://en.wikipedia.org/wiki/Houthis",
      "series": [
-      [
-       "20261126",
-       2872
-      ],
       [
        "20261127",
        2644
@@ -1935,19 +1991,19 @@
       [
        "20261209",
        8174
+      ],
+      [
+       "20261210",
+       3689
       ]
      ],
-     "views_7d": 22418,
-     "change_7d": 21.8
+     "views_7d": 23760,
+     "change_7d": 32.8
     },
     {
      "title": "Syria",
      "url": "https://en.wikipedia.org/wiki/Syria",
      "series": [
-      [
-       "20261126",
-       3806
-      ],
       [
        "20261127",
        3811
@@ -1995,19 +2051,23 @@
       [
        "20261208",
        6479
+      ],
+      [
+       "20261209",
+       5339
+      ],
+      [
+       "20261210",
+       4473
       ]
      ],
-     "views_7d": 32553,
-     "change_7d": 39.9
+     "views_7d": 33723,
+     "change_7d": 20.0
     },
     {
      "title": "Lebanon",
      "url": "https://en.wikipedia.org/wiki/Lebanon",
      "series": [
-      [
-       "20261126",
-       3500
-      ],
       [
        "20261127",
        3507
@@ -2055,10 +2115,18 @@
       [
        "20261208",
        3766
+      ],
+      [
+       "20261209",
+       3752
+      ],
+      [
+       "20261210",
+       3784
       ]
      ],
-     "views_7d": 28422,
-     "change_7d": 28.0
+     "views_7d": 28080,
+     "change_7d": 5.6
     }
    ],
    "russia-ukraine": [
@@ -2066,10 +2134,6 @@
      "title": "Russo-Ukrainian war",
      "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war",
      "series": [
-      [
-       "20261126",
-       7888
-      ],
       [
        "20261127",
        7222
@@ -2121,19 +2185,19 @@
       [
        "20261209",
        6915
+      ],
+      [
+       "20261210",
+       6895
       ]
      ],
-     "views_7d": 51016,
-     "change_7d": -0.4
+     "views_7d": 50416,
+     "change_7d": -0.8
     },
     {
      "title": "Volodymyr Zelenskyy",
      "url": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
      "series": [
-      [
-       "20261126",
-       4405
-      ],
       [
        "20261127",
        5621
@@ -2185,19 +2249,19 @@
       [
        "20261209",
        4178
+      ],
+      [
+       "20261210",
+       4146
       ]
      ],
-     "views_7d": 30442,
-     "change_7d": 0.2
+     "views_7d": 30486,
+     "change_7d": 1.4
     },
     {
      "title": "Vladimir Putin",
      "url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
      "series": [
-      [
-       "20261126",
-       9094
-      ],
       [
        "20261127",
        9830
@@ -2245,19 +2309,23 @@
       [
        "20261208",
        8165
+      ],
+      [
+       "20261209",
+       8410
+      ],
+      [
+       "20261210",
+       11959
       ]
      ],
-     "views_7d": 60504,
-     "change_7d": 11.9
+     "views_7d": 63482,
+     "change_7d": 1.8
     },
     {
      "title": "Peace negotiations in the Russian invasion of Ukraine",
      "url": "https://en.wikipedia.org/wiki/Peace_negotiations_in_the_Russian_invasion_of_Ukraine",
      "series": [
-      [
-       "20261126",
-       14
-      ],
       [
        "20261127",
        21
@@ -2305,10 +2373,18 @@
       [
        "20261208",
        31
+      ],
+      [
+       "20261209",
+       24
+      ],
+      [
+       "20261210",
+       16
       ]
      ],
-     "views_7d": 193,
-     "change_7d": 45.1
+     "views_7d": 175,
+     "change_7d": -1.1
     }
    ],
    "us-russia": [
@@ -2316,10 +2392,6 @@
      "title": "Russia–United States relations",
      "url": "https://en.wikipedia.org/wiki/Russia%E2%80%93United_States_relations",
      "series": [
-      [
-       "20261126",
-       206
-      ],
       [
        "20261127",
        157
@@ -2371,19 +2443,19 @@
       [
        "20261209",
        202
+      ],
+      [
+       "20261210",
+       215
       ]
      ],
-     "views_7d": 1618,
-     "change_7d": 27.5
+     "views_7d": 1642,
+     "change_7d": 30.9
     },
     {
      "title": "Donald Trump",
      "url": "https://en.wikipedia.org/wiki/Donald_Trump",
      "series": [
-      [
-       "20261126",
-       23845
-      ],
       [
        "20261127",
        24210
@@ -2435,19 +2507,19 @@
       [
        "20261209",
        25621
+      ],
+      [
+       "20261210",
+       26667
       ]
      ],
-     "views_7d": 175933,
-     "change_7d": 3.9
+     "views_7d": 176883,
+     "change_7d": 3.3
     },
     {
      "title": "Vladimir Putin",
      "url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
      "series": [
-      [
-       "20261126",
-       9094
-      ],
       [
        "20261127",
        9830
@@ -2495,10 +2567,18 @@
       [
        "20261208",
        8165
+      ],
+      [
+       "20261209",
+       8410
+      ],
+      [
+       "20261210",
+       11959
       ]
      ],
-     "views_7d": 60504,
-     "change_7d": 11.9
+     "views_7d": 63482,
+     "change_7d": 1.8
     }
    ],
    "religion-culture": [
@@ -2506,10 +2586,6 @@
      "title": "Pope Leo XIV",
      "url": "https://en.wikipedia.org/wiki/Pope_Leo_XIV",
      "series": [
-      [
-       "20261126",
-       7172
-      ],
       [
        "20261127",
        7549
@@ -2557,19 +2633,23 @@
       [
        "20261208",
        5483
+      ],
+      [
+       "20261209",
+       5669
+      ],
+      [
+       "20261210",
+       5661
       ]
      ],
-     "views_7d": 41542,
-     "change_7d": 5.4
+     "views_7d": 39570,
+     "change_7d": -13.1
     },
     {
      "title": "Christian nationalism",
      "url": "https://en.wikipedia.org/wiki/Christian_nationalism",
      "series": [
-      [
-       "20261126",
-       420
-      ],
       [
        "20261127",
        436
@@ -2621,19 +2701,19 @@
       [
        "20261209",
        439
+      ],
+      [
+       "20261210",
+       362
       ]
      ],
-     "views_7d": 3118,
-     "change_7d": -5.4
+     "views_7d": 3072,
+     "change_7d": -6.5
     },
     {
      "title": "Antisemitism",
      "url": "https://en.wikipedia.org/wiki/Antisemitism",
      "series": [
-      [
-       "20261126",
-       1271
-      ],
       [
        "20261127",
        1325
@@ -2681,19 +2761,23 @@
       [
        "20261208",
        1343
+      ],
+      [
+       "20261209",
+       1353
+      ],
+      [
+       "20261210",
+       1350
       ]
      ],
-     "views_7d": 9352,
-     "change_7d": 18.8
+     "views_7d": 9375,
+     "change_7d": 1.0
     },
     {
      "title": "Islamophobia",
      "url": "https://en.wikipedia.org/wiki/Islamophobia",
      "series": [
-      [
-       "20261126",
-       532
-      ],
       [
        "20261127",
        530
@@ -2741,19 +2825,23 @@
       [
        "20261208",
        709
+      ],
+      [
+       "20261209",
+       544
+      ],
+      [
+       "20261210",
+       528
       ]
      ],
-     "views_7d": 3995,
-     "change_7d": 18.4
+     "views_7d": 3950,
+     "change_7d": -0.3
     },
     {
      "title": "Religion",
      "url": "https://en.wikipedia.org/wiki/Religion",
      "series": [
-      [
-       "20261126",
-       1257
-      ],
       [
        "20261127",
        1254
@@ -2801,10 +2889,18 @@
       [
        "20261208",
        1503
+      ],
+      [
+       "20261209",
+       1539
+      ],
+      [
+       "20261210",
+       1511
       ]
      ],
-     "views_7d": 10079,
-     "change_7d": 24.8
+     "views_7d": 9970,
+     "change_7d": -0.1
     }
    ],
    "sky-sacred": [
@@ -2812,10 +2908,6 @@
      "title": "Artemis program",
      "url": "https://en.wikipedia.org/wiki/Artemis_program",
      "series": [
-      [
-       "20261126",
-       882
-      ],
       [
        "20261127",
        822
@@ -2867,19 +2959,19 @@
       [
        "20261209",
        976
+      ],
+      [
+       "20261210",
+       816
       ]
      ],
-     "views_7d": 6438,
-     "change_7d": 3.3
+     "views_7d": 6342,
+     "change_7d": 1.3
     },
     {
      "title": "Artemis Accords",
      "url": "https://en.wikipedia.org/wiki/Artemis_Accords",
      "series": [
-      [
-       "20261126",
-       147
-      ],
       [
        "20261127",
        135
@@ -2927,19 +3019,23 @@
       [
        "20261208",
        126
+      ],
+      [
+       "20261209",
+       111
+      ],
+      [
+       "20261210",
+       112
       ]
      ],
-     "views_7d": 940,
-     "change_7d": 25.3
+     "views_7d": 851,
+     "change_7d": -7.0
     },
     {
      "title": "Vatican Observatory",
      "url": "https://en.wikipedia.org/wiki/Vatican_Observatory",
      "series": [
-      [
-       "20261126",
-       40
-      ],
       [
        "20261127",
        23
@@ -2987,19 +3083,23 @@
       [
        "20261208",
        45
+      ],
+      [
+       "20261209",
+       45
+      ],
+      [
+       "20261210",
+       41
       ]
      ],
-     "views_7d": 303,
-     "change_7d": 35.3
+     "views_7d": 312,
+     "change_7d": 19.5
     },
     {
      "title": "Extraterrestrial life",
      "url": "https://en.wikipedia.org/wiki/Extraterrestrial_life",
      "series": [
-      [
-       "20261126",
-       1176
-      ],
       [
        "20261127",
        1169
@@ -3047,10 +3147,18 @@
       [
        "20261208",
        1201
+      ],
+      [
+       "20261209",
+       1302
+      ],
+      [
+       "20261210",
+       1198
       ]
      ],
-     "views_7d": 8211,
-     "change_7d": 7.9
+     "views_7d": 8410,
+     "change_7d": -3.7
     }
    ],
    "ai": [
@@ -3058,10 +3166,6 @@
      "title": "Artificial intelligence",
      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
      "series": [
-      [
-       "20261126",
-       12209
-      ],
       [
        "20261127",
        11619
@@ -3113,19 +3217,19 @@
       [
        "20261209",
        13705
+      ],
+      [
+       "20261210",
+       14294
       ]
      ],
-     "views_7d": 94744,
-     "change_7d": 3.5
+     "views_7d": 93814,
+     "change_7d": -0.8
     },
     {
      "title": "Artificial general intelligence",
      "url": "https://en.wikipedia.org/wiki/Artificial_general_intelligence",
      "series": [
-      [
-       "20261126",
-       1339
-      ],
       [
        "20261127",
        1392
@@ -3173,19 +3277,23 @@
       [
        "20261208",
        1460
+      ],
+      [
+       "20261209",
+       1762
+      ],
+      [
+       "20261210",
+       1632
       ]
      ],
-     "views_7d": 9552,
-     "change_7d": 16.4
+     "views_7d": 9990,
+     "change_7d": 1.7
     },
     {
      "title": "Generative artificial intelligence",
      "url": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
      "series": [
-      [
-       "20261126",
-       238
-      ],
       [
        "20261127",
        224
@@ -3237,19 +3345,19 @@
       [
        "20261209",
        320
+      ],
+      [
+       "20261210",
+       294
       ]
      ],
-     "views_7d": 1937,
-     "change_7d": 19.7
+     "views_7d": 1948,
+     "change_7d": 17.1
     },
     {
      "title": "OpenAI",
      "url": "https://en.wikipedia.org/wiki/OpenAI",
      "series": [
-      [
-       "20261126",
-       6583
-      ],
       [
        "20261127",
        5869
@@ -3297,19 +3405,23 @@
       [
        "20261208",
        6694
+      ],
+      [
+       "20261209",
+       6840
+      ],
+      [
+       "20261210",
+       8030
       ]
      ],
-     "views_7d": 47411,
-     "change_7d": 26.5
+     "views_7d": 47782,
+     "change_7d": 5.3
     },
     {
      "title": "Nvidia",
      "url": "https://en.wikipedia.org/wiki/Nvidia",
      "series": [
-      [
-       "20261126",
-       22116
-      ],
       [
        "20261127",
        15932
@@ -3357,19 +3469,23 @@
       [
        "20261208",
        12124
+      ],
+      [
+       "20261209",
+       9264
+      ],
+      [
+       "20261210",
+       11576
       ]
      ],
-     "views_7d": 143357,
-     "change_7d": 66.7
+     "views_7d": 117228,
+     "change_7d": 5.7
     },
     {
      "title": "Large language model",
      "url": "https://en.wikipedia.org/wiki/Large_language_model",
      "series": [
-      [
-       "20261126",
-       3191
-      ],
       [
        "20261127",
        3126
@@ -3421,10 +3537,14 @@
       [
        "20261209",
        3547
+      ],
+      [
+       "20261210",
+       3308
       ]
      ],
-     "views_7d": 22611,
-     "change_7d": 1.6
+     "views_7d": 22401,
+     "change_7d": -0.8
     }
    ],
    "web3": [
@@ -3432,10 +3552,6 @@
      "title": "Bitcoin",
      "url": "https://en.wikipedia.org/wiki/Bitcoin",
      "series": [
-      [
-       "20261126",
-       2406
-      ],
       [
        "20261127",
        2680
@@ -3490,16 +3606,12 @@
       ]
      ],
      "views_7d": 39711,
-     "change_7d": 98.9
+     "change_7d": 126.2
     },
     {
      "title": "Ethereum",
      "url": "https://en.wikipedia.org/wiki/Ethereum",
      "series": [
-      [
-       "20261126",
-       593
-      ],
       [
        "20261127",
        649
@@ -3554,16 +3666,12 @@
       ]
      ],
      "views_7d": 6294,
-     "change_7d": 45.1
+     "change_7d": 68.1
     },
     {
      "title": "Stablecoin",
      "url": "https://en.wikipedia.org/wiki/Stablecoin",
      "series": [
-      [
-       "20261126",
-       374
-      ],
       [
        "20261127",
        290
@@ -3615,19 +3723,19 @@
       [
        "20261209",
        331
+      ],
+      [
+       "20261210",
+       303
       ]
      ],
-     "views_7d": 2531,
-     "change_7d": -8.8
+     "views_7d": 2456,
+     "change_7d": -11.6
     },
     {
      "title": "Decentralized finance",
      "url": "https://en.wikipedia.org/wiki/Decentralized_finance",
      "series": [
-      [
-       "20261126",
-       143
-      ],
       [
        "20261127",
        169
@@ -3679,19 +3787,19 @@
       [
        "20261209",
        124
+      ],
+      [
+       "20261210",
+       119
       ]
      ],
-     "views_7d": 919,
-     "change_7d": -16.2
+     "views_7d": 927,
+     "change_7d": -13.0
     },
     {
      "title": "Central bank digital currency",
      "url": "https://en.wikipedia.org/wiki/Central_bank_digital_currency",
      "series": [
-      [
-       "20261126",
-       134
-      ],
       [
        "20261127",
        110
@@ -3743,19 +3851,19 @@
       [
        "20261209",
        165
+      ],
+      [
+       "20261210",
+       232
       ]
      ],
-     "views_7d": 1134,
-     "change_7d": 26.0
+     "views_7d": 1161,
+     "change_7d": 19.6
     },
     {
      "title": "Web3",
      "url": "https://en.wikipedia.org/wiki/Web3",
      "series": [
-      [
-       "20261126",
-       331
-      ],
       [
        "20261127",
        320
@@ -3803,10 +3911,18 @@
       [
        "20261208",
        353
+      ],
+      [
+       "20261209",
+       315
+      ],
+      [
+       "20261210",
+       292
       ]
      ],
-     "views_7d": 2421,
-     "change_7d": 21.1
+     "views_7d": 2323,
+     "change_7d": -2.1
     }
    ],
    "case-001": [
@@ -3814,10 +3930,6 @@
      "title": "Shawn Ryan (podcaster)",
      "url": "https://en.wikipedia.org/wiki/Shawn_Ryan_%28podcaster%29",
      "series": [
-      [
-       "20261126",
-       623
-      ],
       [
        "20261127",
        747
@@ -3869,10 +3981,14 @@
       [
        "20261209",
        857
+      ],
+      [
+       "20261210",
+       909
       ]
      ],
-     "views_7d": 6613,
-     "change_7d": 11.0
+     "views_7d": 6534,
+     "change_7d": 3.3
     }
    ],
    "case-005": [
@@ -3880,10 +3996,6 @@
      "title": "Harrison, Arkansas",
      "url": "https://en.wikipedia.org/wiki/Harrison%2C_Arkansas",
      "series": [
-      [
-       "20261126",
-       256
-      ],
       [
        "20261127",
        250
@@ -3931,19 +4043,23 @@
       [
        "20261208",
        220
+      ],
+      [
+       "20261209",
+       186
+      ],
+      [
+       "20261210",
+       186
       ]
      ],
-     "views_7d": 1613,
-     "change_7d": 0.6
+     "views_7d": 1516,
+     "change_7d": -16.6
     },
     {
      "title": "Thomas Robb",
      "url": "https://en.wikipedia.org/wiki/Thomas_Robb",
      "series": [
-      [
-       "20261126",
-       12
-      ],
       [
        "20261127",
        8
@@ -3991,10 +4107,18 @@
       [
        "20261208",
        4
+      ],
+      [
+       "20261209",
+       6
+      ],
+      [
+       "20261210",
+       6
       ]
      ],
-     "views_7d": 31,
-     "change_7d": -50.0
+     "views_7d": 38,
+     "change_7d": -30.9
     }
    ]
   }
@@ -4007,27 +4131,27 @@
      "election",
      "midterms"
     ],
-    "uses_yesterday": 19,
-    "accounts_yesterday": 11,
-    "uses_7d": 131
+    "uses_yesterday": 14,
+    "accounts_yesterday": 7,
+    "uses_7d": 117
    },
    "democracy": {
     "tags": [
      "democracy",
      "authoritarianism"
     ],
-    "uses_yesterday": 100,
-    "accounts_yesterday": 35,
-    "uses_7d": 438
+    "uses_yesterday": 83,
+    "accounts_yesterday": 41,
+    "uses_7d": 465
    },
    "eu-protests": {
     "tags": [
      "protest",
      "generalstrike"
     ],
-    "uses_yesterday": 67,
-    "accounts_yesterday": 31,
-    "uses_7d": 283
+    "uses_yesterday": 49,
+    "accounts_yesterday": 20,
+    "uses_7d": 270
    },
    "markets": {
     "tags": [
@@ -4035,34 +4159,34 @@
      "bitcoin",
      "oil"
     ],
-    "uses_yesterday": 198,
-    "accounts_yesterday": 58,
-    "uses_7d": 1246
+    "uses_yesterday": 183,
+    "accounts_yesterday": 55,
+    "uses_7d": 1147
    },
    "brics": {
     "tags": [
      "brics"
     ],
-    "uses_yesterday": 7,
-    "accounts_yesterday": 3,
-    "uses_7d": 19
+    "uses_yesterday": 2,
+    "accounts_yesterday": 1,
+    "uses_7d": 15
    },
    "uae-2071": {
     "tags": [
      "uae",
      "dubai"
     ],
-    "uses_yesterday": 28,
-    "accounts_yesterday": 15,
-    "uses_7d": 219
+    "uses_yesterday": 26,
+    "accounts_yesterday": 13,
+    "uses_7d": 201
    },
    "terror-finance": {
     "tags": [
      "terrorism"
     ],
-    "uses_yesterday": 19,
+    "uses_yesterday": 15,
     "accounts_yesterday": 7,
-    "uses_7d": 107
+    "uses_7d": 104
    },
    "israel-iran-gaza": {
     "tags": [
@@ -4070,9 +4194,9 @@
      "israel",
      "iran"
     ],
-    "uses_yesterday": 860,
-    "accounts_yesterday": 349,
-    "uses_7d": 5167
+    "uses_yesterday": 978,
+    "accounts_yesterday": 360,
+    "uses_7d": 5532
    },
    "middle-east": {
     "tags": [
@@ -4080,36 +4204,36 @@
      "lebanon",
      "yemen"
     ],
-    "uses_yesterday": 91,
-    "accounts_yesterday": 53,
-    "uses_7d": 562
+    "uses_yesterday": 79,
+    "accounts_yesterday": 35,
+    "uses_7d": 550
    },
    "russia-ukraine": {
     "tags": [
      "ukraine",
      "russia"
     ],
-    "uses_yesterday": 2044,
-    "accounts_yesterday": 248,
-    "uses_7d": 11453
+    "uses_yesterday": 2272,
+    "accounts_yesterday": 233,
+    "uses_7d": 11686
    },
    "us-russia": {
     "tags": [
      "putin",
      "trump"
     ],
-    "uses_yesterday": 472,
-    "accounts_yesterday": 170,
-    "uses_7d": 2623
+    "uses_yesterday": 561,
+    "accounts_yesterday": 194,
+    "uses_7d": 2694
    },
    "religion-culture": {
     "tags": [
      "religion",
      "christiannationalism"
     ],
-    "uses_yesterday": 36,
-    "accounts_yesterday": 34,
-    "uses_7d": 214
+    "uses_yesterday": 42,
+    "accounts_yesterday": 31,
+    "uses_7d": 226
    },
    "sky-sacred": {
     "tags": [
@@ -4117,9 +4241,9 @@
      "spaceflight",
      "astronomy"
     ],
-    "uses_yesterday": 318,
-    "accounts_yesterday": 153,
-    "uses_7d": 1872
+    "uses_yesterday": 269,
+    "accounts_yesterday": 139,
+    "uses_7d": 1873
    },
    "ai": {
     "tags": [
@@ -4127,9 +4251,9 @@
      "artificialintelligence",
      "llm"
     ],
-    "uses_yesterday": 1908,
-    "accounts_yesterday": 825,
-    "uses_7d": 10181
+    "uses_yesterday": 1787,
+    "accounts_yesterday": 838,
+    "uses_7d": 10521
    },
    "web3": {
     "tags": [
@@ -4138,9 +4262,9 @@
      "bitcoin",
      "ethereum"
     ],
-    "uses_yesterday": 394,
-    "accounts_yesterday": 106,
-    "uses_7d": 2269
+    "uses_yesterday": 358,
+    "accounts_yesterday": 100,
+    "uses_7d": 2178
    }
   }
  },
@@ -4151,7 +4275,7 @@
     "LLM",
     "OpenAI"
    ],
-   "stories24": 362
+   "stories24": 316
   },
   "web3": {
    "queries": [
@@ -4159,7 +4283,7 @@
     "crypto",
     "stablecoin"
    ],
-   "stories24": 27
+   "stories24": 15
   },
   "markets": {
    "queries": [
@@ -4172,7 +4296,7 @@
     "censorship",
     "surveillance"
    ],
-   "stories24": 3
+   "stories24": 1
   }
  },
  "gdelt": {
@@ -4215,24 +4339,32 @@
     "query": "\"artificial intelligence\"",
     "series": [
      [
-      "20261201",
-      3.7751
-     ],
-     [
-      "20261202",
-      3.8219
-     ],
-     [
-      "20261203",
-      4.1006
-     ],
-     [
       "20261204",
-      3.8529
+      4.0693
      ],
      [
       "20261205",
       4.0244
+     ],
+     [
+      "20261206",
+      2.8522
+     ],
+     [
+      "20261207",
+      5.6975
+     ],
+     [
+      "20261208",
+      3.9596
+     ],
+     [
+      "20261209",
+      3.9837
+     ],
+     [
+      "20261210",
+      4.4186
      ]
     ]
    },
@@ -4273,28 +4405,32 @@
     "query": "\"United Arab Emirates\"",
     "series": [
      [
-      "20261130",
-      0.2839
-     ],
-     [
-      "20261201",
-      0.0886
-     ],
-     [
-      "20261202",
-      0.095
-     ],
-     [
-      "20261203",
-      0.146
-     ],
-     [
       "20261204",
-      0.2767
+      0.3851
      ],
      [
       "20261205",
       0.432
+     ],
+     [
+      "20261206",
+      0.311
+     ],
+     [
+      "20261207",
+      0.1727
+     ],
+     [
+      "20261208",
+      0.1765
+     ],
+     [
+      "20261209",
+      0.1497
+     ],
+     [
+      "20261210",
+      0.2008
      ]
     ]
    },
@@ -4366,7 +4502,7 @@
    }
   },
   "note": "Percent of all online news articles monitored by GDELT worldwide that match the query, daily average.",
-  "fetched_at": "2026-12-10T11:34:04+00:00"
+  "fetched_at": "2026-12-11T04:45:11+00:00"
  },
  "gdelt_ran": true
 }
