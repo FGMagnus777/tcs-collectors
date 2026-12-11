@@ -1,7 +1,7 @@
 {
  "collector": "attention",
- "fetched_at": "2026-12-11T04:45:11+00:00",
- "generated_at": "2026-12-11T04:45:11+00:00",
+ "fetched_at": "2026-12-11T21:32:42+00:00",
+ "generated_at": "2026-12-11T21:32:42+00:00",
  "wikipedia": {
   "ok": 62,
   "total": 62,
@@ -709,10 +709,14 @@
       [
        "20261209",
        4624
+      ],
+      [
+       "20261210",
+       4295
       ]
      ],
-     "views_7d": 39711,
-     "change_7d": 126.2
+     "views_7d": 38200,
+     "change_7d": 63.5
     },
     {
      "title": "Cryptocurrency",
@@ -1801,10 +1805,14 @@
       [
        "20261209",
        6684
+      ],
+      [
+       "20261210",
+       6332
       ]
      ],
-     "views_7d": 45235,
-     "change_7d": 15.3
+     "views_7d": 45394,
+     "change_7d": -0.0
     },
     {
      "title": "Benjamin Netanyahu",
@@ -3603,10 +3611,14 @@
       [
        "20261209",
        4624
+      ],
+      [
+       "20261210",
+       4295
       ]
      ],
-     "views_7d": 39711,
-     "change_7d": 126.2
+     "views_7d": 38200,
+     "change_7d": 63.5
     },
     {
      "title": "Ethereum",
@@ -3663,10 +3675,14 @@
       [
        "20261209",
        685
+      ],
+      [
+       "20261210",
+       556
       ]
      ],
-     "views_7d": 6294,
-     "change_7d": 68.1
+     "views_7d": 6056,
+     "change_7d": 33.4
     },
     {
      "title": "Stablecoin",
@@ -4275,7 +4291,7 @@
     "LLM",
     "OpenAI"
    ],
-   "stories24": 316
+   "stories24": 308
   },
   "web3": {
    "queries": [
@@ -4283,7 +4299,7 @@
     "crypto",
     "stablecoin"
    ],
-   "stories24": 15
+   "stories24": 24
   },
   "markets": {
    "queries": [
@@ -4296,7 +4312,7 @@
     "censorship",
     "surveillance"
    ],
-   "stories24": 1
+   "stories24": 0
   }
  },
  "gdelt": {
@@ -4502,7 +4518,7 @@
    }
   },
   "note": "Percent of all online news articles monitored by GDELT worldwide that match the query, daily average.",
-  "fetched_at": "2026-12-11T04:45:11+00:00"
+  "fetched_at": "2026-12-11T13:32:42+00:00"
  },
  "gdelt_ran": true
 }
