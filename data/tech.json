@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-13",
-     281.08
+     281.1
     ]
    ],
    "source": "DefiLlama",
@@ -964,22 +964,22 @@
     ],
     [
      "2026-12-12",
-     59.02
+     59.0
     ],
     [
      "2026-12-13",
-     60.09
+     59.45
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1773.0,
-   "change_24h": -1.87,
-   "btc_dominance": 54.4,
-   "eth_dominance": 10.1,
-   "as_of": "2026-12-13T03:08:03+00:00",
+   "market_cap_usd_b": 1742.9,
+   "change_24h": -4.43,
+   "btc_dominance": 55.2,
+   "eth_dominance": 10.4,
+   "as_of": "2026-12-13T17:30:27+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,86 +1068,86 @@
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 8926,
-     "downloads": 269386,
+     "likes": 9167,
+     "downloads": 290818,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "task": "image-text-to-text",
-     "likes": 1947,
-     "downloads": 3618347,
+     "likes": 2023,
+     "downloads": 4099129,
      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
     },
     {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 3604,
-     "downloads": 26277564,
+     "likes": 3691,
+     "downloads": 28462711,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 3267,
-     "downloads": 8804525,
+     "likes": 3397,
+     "downloads": 10046735,
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
      "id": "ideogram-ai/Ideogram-4.6-dev",
      "task": "image-to-image",
-     "likes": 917,
-     "downloads": 5285,
+     "likes": 973,
+     "downloads": 6432,
      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
     },
     {
      "id": "CohereLabs/cohere-transcribe-2.0",
      "task": "automatic-speech-recognition",
-     "likes": 911,
-     "downloads": 23495,
+     "likes": 936,
+     "downloads": 26424,
      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
     },
     {
      "id": "Nanbeige/Nanbeige4.3-3B",
      "task": "text-generation",
-     "likes": 1199,
-     "downloads": 8899,
+     "likes": 1256,
+     "downloads": 10420,
      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
-    },
-    {
-     "id": "baidu/Unlimited-SVG",
-     "task": "image-text-to-text",
-     "likes": 3194,
-     "downloads": 38963,
-     "url": "https://huggingface.co/baidu/Unlimited-SVG"
-    },
-    {
-     "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-     "task": "image-to-image",
-     "likes": 727,
-     "downloads": 226219,
-     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
     },
     {
      "id": "ACE-Music/ACE-Music-V1-Flash",
      "task": "text-to-audio",
-     "likes": 453,
-     "downloads": 1251,
+     "likes": 532,
+     "downloads": 3428,
      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+     "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "task": "image-to-image",
+     "likes": 780,
+     "downloads": 267159,
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
+    },
+    {
+     "id": "baidu/Unlimited-SVG",
+     "task": "image-text-to-text",
+     "likes": 3218,
+     "downloads": 40463,
+     "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
      "id": "GensPI/Vidu-S3",
      "task": "image-to-video",
-     "likes": 607,
+     "likes": 633,
      "downloads": 0,
      "url": "https://huggingface.co/GensPI/Vidu-S3"
     },
     {
-     "id": "Amazon-FMR/Ergo",
-     "task": "text-generation",
-     "likes": 3086,
-     "downloads": 48112,
-     "url": "https://huggingface.co/Amazon-FMR/Ergo"
+     "id": "ukisai/Swift-Qwen4-35B-A3B",
+     "task": "image-text-to-text",
+     "likes": 374,
+     "downloads": 2184,
+     "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
     }
    ],
    "source": "Hugging Face",
@@ -1212,6 +1212,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-13T03:08:57+00:00",
- "generated_at": "2026-12-13T03:08:57+00:00"
+ "fetched_at": "2026-12-13T17:29:11+00:00",
+ "generated_at": "2026-12-13T17:29:11+00:00"
 }
