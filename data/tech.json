@@ -4,10 +4,6 @@
    "unit": "USD billions",
    "points": [
     [
-     "2026-08-17",
-     295.31
-    ],
-    [
      "2026-08-18",
      295.43
     ],
@@ -481,7 +477,11 @@
     ],
     [
      "2026-12-14",
-     281.08
+     281.06
+    ],
+    [
+     "2026-12-15",
+     280.84
     ]
    ],
    "source": "DefiLlama",
@@ -490,10 +490,6 @@
   "tvl": {
    "unit": "USD billions",
    "points": [
-    [
-     "2026-08-17",
-     70.63
-    ],
     [
      "2026-08-18",
      71.56
@@ -760,7 +756,7 @@
     ],
     [
      "2026-10-23",
-     86.5
+     86.48
     ],
     [
      "2026-10-24",
@@ -820,7 +816,7 @@
     ],
     [
      "2026-11-07",
-     80.22
+     80.21
     ],
     [
      "2026-11-08",
@@ -924,7 +920,7 @@
     ],
     [
      "2026-12-03",
-     66.56
+     66.55
     ],
     [
      "2026-12-04",
@@ -960,7 +956,7 @@
     ],
     [
      "2026-12-12",
-     59.0
+     58.99
     ],
     [
      "2026-12-13",
@@ -968,24 +964,28 @@
     ],
     [
      "2026-12-14",
-     59.52
+     59.07
+    ],
+    [
+     "2026-12-15",
+     57.54
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1736.0,
-   "change_24h": -5.41,
-   "btc_dominance": 55.0,
-   "eth_dominance": 10.5,
-   "as_of": "2026-12-14T07:13:09+00:00",
+   "market_cap_usd_b": 1691.9,
+   "change_24h": -5.44,
+   "btc_dominance": 53.7,
+   "eth_dominance": 10.0,
+   "as_of": "2026-12-15T03:36:44+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
   "hacks": {
-   "total_usd_m": 7049.2,
-   "count": 127,
+   "total_usd_m": 7048.6,
+   "count": 125,
    "rows": [
     {
      "date": "2026-10-29",
@@ -1066,88 +1066,88 @@
   "trending": {
    "rows": [
     {
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "task": "image-text-to-text",
+     "likes": 2162,
+     "downloads": 0,
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 9381,
-     "downloads": 290818,
+     "likes": 9659,
+     "downloads": 313071,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "task": "image-text-to-text",
+     "likes": 3649,
+     "downloads": 11152849,
+     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "task": "image-text-to-text",
-     "likes": 2113,
-     "downloads": 4099129,
+     "likes": 2185,
+     "downloads": 4500767,
      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
     },
     {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 3789,
-     "downloads": 28462711,
+     "likes": 3895,
+     "downloads": 30442817,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
-    },
-    {
-     "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-     "task": "image-text-to-text",
-     "likes": 3504,
-     "downloads": 10046735,
-     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
      "id": "ideogram-ai/Ideogram-4.6-dev",
      "task": "image-to-image",
-     "likes": 1026,
-     "downloads": 6432,
+     "likes": 1117,
+     "downloads": 7358,
      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
-    },
-    {
-     "id": "CohereLabs/cohere-transcribe-2.0",
-     "task": "automatic-speech-recognition",
-     "likes": 981,
-     "downloads": 26424,
-     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
-    },
-    {
-     "id": "Nanbeige/Nanbeige4.3-3B",
-     "task": "text-generation",
-     "likes": 1447,
-     "downloads": 10420,
-     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
     },
     {
      "id": "ACE-Music/ACE-Music-V1-Flash",
      "task": "text-to-audio",
-     "likes": 635,
-     "downloads": 3428,
+     "likes": 743,
+     "downloads": 5367,
      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+     "id": "Nanbeige/Nanbeige4.3-3B",
+     "task": "text-generation",
+     "likes": 1516,
+     "downloads": 12974,
+     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
     },
     {
      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
      "task": "image-to-image",
-     "likes": 836,
-     "downloads": 267159,
+     "likes": 936,
+     "downloads": 352488,
      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
     },
     {
-     "id": "baidu/Unlimited-SVG",
-     "task": "image-text-to-text",
-     "likes": 3256,
-     "downloads": 40463,
-     "url": "https://huggingface.co/baidu/Unlimited-SVG"
+     "id": "CohereLabs/cohere-transcribe-2.0",
+     "task": "automatic-speech-recognition",
+     "likes": 1036,
+     "downloads": 29947,
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
     },
     {
      "id": "ukisai/Swift-Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 438,
-     "downloads": 2184,
+     "likes": 497,
+     "downloads": 3300,
      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
     },
     {
-     "id": "GensPI/Vidu-S3",
-     "task": "image-to-video",
-     "likes": 676,
-     "downloads": 0,
-     "url": "https://huggingface.co/GensPI/Vidu-S3"
+     "id": "google/magenta-realtime-3",
+     "task": "audio-to-audio",
+     "likes": 521,
+     "downloads": 17995,
+     "url": "https://huggingface.co/google/magenta-realtime-3"
     }
    ],
    "source": "Hugging Face",
@@ -1199,6 +1199,10 @@
     [
      "2026-12-14",
      293
+    ],
+    [
+     "2026-12-15",
+     293
     ]
    ],
    "categories": "cs.AI, cs.LG, cs.CL",
@@ -1216,6 +1220,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-14T07:08:33+00:00",
- "generated_at": "2026-12-14T07:08:33+00:00"
+ "fetched_at": "2026-12-15T03:32:21+00:00",
+ "generated_at": "2026-12-15T03:32:21+00:00"
 }
