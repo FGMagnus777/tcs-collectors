@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-16",
-     280.53
+     280.51
     ]
    ],
    "source": "DefiLlama",
@@ -968,24 +968,24 @@
     ],
     [
      "2026-12-16",
-     57.12
+     56.05
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1657.2,
-   "change_24h": -2.5,
-   "btc_dominance": 53.0,
-   "eth_dominance": 10.1,
-   "as_of": "2026-12-16T10:23:10+00:00",
+   "market_cap_usd_b": 1655.8,
+   "change_24h": -5.54,
+   "btc_dominance": 53.1,
+   "eth_dominance": 10.0,
+   "as_of": "2026-12-16T20:04:46+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
   "hacks": {
-   "total_usd_m": 7083.1,
-   "count": 130,
+   "total_usd_m": 7086.7,
+   "count": 132,
    "rows": [
     {
      "date": "2026-10-29",
@@ -1068,85 +1068,85 @@
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 3029,
-     "downloads": 22018,
+     "likes": 3189,
+     "downloads": 44508,
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 10030,
-     "downloads": 331870,
+     "likes": 10118,
+     "downloads": 355962,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-    },
-    {
-     "id": "ideogram-ai/Ideogram-4.6-dev",
-     "task": "image-to-image",
-     "likes": 1246,
-     "downloads": 7989,
-     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
     },
     {
      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 3919,
-     "downloads": 12116254,
+     "likes": 3981,
+     "downloads": 13017502,
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    },
+    {
+     "id": "ideogram-ai/Ideogram-4.6-dev",
+     "task": "image-to-image",
+     "likes": 1278,
+     "downloads": 8624,
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
     },
     {
      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "task": "image-text-to-text",
-     "likes": 2308,
-     "downloads": 4766974,
+     "likes": 2336,
+     "downloads": 5044120,
      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-    },
-    {
-     "id": "unsloth/Qwen4-35B-A3B-GGUF",
-     "task": "image-text-to-text",
-     "likes": 4070,
-     "downloads": 31858394,
-     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "ACE-Music/ACE-Music-V1-Flash",
      "task": "text-to-audio",
-     "likes": 911,
-     "downloads": 6745,
+     "likes": 946,
+     "downloads": 7849,
      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
     },
     {
-     "id": "Nanbeige/Nanbeige4.3-3B",
-     "task": "text-generation",
-     "likes": 1613,
-     "downloads": 14787,
-     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+     "id": "unsloth/Qwen4-35B-A3B-GGUF",
+     "task": "image-text-to-text",
+     "likes": 4099,
+     "downloads": 33426285,
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
      "task": "image-to-image",
-     "likes": 1074,
-     "downloads": 384341,
+     "likes": 1109,
+     "downloads": 409761,
      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
     },
     {
      "id": "ukisai/Swift-Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 595,
-     "downloads": 4050,
+     "likes": 603,
+     "downloads": 4901,
      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
+    },
+    {
+     "id": "Nanbeige/Nanbeige4.3-3B",
+     "task": "text-generation",
+     "likes": 1629,
+     "downloads": 16770,
+     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
     },
     {
      "id": "SteelmanLabs/Dexter-1-0.8B",
      "task": "robotics",
-     "likes": 519,
-     "downloads": 1572,
+     "likes": 545,
+     "downloads": 2962,
      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
     },
     {
      "id": "thinkingmachines/Inkling-2-Mini-Base",
      "task": "image-text-to-text",
-     "likes": 468,
-     "downloads": 5783,
+     "likes": 474,
+     "downloads": 7124,
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
     }
    ],
@@ -1224,6 +1224,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-16T10:27:50+00:00",
- "generated_at": "2026-12-16T10:27:50+00:00"
+ "fetched_at": "2026-12-16T19:59:30+00:00",
+ "generated_at": "2026-12-16T19:59:30+00:00"
 }

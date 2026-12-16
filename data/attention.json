@@ -1,7 +1,7 @@
 {
  "collector": "attention",
- "fetched_at": "2026-12-16T10:27:50+00:00",
- "generated_at": "2026-12-16T10:27:50+00:00",
+ "fetched_at": "2026-12-16T19:59:30+00:00",
+ "generated_at": "2026-12-16T19:59:30+00:00",
  "wikipedia": {
   "ok": 62,
   "total": 62,
@@ -4291,7 +4291,7 @@
     "LLM",
     "OpenAI"
    ],
-   "stories24": 363
+   "stories24": 345
   },
   "web3": {
    "queries": [
@@ -4299,7 +4299,7 @@
     "crypto",
     "stablecoin"
    ],
-   "stories24": 18
+   "stories24": 10
   },
   "markets": {
    "queries": [
@@ -4316,7 +4316,7 @@
   }
  },
  "gdelt": {
-  "ok": 6,
+  "ok": 7,
   "trackers": {
    "brics": {
     "query": "BRICS",
@@ -4475,10 +4475,43 @@
       0.9535
      ]
     ]
+   },
+   "eu-protests": {
+    "query": "protest europe",
+    "series": [
+     [
+      "20261209",
+      0.0655
+     ],
+     [
+      "20261210",
+      0.0803
+     ],
+     [
+      "20261212",
+      0.0
+     ],
+     [
+      "20261213",
+      0.2011
+     ],
+     [
+      "20261214",
+      0.0
+     ],
+     [
+      "20261215",
+      0.0249
+     ],
+     [
+      "20261216",
+      0.0844
+     ]
+    ]
    }
   },
   "note": "Percent of all online news articles monitored by GDELT worldwide that match the query, daily average.",
-  "fetched_at": "2026-12-15T23:48:18+00:00"
+  "fetched_at": "2026-12-16T19:59:30+00:00"
  },
- "gdelt_ran": false
+ "gdelt_ran": true
 }
