@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-17",
-     279.78
+     279.77
     ]
    ],
    "source": "DefiLlama",
@@ -964,18 +964,22 @@
     ],
     [
      "2026-12-16",
-     56.8
+     56.99
+    ],
+    [
+     "2026-12-17",
+     57.9
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1676.5,
-   "change_24h": -2.74,
+   "market_cap_usd_b": 1702.1,
+   "change_24h": -1.44,
    "btc_dominance": 53.4,
-   "eth_dominance": 10.0,
-   "as_of": "2026-12-17T01:15:46+00:00",
+   "eth_dominance": 10.1,
+   "as_of": "2026-12-17T07:26:47+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1064,93 +1068,93 @@
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 3279,
+     "likes": 3369,
      "downloads": 44508,
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 10173,
+     "likes": 10230,
      "downloads": 355962,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 4041,
+     "likes": 4081,
      "downloads": 13017502,
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
-     "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-     "task": "image-text-to-text",
-     "likes": 2367,
-     "downloads": 5044120,
-     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-    },
-    {
      "id": "ACE-Music/ACE-Music-V1-Flash",
      "task": "text-to-audio",
-     "likes": 987,
+     "likes": 1012,
      "downloads": 7849,
      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
     },
     {
+     "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "task": "image-text-to-text",
+     "likes": 2388,
+     "downloads": 5044120,
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    },
+    {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 4146,
+     "likes": 4162,
      "downloads": 33426285,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "ideogram-ai/Ideogram-4.6-dev",
      "task": "image-to-image",
-     "likes": 1309,
+     "likes": 1321,
      "downloads": 8624,
      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
     },
     {
      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
      "task": "image-to-image",
-     "likes": 1145,
+     "likes": 1163,
      "downloads": 409761,
      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
     },
     {
      "id": "ukisai/Swift-Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 634,
+     "likes": 635,
      "downloads": 4901,
      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
     },
     {
-     "id": "Nanbeige/Nanbeige4.3-3B",
-     "task": "text-generation",
-     "likes": 1659,
-     "downloads": 16770,
-     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
-    },
-    {
      "id": "SteelmanLabs/Dexter-1-0.8B",
      "task": "robotics",
-     "likes": 571,
+     "likes": 579,
      "downloads": 2962,
      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
     },
     {
      "id": "thinkingmachines/Inkling-2-Mini-Base",
      "task": "image-text-to-text",
-     "likes": 503,
+     "likes": 508,
      "downloads": 7124,
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+    },
+    {
+     "id": "Nanbeige/Nanbeige4.3-3B",
+     "task": "text-generation",
+     "likes": 1663,
+     "downloads": 16770,
+     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
     }
    ],
    "source": "Hugging Face",
    "url": "https://huggingface.co/models?sort=trending"
   },
   "arxiv": {
-   "today": 301,
+   "today": 252,
    "history": [
     [
      "2026-12-01",
@@ -1206,7 +1210,7 @@
     ],
     [
      "2026-12-17",
-     301
+     252
     ]
    ],
    "categories": "cs.AI, cs.LG, cs.CL",
@@ -1224,6 +1228,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-17T01:17:47+00:00",
- "generated_at": "2026-12-17T01:17:47+00:00"
+ "fetched_at": "2026-12-17T07:27:49+00:00",
+ "generated_at": "2026-12-17T07:27:49+00:00"
 }
