@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-17",
-     279.77
+     279.8
     ]
    ],
    "source": "DefiLlama",
@@ -968,18 +968,18 @@
     ],
     [
      "2026-12-17",
-     57.9
+     58.58
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1702.1,
-   "change_24h": -1.44,
-   "btc_dominance": 53.4,
-   "eth_dominance": 10.1,
-   "as_of": "2026-12-17T07:26:47+00:00",
+   "market_cap_usd_b": 1705.2,
+   "change_24h": -0.15,
+   "btc_dominance": 53.3,
+   "eth_dominance": 10.3,
+   "as_of": "2026-12-17T14:37:54+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,86 +1068,86 @@
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 3369,
-     "downloads": 44508,
+     "likes": 3459,
+     "downloads": 66827,
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 10230,
-     "downloads": 355962,
+     "likes": 10302,
+     "downloads": 378565,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 4081,
-     "downloads": 13017502,
+     "likes": 4134,
+     "downloads": 13846172,
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
      "id": "ACE-Music/ACE-Music-V1-Flash",
      "task": "text-to-audio",
-     "likes": 1012,
-     "downloads": 7849,
+     "likes": 1037,
+     "downloads": 9008,
      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
     },
     {
      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "task": "image-text-to-text",
-     "likes": 2388,
-     "downloads": 5044120,
+     "likes": 2408,
+     "downloads": 5480647,
      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
     },
     {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 4162,
-     "downloads": 33426285,
+     "likes": 4192,
+     "downloads": 34959868,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "ideogram-ai/Ideogram-4.6-dev",
      "task": "image-to-image",
-     "likes": 1321,
-     "downloads": 8624,
+     "likes": 1328,
+     "downloads": 9175,
      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
-    },
-    {
-     "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-     "task": "image-to-image",
-     "likes": 1163,
-     "downloads": 409761,
-     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
     },
     {
      "id": "ukisai/Swift-Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 635,
-     "downloads": 4901,
+     "likes": 643,
+     "downloads": 5602,
      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
+    },
+    {
+     "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "task": "image-to-image",
+     "likes": 1179,
+     "downloads": 431816,
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
     },
     {
      "id": "SteelmanLabs/Dexter-1-0.8B",
      "task": "robotics",
-     "likes": 579,
-     "downloads": 2962,
+     "likes": 590,
+     "downloads": 3645,
      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
     },
     {
      "id": "thinkingmachines/Inkling-2-Mini-Base",
      "task": "image-text-to-text",
-     "likes": 508,
-     "downloads": 7124,
+     "likes": 511,
+     "downloads": 8236,
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
     },
     {
-     "id": "Nanbeige/Nanbeige4.3-3B",
-     "task": "text-generation",
-     "likes": 1663,
-     "downloads": 16770,
-     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+     "id": "Lightricks/LTX-2.5",
+     "task": "image-to-video",
+     "likes": 16045,
+     "downloads": 3390345,
+     "url": "https://huggingface.co/Lightricks/LTX-2.5"
     }
    ],
    "source": "Hugging Face",
@@ -1228,6 +1228,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-17T07:27:49+00:00",
- "generated_at": "2026-12-17T07:27:49+00:00"
+ "fetched_at": "2026-12-17T14:31:25+00:00",
+ "generated_at": "2026-12-17T14:31:25+00:00"
 }

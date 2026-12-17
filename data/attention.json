@@ -1,7 +1,7 @@
 {
  "collector": "attention",
- "fetched_at": "2026-12-17T07:27:49+00:00",
- "generated_at": "2026-12-17T07:27:49+00:00",
+ "fetched_at": "2026-12-17T14:31:25+00:00",
+ "generated_at": "2026-12-17T14:31:25+00:00",
  "wikipedia": {
   "ok": 62,
   "total": 62,
@@ -4299,7 +4299,7 @@
     "crypto",
     "stablecoin"
    ],
-   "stories24": 9
+   "stories24": 8
   },
   "markets": {
    "queries": [
@@ -4312,7 +4312,7 @@
     "censorship",
     "surveillance"
    ],
-   "stories24": 3
+   "stories24": 4
   }
  },
  "gdelt": {
@@ -4426,24 +4426,28 @@
     "query": "Ukraine",
     "series": [
      [
-      "20261207",
-      5.2486
-     ],
-     [
-      "20261208",
-      4.2875
-     ],
-     [
-      "20261209",
-      4.1523
-     ],
-     [
       "20261210",
       4.9408
      ],
      [
       "20261212",
       3.6689
+     ],
+     [
+      "20261213",
+      4.8914
+     ],
+     [
+      "20261214",
+      6.2945
+     ],
+     [
+      "20261215",
+      3.5231
+     ],
+     [
+      "20261216",
+      5.0115
      ]
     ]
    },
@@ -4511,7 +4515,7 @@
    }
   },
   "note": "Percent of all online news articles monitored by GDELT worldwide that match the query, daily average.",
-  "fetched_at": "2026-12-16T23:27:49+00:00"
+  "fetched_at": "2026-12-17T14:31:25+00:00"
  },
  "gdelt_ran": true
 }
