@@ -4,10 +4,6 @@
    "unit": "USD billions",
    "points": [
     [
-     "2026-08-20",
-     296.1
-    ],
-    [
      "2026-08-21",
      297.14
     ],
@@ -481,7 +477,11 @@
     ],
     [
      "2026-12-17",
-     279.87
+     279.85
+    ],
+    [
+     "2026-12-18",
+     280.0
     ]
    ],
    "source": "DefiLlama",
@@ -490,10 +490,6 @@
   "tvl": {
    "unit": "USD billions",
    "points": [
-    [
-     "2026-08-20",
-     77.7
-    ],
     [
      "2026-08-21",
      79.93
@@ -968,24 +964,28 @@
     ],
     [
      "2026-12-17",
-     59.39
+     58.02
+    ],
+    [
+     "2026-12-18",
+     58.68
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1724.6,
-   "change_24h": 1.01,
-   "btc_dominance": 53.3,
+   "market_cap_usd_b": 1710.1,
+   "change_24h": -0.59,
+   "btc_dominance": 53.2,
    "eth_dominance": 10.4,
-   "as_of": "2026-12-17T22:49:11+00:00",
+   "as_of": "2026-12-18T01:49:39+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
   "hacks": {
-   "total_usd_m": 7087.2,
-   "count": 136,
+   "total_usd_m": 7085.2,
+   "count": 133,
    "rows": [
     {
      "date": "2026-10-29",
@@ -1068,84 +1068,84 @@
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 3573,
+     "likes": 3611,
      "downloads": 66827,
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 10407,
+     "likes": 10441,
      "downloads": 378565,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "ACE-Music/ACE-Music-V1-Flash",
      "task": "text-to-audio",
-     "likes": 1076,
+     "likes": 1093,
      "downloads": 9008,
      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
     },
     {
+     "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+     "task": "",
+     "likes": 829,
+     "downloads": 0,
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 4197,
+     "likes": 4221,
      "downloads": 13846172,
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "task": "image-text-to-text",
-     "likes": 2452,
+     "likes": 2468,
      "downloads": 5480647,
      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
     },
     {
-     "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-     "task": "",
-     "likes": 696,
-     "downloads": 0,
-     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
-    },
-    {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 4253,
+     "likes": 4283,
      "downloads": 34959868,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "ukisai/Swift-Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 675,
+     "likes": 696,
      "downloads": 5602,
      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
     },
     {
      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
      "task": "image-to-image",
-     "likes": 1236,
+     "likes": 1256,
      "downloads": 431816,
      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
     },
     {
      "id": "ideogram-ai/Ideogram-4.6-dev",
      "task": "image-to-image",
-     "likes": 1348,
+     "likes": 1361,
      "downloads": 9175,
      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
     },
     {
      "id": "SteelmanLabs/Dexter-1-0.8B",
      "task": "robotics",
-     "likes": 621,
+     "likes": 636,
      "downloads": 3645,
      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
     },
     {
      "id": "thinkingmachines/Inkling-2-Mini-Base",
      "task": "image-text-to-text",
-     "likes": 525,
+     "likes": 542,
      "downloads": 8236,
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
     }
@@ -1211,6 +1211,10 @@
     [
      "2026-12-17",
      252
+    ],
+    [
+     "2026-12-18",
+     252
     ]
    ],
    "categories": "cs.AI, cs.LG, cs.CL",
@@ -1228,6 +1232,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-17T22:55:34+00:00",
- "generated_at": "2026-12-17T22:55:34+00:00"
+ "fetched_at": "2026-12-18T01:51:08+00:00",
+ "generated_at": "2026-12-18T01:51:08+00:00"
 }
