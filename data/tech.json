@@ -964,22 +964,22 @@
     ],
     [
      "2026-12-17",
-     58.02
+     57.12
     ],
     [
      "2026-12-18",
-     58.68
+     58.33
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1710.1,
-   "change_24h": -0.59,
-   "btc_dominance": 53.2,
-   "eth_dominance": 10.4,
-   "as_of": "2026-12-18T01:49:39+00:00",
+   "market_cap_usd_b": 1696.2,
+   "change_24h": -2.99,
+   "btc_dominance": 53.1,
+   "eth_dominance": 10.3,
+   "as_of": "2026-12-18T07:20:56+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,93 +1068,93 @@
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 3611,
+     "likes": 3680,
      "downloads": 66827,
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 10441,
+     "likes": 10495,
      "downloads": 378565,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
-     "id": "ACE-Music/ACE-Music-V1-Flash",
-     "task": "text-to-audio",
-     "likes": 1093,
-     "downloads": 9008,
-     "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
-    },
-    {
      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
      "task": "",
-     "likes": 829,
+     "likes": 1025,
      "downloads": 0,
      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
-     "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-     "task": "image-text-to-text",
-     "likes": 4221,
-     "downloads": 13846172,
-     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+     "id": "ACE-Music/ACE-Music-V1-Flash",
+     "task": "text-to-audio",
+     "likes": 1106,
+     "downloads": 9008,
+     "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
     },
     {
      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "task": "image-text-to-text",
-     "likes": 2468,
+     "likes": 2476,
      "downloads": 5480647,
      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
     },
     {
+     "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "task": "image-text-to-text",
+     "likes": 4243,
+     "downloads": 13846172,
+     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    },
+    {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 4283,
+     "likes": 4293,
      "downloads": 34959868,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "ukisai/Swift-Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 696,
+     "likes": 699,
      "downloads": 5602,
      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
     },
     {
      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
      "task": "image-to-image",
-     "likes": 1256,
+     "likes": 1268,
      "downloads": 431816,
      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
     },
     {
      "id": "ideogram-ai/Ideogram-4.6-dev",
      "task": "image-to-image",
-     "likes": 1361,
+     "likes": 1366,
      "downloads": 9175,
      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
     },
     {
-     "id": "SteelmanLabs/Dexter-1-0.8B",
-     "task": "robotics",
-     "likes": 636,
-     "downloads": 3645,
-     "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
-    },
-    {
      "id": "thinkingmachines/Inkling-2-Mini-Base",
      "task": "image-text-to-text",
-     "likes": 542,
+     "likes": 547,
      "downloads": 8236,
      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+    },
+    {
+     "id": "Lightricks/LTX-2.5",
+     "task": "image-to-video",
+     "likes": 16165,
+     "downloads": 3390345,
+     "url": "https://huggingface.co/Lightricks/LTX-2.5"
     }
    ],
    "source": "Hugging Face",
    "url": "https://huggingface.co/models?sort=trending"
   },
   "arxiv": {
-   "today": 252,
+   "today": 375,
    "history": [
     [
      "2026-12-01",
@@ -1214,7 +1214,7 @@
     ],
     [
      "2026-12-18",
-     252
+     375
     ]
    ],
    "categories": "cs.AI, cs.LG, cs.CL",
@@ -1232,6 +1232,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-18T01:51:08+00:00",
- "generated_at": "2026-12-18T01:51:08+00:00"
+ "fetched_at": "2026-12-18T07:27:06+00:00",
+ "generated_at": "2026-12-18T07:27:06+00:00"
 }
