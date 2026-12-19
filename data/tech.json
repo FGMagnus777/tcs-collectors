@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-19",
-     278.77
+     278.78
     ]
    ],
    "source": "DefiLlama",
@@ -968,18 +968,18 @@
     ],
     [
      "2026-12-19",
-     60.4
+     60.61
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1767.0,
-   "change_24h": -0.9,
-   "btc_dominance": 53.5,
-   "eth_dominance": 10.7,
-   "as_of": "2026-12-19T20:27:14+00:00",
+   "market_cap_usd_b": 1771.6,
+   "change_24h": -0.74,
+   "btc_dominance": 53.4,
+   "eth_dominance": 10.8,
+   "as_of": "2026-12-19T23:17:39+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,84 +1068,84 @@
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 4021,
+     "likes": 4056,
      "downloads": 110420,
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
      "task": "image-text-to-text",
-     "likes": 1706,
+     "likes": 1734,
      "downloads": 15516,
      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 10700,
+     "likes": 10727,
      "downloads": 423983,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "meta-models/Muse-Glimmer-1.5-30B",
      "task": "image-text-to-text",
-     "likes": 716,
+     "likes": 762,
      "downloads": 4645,
      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
     },
     {
-     "id": "ACE-Music/ACE-Music-V1-Flash",
-     "task": "text-to-audio",
-     "likes": 1196,
-     "downloads": 10868,
-     "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
-    },
-    {
      "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
      "task": "image-text-to-text",
-     "likes": 620,
+     "likes": 641,
      "downloads": 4434,
      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
     },
     {
+     "id": "ACE-Music/ACE-Music-V1-Flash",
+     "task": "text-to-audio",
+     "likes": 1213,
+     "downloads": 10868,
+     "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 4366,
+     "likes": 4384,
      "downloads": 37639329,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 4324,
+     "likes": 4350,
      "downloads": 15230957,
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
-     "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-     "task": "image-text-to-text",
-     "likes": 2490,
-     "downloads": 6040017,
-     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-    },
-    {
      "id": "apple/FLiTo",
      "task": "image-to-3d",
-     "likes": 510,
+     "likes": 527,
      "downloads": 0,
      "url": "https://huggingface.co/apple/FLiTo"
     },
     {
      "id": "LoyalAI/loyal-6gb",
      "task": "text-generation",
-     "likes": 535,
+     "likes": 551,
      "downloads": 219511,
      "url": "https://huggingface.co/LoyalAI/loyal-6gb"
     },
     {
+     "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "task": "image-text-to-text",
+     "likes": 2502,
+     "downloads": 6040017,
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    },
+    {
      "id": "Lightricks/LTX-2.5",
      "task": "image-to-video",
-     "likes": 16298,
+     "likes": 16327,
      "downloads": 3407951,
      "url": "https://huggingface.co/Lightricks/LTX-2.5"
     }
@@ -1236,6 +1236,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-19T20:23:36+00:00",
- "generated_at": "2026-12-19T20:23:36+00:00"
+ "fetched_at": "2026-12-19T23:14:04+00:00",
+ "generated_at": "2026-12-19T23:14:04+00:00"
 }
