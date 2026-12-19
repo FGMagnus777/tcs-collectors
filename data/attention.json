@@ -1,7 +1,7 @@
 {
  "collector": "attention",
- "fetched_at": "2026-12-19T06:57:10+00:00",
- "generated_at": "2026-12-19T06:57:10+00:00",
+ "fetched_at": "2026-12-19T12:54:03+00:00",
+ "generated_at": "2026-12-19T12:54:03+00:00",
  "wikipedia": {
   "ok": 62,
   "total": 62,
@@ -4291,7 +4291,7 @@
     "LLM",
     "OpenAI"
    ],
-   "stories24": 333
+   "stories24": 311
   },
   "web3": {
    "queries": [
@@ -4299,7 +4299,7 @@
     "crypto",
     "stablecoin"
    ],
-   "stories24": 13
+   "stories24": 8
   },
   "markets": {
    "queries": [
@@ -4312,7 +4312,7 @@
     "censorship",
     "surveillance"
    ],
-   "stories24": 5
+   "stories24": 3
   }
  },
  "gdelt": {
@@ -4405,10 +4405,6 @@
     "query": "\"United Arab Emirates\"",
     "series": [
      [
-      "20261212",
-      0.0
-     ],
-     [
       "20261213",
       0.0931
      ],
@@ -4467,18 +4463,6 @@
     "query": "Trump Putin",
     "series": [
      [
-      "20261209",
-      0.4478
-     ],
-     [
-      "20261210",
-      0.703
-     ],
-     [
-      "20261212",
-      0.6435
-     ],
-     [
       "20261213",
       0.9465
      ],
@@ -4488,7 +4472,19 @@
      ],
      [
       "20261215",
-      0.9535
+      0.6965
+     ],
+     [
+      "20261216",
+      0.9216
+     ],
+     [
+      "20261217",
+      0.3933
+     ],
+     [
+      "20261219",
+      0.1993
      ]
     ]
    },
@@ -4527,7 +4523,7 @@
    }
   },
   "note": "Percent of all online news articles monitored by GDELT worldwide that match the query, daily average.",
-  "fetched_at": "2026-12-19T01:40:19+00:00"
+  "fetched_at": "2026-12-19T12:54:03+00:00"
  },
- "gdelt_ran": false
+ "gdelt_ran": true
 }
