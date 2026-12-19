@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-19",
-     278.76
+     278.72
     ]
    ],
    "source": "DefiLlama",
@@ -964,28 +964,28 @@
     ],
     [
      "2026-12-18",
-     59.18
+     58.55
     ],
     [
      "2026-12-19",
-     59.78
+     60.63
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1781.2,
-   "change_24h": 0.77,
-   "btc_dominance": 53.5,
+   "market_cap_usd_b": 1771.2,
+   "change_24h": 1.33,
+   "btc_dominance": 53.4,
    "eth_dominance": 10.8,
-   "as_of": "2026-12-19T01:43:55+00:00",
+   "as_of": "2026-12-19T06:54:51+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
   "hacks": {
-   "total_usd_m": 7085.3,
-   "count": 136,
+   "total_usd_m": 7085.4,
+   "count": 137,
    "rows": [
     {
      "date": "2026-10-29",
@@ -1068,93 +1068,93 @@
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 3835,
+     "likes": 3886,
      "downloads": 90338,
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
      "task": "image-text-to-text",
-     "likes": 1479,
+     "likes": 1528,
      "downloads": 6081,
      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 10597,
+     "likes": 10621,
      "downloads": 403520,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "ACE-Music/ACE-Music-V1-Flash",
      "task": "text-to-audio",
-     "likes": 1151,
+     "likes": 1158,
      "downloads": 9944,
      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
     },
     {
      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 4271,
+     "likes": 4292,
      "downloads": 14535156,
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 4328,
+     "likes": 4341,
      "downloads": 36286946,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
-     "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-     "task": "image-text-to-text",
-     "likes": 2484,
-     "downloads": 5775642,
-     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-    },
-    {
      "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
      "task": "image-text-to-text",
-     "likes": 556,
+     "likes": 575,
      "downloads": 1840,
      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
     },
     {
+     "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "task": "image-text-to-text",
+     "likes": 2489,
+     "downloads": 5775642,
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    },
+    {
      "id": "LoyalAI/loyal-6gb",
      "task": "text-generation",
-     "likes": 497,
+     "likes": 511,
      "downloads": 147378,
      "url": "https://huggingface.co/LoyalAI/loyal-6gb"
     },
     {
-     "id": "ukisai/Swift-Qwen4-35B-A3B",
+     "id": "meta-models/Muse-Glimmer-1.5-30B",
      "task": "image-text-to-text",
-     "likes": 719,
-     "downloads": 6181,
-     "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
-    },
-    {
-     "id": "Lightricks/LTX-2.5",
-     "task": "image-to-video",
-     "likes": 16230,
-     "downloads": 3367235,
-     "url": "https://huggingface.co/Lightricks/LTX-2.5"
+     "likes": 401,
+     "downloads": 3,
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
     },
     {
      "id": "apple/FLiTo",
      "task": "image-to-3d",
-     "likes": 433,
+     "likes": 452,
      "downloads": 0,
      "url": "https://huggingface.co/apple/FLiTo"
+    },
+    {
+     "id": "Lightricks/LTX-2.5",
+     "task": "image-to-video",
+     "likes": 16250,
+     "downloads": 3367235,
+     "url": "https://huggingface.co/Lightricks/LTX-2.5"
     }
    ],
    "source": "Hugging Face",
    "url": "https://huggingface.co/models?sort=trending"
   },
   "arxiv": {
-   "today": 375,
+   "today": 0,
    "history": [
     [
      "2026-12-01",
@@ -1236,6 +1236,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-19T01:40:19+00:00",
- "generated_at": "2026-12-19T01:40:19+00:00"
+ "fetched_at": "2026-12-19T06:57:10+00:00",
+ "generated_at": "2026-12-19T06:57:10+00:00"
 }
