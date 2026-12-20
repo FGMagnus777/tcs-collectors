@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-20",
-     279.0
+     279.02
     ]
    ],
    "source": "DefiLlama",
@@ -968,18 +968,18 @@
     ],
     [
      "2026-12-20",
-     59.75
+     59.99
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1729.9,
-   "change_24h": -4.72,
-   "btc_dominance": 54.3,
+   "market_cap_usd_b": 1726.6,
+   "change_24h": -5.09,
+   "btc_dominance": 54.2,
    "eth_dominance": 10.9,
-   "as_of": "2026-12-20T18:01:04+00:00",
+   "as_of": "2026-12-20T21:01:33+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,84 +1068,84 @@
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 4241,
+     "likes": 4264,
      "downloads": 121760,
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
      "task": "image-text-to-text",
-     "likes": 1904,
+     "likes": 1939,
      "downloads": 20465,
      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 10869,
+     "likes": 10893,
      "downloads": 439362,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "meta-models/Muse-Glimmer-1.5-30B",
      "task": "image-text-to-text",
-     "likes": 988,
+     "likes": 1019,
      "downloads": 14907,
      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
     },
     {
      "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
      "task": "image-text-to-text",
-     "likes": 701,
+     "likes": 707,
      "downloads": 5548,
      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
     },
     {
      "id": "apple/FLiTo",
      "task": "image-to-3d",
-     "likes": 594,
+     "likes": 606,
      "downloads": 0,
      "url": "https://huggingface.co/apple/FLiTo"
     },
     {
      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 4449,
+     "likes": 4474,
      "downloads": 15903735,
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
-     "id": "ACE-Music/ACE-Music-V1-Flash",
-     "task": "text-to-audio",
-     "likes": 1245,
-     "downloads": 11706,
-     "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
-    },
-    {
-     "id": "unsloth/Qwen4-35B-A3B-GGUF",
-     "task": "image-text-to-text",
-     "likes": 4438,
-     "downloads": 38873202,
-     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
-    },
-    {
      "id": "LoyalAI/loyal-6gb",
      "task": "text-generation",
-     "likes": 606,
+     "likes": 615,
      "downloads": 265439,
      "url": "https://huggingface.co/LoyalAI/loyal-6gb"
     },
     {
+     "id": "unsloth/Qwen4-35B-A3B-GGUF",
+     "task": "image-text-to-text",
+     "likes": 4447,
+     "downloads": 38873202,
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    },
+    {
+     "id": "ACE-Music/ACE-Music-V1-Flash",
+     "task": "text-to-audio",
+     "likes": 1254,
+     "downloads": 11706,
+     "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
      "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
      "task": "image-text-to-text",
-     "likes": 431,
+     "likes": 447,
      "downloads": 950703,
      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
     },
     {
      "id": "Lightricks/LTX-2.5",
      "task": "image-to-video",
-     "likes": 16461,
+     "likes": 16491,
      "downloads": 3420061,
      "url": "https://huggingface.co/Lightricks/LTX-2.5"
     }
@@ -1236,6 +1236,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-20T17:55:54+00:00",
- "generated_at": "2026-12-20T17:55:54+00:00"
+ "fetched_at": "2026-12-20T20:55:06+00:00",
+ "generated_at": "2026-12-20T20:55:06+00:00"
 }
