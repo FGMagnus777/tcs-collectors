@@ -1,8 +1,8 @@
 {
- "run_id": "20261221T000002Z",
- "started_at": "2026-12-21T00:00:02+00:00",
- "finished_at": "2026-12-21T00:04:00+00:00",
- "duration_s": 238.3,
+ "run_id": "20261221T042444Z",
+ "started_at": "2026-12-21T04:24:44+00:00",
+ "finished_at": "2026-12-21T04:27:36+00:00",
+ "duration_s": 171.9,
  "gate": {
   "full_run": true,
   "gdelt_ran": false
@@ -10,29 +10,29 @@
  "collectors": {
   "headlines": {
    "ok": true,
-   "count": 1827,
-   "new": 140,
+   "count": 1859,
+   "new": 168,
    "file": "headlines.json",
-   "feeds_ok": 296,
+   "feeds_ok": 295,
    "feeds_total": 297,
-   "seconds": 62.4
+   "seconds": 50.6
   },
   "channels": {
    "ok": true,
-   "count": 189,
-   "new": 39,
+   "count": 140,
+   "new": 29,
    "file": "channels.json",
-   "telegram_posts": 123,
+   "telegram_posts": 132,
    "telegram_channels_ok": 16,
-   "youtube_videos": 66,
-   "youtube_channels_ok": 19,
+   "youtube_videos": 8,
+   "youtube_channels_ok": 3,
    "truth_social_ok": true,
-   "seconds": 4.2
+   "seconds": 2.4
   },
   "social": {
    "ok": true,
-   "count": 97,
-   "new": 21,
+   "count": 104,
+   "new": 24,
    "file": "social.json",
    "bluesky_queries_ok": 54,
    "forum_sources_ok": {
@@ -40,12 +40,12 @@
     "Lobsters": 25,
     "Lemmy news@lemmy.world": 15,
     "Lemmy technology@lemmy.world": 15,
-    "Lemmy worldnews@lemmy.ml": 6,
+    "Lemmy worldnews@lemmy.ml": 9,
     "Lemmy europe@feddit.org": 10,
     "Lemmy science@lemmy.world": 9
    },
    "mastodon_links": 20,
-   "seconds": 86.5
+   "seconds": 96.1
   },
   "attention": {
    "ok": true,
@@ -56,7 +56,7 @@
    "mastodon_ok": 35,
    "gdelt_ok": 7,
    "gdelt_ran": false,
-   "seconds": 83.6
+   "seconds": 21.7
   },
   "tech": {
    "ok": true,
@@ -71,7 +71,7 @@
     "huggingface": true,
     "arxiv": true
    },
-   "seconds": 0.5
+   "seconds": 0.3
   },
   "markets": {
    "ok": true,
@@ -82,9 +82,9 @@
     "BNO": 59.1,
     "GLD": 333.99,
     "ITA": 73.25,
-    "BTC-USD": 46428.95
+    "BTC-USD": 45480.35
    },
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "elections": {
    "ok": true,
@@ -93,270 +93,262 @@
    "file": "elections.json",
    "early_vote_ok": true,
    "early_voted": 67653833,
-   "seconds": 0.9
+   "seconds": 0.5
   }
  },
  "new_items": {
   "headlines": [
-   "d4b71d86efe6",
-   "ae1cce0547c2",
-   "676e03b6597d",
-   "0e05ac319d6d",
-   "171a68c4ff53",
-   "8aa8bf437e1f",
-   "9e165673e201",
-   "52f7297b3f2c",
-   "db670ce2473b",
-   "70c856525e6b",
-   "b958b1e0d057",
-   "83d797d9ad1e",
-   "c3744346f7dd",
-   "d84cf2a278b6",
-   "acdb65d6a5a9",
-   "d2c448778cd1",
-   "101e2b197194",
-   "1fc1c1b87604",
-   "7e7dbbb5b96b",
-   "57894566133f",
-   "bbb5739c868b",
-   "d7982118d9a9",
-   "236d75eee96e",
-   "f65ca4c48c2d",
-   "78ac99d93aba",
-   "d28f66419913",
-   "621f23b30dc7",
-   "6f821abe9f32",
-   "fa208a72dd51",
-   "581300161674",
-   "c8b9a732964f",
-   "c48df14bb396",
-   "a8dd1ad1766c",
-   "efb162a83901",
-   "5728145bfd44",
-   "392fe1a2c679",
-   "be0c9a5f74bc",
-   "e9a63a4bb552",
-   "c0aa44756a7f",
-   "fd9c65146fbe",
-   "d92db4f33868",
-   "e83abe90a40e",
-   "24b90960b1c3",
-   "f33168a0debd",
-   "7f86c3e912eb",
-   "03b5e64804f3",
-   "efe3c28c6145",
-   "063335c23824",
-   "996455fa52e7",
-   "a8373a120a07"
+   "124776b40531",
+   "22362bc5c6bc",
+   "9382231032ab",
+   "61baf85f9a2c",
+   "736bd0d7232c",
+   "7b9e99a86684",
+   "570824f21950",
+   "8cd761448e76",
+   "bcd3e76efe11",
+   "4d3bde16171d",
+   "02884b7250d4",
+   "adc3c5d4af72",
+   "c8f5d587214a",
+   "344255bdf338",
+   "e47bedeedcfa",
+   "19e97bdac592",
+   "cfea01248d22",
+   "52c2a1ce1e49",
+   "69bacb49a2dc",
+   "3a50e2d0156f",
+   "af6f49b33e90",
+   "239b9d81350a",
+   "3d58fd8833e7",
+   "bb4945cd8767",
+   "febd32dd5d7d",
+   "776982273743",
+   "2dc5f91fe899",
+   "4c4454fc7772",
+   "630fb0718ecf",
+   "095176678858",
+   "0aee15c6e538",
+   "fac663cf9f86",
+   "3a4bb9a5a016",
+   "4a4e6821d717",
+   "eea1cd0fe73f",
+   "87b4a2053175",
+   "f786078d1ad0",
+   "a42d1de45af9",
+   "5785b1b8f918",
+   "b5f83c5af11b",
+   "f4ee8eedd514",
+   "5f06d3dbe79c",
+   "cbb15bb24848",
+   "7951eedccf2c",
+   "61c8c25987bc",
+   "7339f81e5d67",
+   "a765bdb65990",
+   "f784d135d39a",
+   "5ecd07757a07",
+   "8a730aba032e"
   ],
   "telegram": [
-   "https://t.me/presstv/219717",
-   "https://t.me/QudsNen/248973",
-   "https://t.me/KyivIndependent_official/57782",
-   "https://t.me/QudsNen/248972",
-   "https://t.me/presstv/219715",
-   "https://t.me/QudsNen/248971",
-   "https://t.me/intelslava/100244",
-   "https://t.me/QudsNen/248970",
-   "https://t.me/presstv/219714",
-   "https://t.me/QudsNen/248969",
-   "https://t.me/presstv/219713",
-   "https://t.me/QudsNen/248968",
-   "https://t.me/presstv/219712",
-   "https://t.me/QudsNen/248967",
-   "https://truthsocial.com/@realDonaldTrump/117820877690251852",
-   "https://t.me/KyivIndependent_official/57781",
-   "https://t.me/QudsNen/248966",
-   "https://t.me/presstv/219711",
-   "https://truthsocial.com/@realDonaldTrump/117820795365358354",
-   "https://t.me/presstv/219710",
-   "https://t.me/intelslava/100243",
-   "https://t.me/QudsNen/248965",
-   "https://t.me/intelslava/100242",
-   "https://t.me/intelslava/100241",
-   "https://truthsocial.com/@realDonaldTrump/117820717798806306",
-   "https://t.me/presstv/219709",
-   "https://t.me/QudsNen/248964"
+   "https://truthsocial.com/@realDonaldTrump/117822324235940751",
+   "https://truthsocial.com/@realDonaldTrump/117822322719753464",
+   "https://truthsocial.com/@realDonaldTrump/117822321112677709",
+   "https://truthsocial.com/@realDonaldTrump/117822319214473074",
+   "https://t.me/presstv/219734",
+   "https://t.me/presstv/219733",
+   "https://t.me/presstv/219732",
+   "https://t.me/presstv/219731",
+   "https://t.me/presstv/219730",
+   "https://t.me/presstv/219729",
+   "https://t.me/presstv/219728",
+   "https://truthsocial.com/@realDonaldTrump/117822033297257042",
+   "https://truthsocial.com/@realDonaldTrump/117822009452750284",
+   "https://t.me/QudsNen/248981",
+   "https://t.me/presstv/219727",
+   "https://t.me/KyivIndependent_official/57783",
+   "https://t.me/presstv/219723",
+   "https://t.me/QudsNen/248980",
+   "https://t.me/intelslava/100245",
+   "https://t.me/presstv/219722",
+   "https://t.me/QudsNen/248979",
+   "https://t.me/presstv/219721",
+   "https://t.me/QudsNen/248978",
+   "https://t.me/presstv/219720",
+   "https://t.me/QudsNen/248977",
+   "https://t.me/QudsNen/248975",
+   "https://t.me/presstv/219718",
+   "https://t.me/QudsNen/248974",
+   "https://t.me/intelslava/100231"
   ],
-  "youtube": [
-   "https://www.youtube.com/shorts/_87r1n_ECQA",
-   "https://www.youtube.com/shorts/IF6wHHJWV84",
-   "https://www.youtube.com/watch?v=d7pnGV-_RdU",
-   "https://www.youtube.com/watch?v=lrU1UTzMEy4",
-   "https://www.youtube.com/watch?v=6MFnNVSIL9o",
-   "https://www.youtube.com/watch?v=FR7Fv74lxvQ",
-   "https://www.youtube.com/watch?v=46dPvkzIprA",
-   "https://www.youtube.com/shorts/sQ0R8YfcDak",
-   "https://www.youtube.com/shorts/toQc6zRuDyY",
-   "https://www.youtube.com/watch?v=clJKQNp7Wks",
-   "https://www.youtube.com/watch?v=MrECjcXd_NM",
-   "https://www.youtube.com/watch?v=D5Kf616-EQE"
-  ],
+  "youtube": [],
   "forums": [
-   "https://news.ycombinator.com/item?id=50979732",
-   "https://news.ycombinator.com/item?id=50981562",
-   "https://news.ycombinator.com/item?id=50982847",
-   "https://news.ycombinator.com/item?id=50981693",
-   "https://news.ycombinator.com/item?id=50982994",
-   "https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home",
-   "https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my",
-   "https://infosec.pub/post/56481192",
-   "https://lemmy.world/post/55975292",
-   "https://sh.itjust.works/post/71856414",
-   "https://lemmy.dbzer0.com/post/80216933",
-   "https://scribe.disroot.org/post/13133246",
-   "https://lemmy.world/post/55961375",
-   "https://lemmy.world/post/55966910",
-   "https://feddit.online/c/technology@lemmy.world/p/2212432/voters-want-the-next-president-to-back-an-ai-slowdown",
-   "https://feddit.online/c/technology@lemmy.world/p/2212325/doctors-fear-ai-could-hurt-patients-but-theyre-still-training-it",
-   "https://lemmy.org/post/6628196",
-   "https://programming.dev/post/61160063",
-   "https://lemmy.world/post/55973179",
-   "https://lemmy.world/post/55974137",
-   "https://programming.dev/post/61161315"
+   "https://news.ycombinator.com/item?id=50983207",
+   "https://news.ycombinator.com/item?id=50983657",
+   "https://news.ycombinator.com/item?id=50983734",
+   "https://news.ycombinator.com/item?id=50984048",
+   "https://news.ycombinator.com/item?id=50983461",
+   "https://news.ycombinator.com/item?id=50984133",
+   "https://news.ycombinator.com/item?id=50984235",
+   "https://news.ycombinator.com/item?id=50984921",
+   "https://news.ycombinator.com/item?id=50983558",
+   "https://news.ycombinator.com/item?id=50982646",
+   "https://news.ycombinator.com/item?id=50984976",
+   "https://news.ycombinator.com/item?id=50984568",
+   "https://news.ycombinator.com/item?id=50985313",
+   "https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh",
+   "https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running",
+   "https://lobste.rs/s/kwsiyu/invisible_prison",
+   "https://lobste.rs/s/zorod5/unexpected_goal_drift_during_use",
+   "https://infosec.pub/post/56481131",
+   "https://lemmy.world/post/55974815",
+   "https://lemmus.org/post/27825838",
+   "https://feddit.org/post/39605961",
+   "https://lemmy.ml/post/56840568",
+   "https://lemmy.org/post/6628686",
+   "https://lemmy.org/post/6629307"
   ]
  },
  "material": {
   "new_official_telegram": [
    {
+    "channel": "Donald J. Trump on Truth Social",
+    "kind": "Official account, sitting U.S. president",
+    "published": "2026-12-21T04:06:32+00:00",
+    "text": "Spy agency watchdog makes three ‘urgent concern’ referrals, including China election interference: https:// justthenews.com/government/sec urity/spy-agency-watc",
+    "url": "https://truthsocial.com/@realDonaldTrump/117822324235940751"
+   },
+   {
+    "channel": "Donald J. Trump on Truth Social",
+    "kind": "Official account, sitting U.S. president",
+    "published": "2026-12-21T04:06:09+00:00",
+    "text": "Trump makes a case for global deregulation in front of G20 and the world: https:// justthenews.com/government/whi te-house/trump-makes-case-global-deregulation-",
+    "url": "https://truthsocial.com/@realDonaldTrump/117822322719753464"
+   },
+   {
+    "channel": "Donald J. Trump on Truth Social",
+    "kind": "Official account, sitting U.S. president",
+    "published": "2026-12-21T04:05:44+00:00",
+    "text": "Nigerian immigrant had access to Georgia election machines, now indicted on naturalization fraud: https:// justthenews.com/politics-polic y/elections/nigerian-i",
+    "url": "https://truthsocial.com/@realDonaldTrump/117822321112677709"
+   },
+   {
+    "channel": "Donald J. Trump on Truth Social",
+    "kind": "Official account, sitting U.S. president",
+    "published": "2026-12-21T04:05:15+00:00",
+    "text": "Grassley accuses ex-Prosecutor Jack Smith of ‘stunning weaponization’ of Trump probes: https:// justthenews.com/government/con gress/grassley-releases-majority-",
+    "url": "https://truthsocial.com/@realDonaldTrump/117822319214473074"
+   },
+   {
     "channel": "Press TV",
     "kind": "State-affiliated media",
-    "published": "2026-12-20T23:57:17+00:00",
-    "text": "Palestinians turn Gaza’s rubble into makeshift farms amid agricultural devastation Minas Al Jabbour reports from Gaza City @PressTV",
-    "url": "https://t.me/presstv/219717"
+    "published": "2026-12-21T04:01:45+00:00",
+    "text": "Pro-Netanyahu protesters take to the streets of Tel Aviv for another night, blocking a major highway, setting fires, and confronting police. Videos: RyanRozbian",
+    "url": "https://t.me/presstv/219734"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-21T03:40:39+00:00",
+    "text": "Two violating oil tankers catch fire after striking naval mines in Strait of Hormuz Two oil tankers violating the Islamic Republic’s maritime regulations have s",
+    "url": "https://t.me/presstv/219733"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-21T03:35:25+00:00",
+    "text": "🎥 The Bride of Lebanon - Part 2 🔻 Masoumeh Kalbasi made Lebanon her home and built a life around her family, until an Israeli airstrike changed everything. 📺 Tu",
+    "url": "https://t.me/presstv/219732"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-21T03:27:01+00:00",
+    "text": "Wheels of industry turning despite wartime challenges in Iran Gisoo Misha Ahmadi reports from Kermanshah @PressTV",
+    "url": "https://t.me/presstv/219731"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-21T03:12:48+00:00",
+    "text": "Prominent Iraqi religious figure Grand Ayatollah Hosseini Haeri has passed away. @PressTV",
+    "url": "https://t.me/presstv/219730"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-21T03:08:24+00:00",
+    "text": "Iran calls out US carrier deployment 1,500 miles from Hormuz The Islamic Revolution Guards Corps (IRGC) has challenged the US naval deployment in the Arabian Se",
+    "url": "https://t.me/presstv/219729"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-21T02:55:31+00:00",
+    "text": "Epstein used young assistant in bid to lure Qatar’s Emir to private island, files reveal Jeffrey Epstein spent more than a year attempting to arrange meetings b",
+    "url": "https://t.me/presstv/219728"
+   },
+   {
+    "channel": "Donald J. Trump on Truth Social",
+    "kind": "Official account, sitting U.S. president",
+    "published": "2026-12-21T02:52:32+00:00",
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117820317471515039 This is a big deal. Our Elections are rigged. Mail-In Votes, and much else, are ou",
+    "url": "https://truthsocial.com/@realDonaldTrump/117822033297257042"
+   },
+   {
+    "channel": "Donald J. Trump on Truth Social",
+    "kind": "Official account, sitting U.S. president",
+    "published": "2026-12-21T02:46:29+00:00",
+    "text": "RT @ realDonaldTrump I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD",
+    "url": "https://truthsocial.com/@realDonaldTrump/117822009452750284"
    },
    {
     "channel": "Quds News Network",
     "kind": "Independent news",
-    "published": "2026-12-20T23:52:28+00:00",
-    "text": "Braeking | An Israeli occupation helicopter fires a missile near Al-Shifa Hospital, west of Gaza City.",
-    "url": "https://t.me/QudsNen/248973"
+    "published": "2026-12-21T02:38:35+00:00",
+    "text": "Demonstrators marched through Cork City, Ireland, on Saturday afternoon at the 166th consecutive weekly rally held in solidarity with Palestine, continuing a su",
+    "url": "https://t.me/QudsNen/248981"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-21T02:37:38+00:00",
+    "text": "Voices of solidarity with Palestine filled the streets of Berlin as demonstrators marched through the German capital on Saturday, demanding freedom and justice ",
+    "url": "https://t.me/presstv/219727"
    },
    {
     "channel": "The Kyiv Independent",
     "kind": "Independent news",
-    "published": "2026-12-20T23:43:39+00:00",
-    "text": "⚡️ Historical documents taken by Nazis during WWII returned to Ukrainian archives. Historical documents taken from Ukraine by the Nazis during World War II have",
-    "url": "https://t.me/KyivIndependent_official/57782"
-   },
-   {
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-20T23:20:12+00:00",
-    "text": "Spanish politician Manuela Bergerot joined a pro-Palestine protest in Torrelodones, near Madrid, opposing the planting of 40 olive trees donated by the Israeli ",
-    "url": "https://t.me/QudsNen/248972"
+    "published": "2026-12-21T02:28:52+00:00",
+    "text": "⚡️ Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires . Pope Leo XIV welcomed the planned Christmas and New Year's ceasefires between Russia and Ukr",
+    "url": "https://t.me/KyivIndependent_official/57783"
    },
    {
     "channel": "Press TV",
     "kind": "State-affiliated media",
-    "published": "2026-12-20T22:57:17+00:00",
-    "text": "French FM condemns Israeli settlement expansion, settler ‘terror’ against Palestinians French Foreign Minister Jean-Noël Barrot has criticized Israel’s continue",
-    "url": "https://t.me/presstv/219715"
+    "published": "2026-12-21T01:57:24+00:00",
+    "text": "Palestinian infant dies from severe cold in Gaza amid Israeli restrictions on shelter supplies A Palestinian infant has died from severe cold in the besieged Ga",
+    "url": "https://t.me/presstv/219723"
    },
    {
     "channel": "Quds News Network",
     "kind": "Independent news",
-    "published": "2026-12-20T22:51:55+00:00",
-    "text": "Breaking | A Palestinian was wounded by Israeli occupation gunfire while storming the Balata refugee camp, east of the city of Nablus in the occupied West Bank.",
-    "url": "https://t.me/QudsNen/248971"
+    "published": "2026-12-21T01:55:11+00:00",
+    "text": "Demonstrators took to the streets of Hannover, Germany, on Saturday, raising Palestinian flags and wearing keffiyehs.",
+    "url": "https://t.me/QudsNen/248980"
    },
    {
     "channel": "Intel Slava",
     "kind": "Commentary channel, pro-Russian",
-    "published": "2026-12-20T22:45:54+00:00",
-    "text": "🇺🇸 ☪️ ⚡️ — A right-wing extremist attempted to carry out a mass shooting at an Islamic Dawah Center in Milwaukee, Wisconsin. The attacker, identified as Kaiden ",
-    "url": "https://t.me/intelslava/100244"
-   },
-   {
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-20T22:45:16+00:00",
-    "text": "Gaza’s dialysis services face a possible shutdown within 10 days due to critical shortages of citric acid and other essential medical supplies, putting 683 kidn",
-    "url": "https://t.me/QudsNen/248970"
+    "published": "2026-12-21T01:48:41+00:00",
+    "text": "🇷🇺 🇺🇦 ⚡️ — Footage shows Russian operators of Mangas heavy hexacopters from the Vostok Group of Forces delivering ammunition, food and medical supplies to Russi",
+    "url": "https://t.me/intelslava/100245"
    },
    {
     "channel": "Press TV",
     "kind": "State-affiliated media",
-    "published": "2026-12-20T22:44:00+00:00",
-    "text": "Netanyahu supporters torched a tree outside the home of the regime’s so-called internal security minister, Yair Golan. @PressTV",
-    "url": "https://t.me/presstv/219714"
-   },
-   {
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-20T22:33:57+00:00",
-    "text": "Pro-Palestine protesters took to Carnaby Street in central London today to picket Donutelier over its corporate ties to Israeli bakery chain Roladin. Activists ",
-    "url": "https://t.me/QudsNen/248969"
-   },
-   {
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-20T22:15:55+00:00",
-    "text": "‘Killer of Minab children’ nearing his end, Leader’s adviser says after US Senate overrides Trump veto A senior adviser to the Leader of the Islamic Revolution,",
-    "url": "https://t.me/presstv/219713"
-   },
-   {
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-20T22:15:24+00:00",
-    "text": "A demonstration in Berlin on Saturday in support of Palestine and condemning the Israeli genocide in Gaza.",
-    "url": "https://t.me/QudsNen/248968"
-   },
-   {
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-20T22:01:14+00:00",
-    "text": "Iran capable of striking US assets beyond region: Army spokesman The Iranian Army spokesman says the country is fully capable of striking US assets stationed be",
-    "url": "https://t.me/presstv/219712"
-   },
-   {
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-20T21:58:54+00:00",
-    "text": "Israeli occupation forces storm the Balata Youth Club, east of Nablus in the occupied West Bank.",
-    "url": "https://t.me/QudsNen/248967"
-   },
-   {
-    "channel": "Donald J. Trump on Truth Social",
-    "kind": "Official account, sitting U.S. president",
-    "published": "2026-12-20T21:58:39+00:00",
-    "text": "The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sessions in the History ",
-    "url": "https://truthsocial.com/@realDonaldTrump/117820877690251852"
-   },
-   {
-    "channel": "The Kyiv Independent",
-    "kind": "Independent news",
-    "published": "2026-12-20T21:50:02+00:00",
-    "text": "⚡️ Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says. Hours before, Zelensky also revealed that the European Union will disbu",
-    "url": "https://t.me/KyivIndependent_official/57781"
-   },
-   {
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-20T21:44:01+00:00",
-    "text": "https://qudsnen.com/post?id=68792&slug=israeli-settlers-torch-palestinian-property-in-a-west-bank-village Israeli terrorist settlers set fire to Palestinian hom",
-    "url": "https://t.me/QudsNen/248966"
-   },
-   {
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-20T21:39:00+00:00",
-    "text": "A scuffle between Israeli forces and Netanyahu supporters last night turned into a virtual boxing ring. @PressTV",
-    "url": "https://t.me/presstv/219711"
-   },
-   {
-    "channel": "Donald J. Trump on Truth Social",
-    "kind": "Official account, sitting U.S. president",
-    "published": "2026-12-20T21:37:43+00:00",
-    "text": "Tariffs are bringing Companies from around the World back into the United States! President DONALD J. TRUMP This Ontario company has been paying $500,000 a week",
-    "url": "https://truthsocial.com/@realDonaldTrump/117820795365358354"
-   },
-   {
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-20T21:30:38+00:00",
-    "text": "US Senator, Bernie Sanders: The American people are tired of funding Israel’s genocide on Gaza. @PressTV",
-    "url": "https://t.me/presstv/219710"
+    "published": "2026-12-21T01:47:41+00:00",
+    "text": "US, Israel seek to disrupt Iranian technological development: Analyst Researcher and author Reza Vedadi says the possible involvement of Israel, the US, or thei",
+    "url": "https://t.me/presstv/219722"
    }
   ],
   "collector_failures": [],
@@ -364,18 +356,13 @@
   "headline_spikes": [
    {
     "tracker": "israel-iran-gaza",
-    "h24": 222,
-    "prev_h24": 199
-   },
-   {
-    "tracker": "middle-east",
-    "h24": 120,
-    "prev_h24": 88
+    "h24": 232,
+    "prev_h24": 222
    },
    {
     "tracker": "ai",
-    "h24": 124,
-    "prev_h24": 104
+    "h24": 149,
+    "prev_h24": 124
    }
   ]
  }
