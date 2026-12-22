@@ -1,7 +1,7 @@
 {
  "collector": "attention",
- "fetched_at": "2026-12-22T02:39:48+00:00",
- "generated_at": "2026-12-22T02:39:48+00:00",
+ "fetched_at": "2026-12-22T09:32:01+00:00",
+ "generated_at": "2026-12-22T09:32:01+00:00",
  "wikipedia": {
   "ok": 62,
   "total": 62,
@@ -4035,7 +4035,7 @@
     "LLM",
     "OpenAI"
    ],
-   "stories24": 336
+   "stories24": 350
   },
   "web3": {
    "queries": [
@@ -4043,20 +4043,20 @@
     "crypto",
     "stablecoin"
    ],
-   "stories24": 12
+   "stories24": 11
   },
   "markets": {
    "queries": [
     "stock market"
    ],
-   "stories24": 3
+   "stories24": 2
   },
   "democracy": {
    "queries": [
     "censorship",
     "surveillance"
    ],
-   "stories24": 3
+   "stories24": 2
   }
  },
  "gdelt": {
@@ -4170,12 +4170,8 @@
     "query": "Ukraine",
     "series": [
      [
-      "20261214",
-      6.2945
-     ],
-     [
       "20261215",
-      3.5231
+      4.1745
      ],
      [
       "20261216",
@@ -4187,7 +4183,19 @@
      ],
      [
       "20261219",
-      2.7404
+      3.0821
+     ],
+     [
+      "20261220",
+      3.947
+     ],
+     [
+      "20261221",
+      4.019
+     ],
+     [
+      "20261222",
+      2.7395
      ]
     ]
    },
@@ -4243,7 +4251,7 @@
    }
   },
   "note": "Percent of all online news articles monitored by GDELT worldwide that match the query, daily average.",
-  "fetched_at": "2026-12-21T21:01:23+00:00"
+  "fetched_at": "2026-12-22T09:32:01+00:00"
  },
- "gdelt_ran": false
+ "gdelt_ran": true
 }
