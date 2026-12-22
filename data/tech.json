@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-22",
-     278.89
+     278.88
     ]
    ],
    "source": "DefiLlama",
@@ -512,7 +512,7 @@
     ],
     [
      "2026-08-30",
-     82.87
+     82.88
     ],
     [
      "2026-08-31",
@@ -524,7 +524,7 @@
     ],
     [
      "2026-09-02",
-     81.25
+     81.26
     ],
     [
      "2026-09-03",
@@ -564,7 +564,7 @@
     ],
     [
      "2026-09-12",
-     85.19
+     85.2
     ],
     [
      "2026-09-13",
@@ -588,7 +588,7 @@
     ],
     [
      "2026-09-18",
-     85.39
+     85.4
     ],
     [
      "2026-09-19",
@@ -604,7 +604,7 @@
     ],
     [
      "2026-09-22",
-     93.1
+     93.11
     ],
     [
      "2026-09-23",
@@ -680,7 +680,7 @@
     ],
     [
      "2026-10-11",
-     89.11
+     89.12
     ],
     [
      "2026-10-12",
@@ -720,7 +720,7 @@
     ],
     [
      "2026-10-21",
-     88.03
+     88.04
     ],
     [
      "2026-10-22",
@@ -728,7 +728,7 @@
     ],
     [
      "2026-10-23",
-     86.48
+     86.49
     ],
     [
      "2026-10-24",
@@ -736,7 +736,7 @@
     ],
     [
      "2026-10-25",
-     85.98
+     85.99
     ],
     [
      "2026-10-26",
@@ -768,7 +768,7 @@
     ],
     [
      "2026-11-02",
-     82.04
+     82.05
     ],
     [
      "2026-11-03",
@@ -780,7 +780,7 @@
     ],
     [
      "2026-11-05",
-     84.43
+     84.44
     ],
     [
      "2026-11-06",
@@ -856,7 +856,7 @@
     ],
     [
      "2026-11-24",
-     69.02
+     69.03
     ],
     [
      "2026-11-25",
@@ -928,7 +928,7 @@
     ],
     [
      "2026-12-12",
-     58.36
+     58.37
     ],
     [
      "2026-12-13",
@@ -940,7 +940,7 @@
     ],
     [
      "2026-12-15",
-     56.81
+     56.82
     ],
     [
      "2026-12-16",
@@ -956,7 +956,7 @@
     ],
     [
      "2026-12-19",
-     59.2
+     59.21
     ],
     [
      "2026-12-20",
@@ -964,22 +964,22 @@
     ],
     [
      "2026-12-21",
-     59.46
+     59.47
     ],
     [
      "2026-12-22",
-     57.96
+     58.17
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1679.2,
-   "change_24h": -3.16,
-   "btc_dominance": 54.2,
-   "eth_dominance": 10.7,
-   "as_of": "2026-12-22T09:37:38+00:00",
+   "market_cap_usd_b": 1701.2,
+   "change_24h": -3.3,
+   "btc_dominance": 53.3,
+   "eth_dominance": 10.5,
+   "as_of": "2026-12-22T17:08:51+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,93 +1068,93 @@
     {
      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
      "task": "image-text-to-text",
-     "likes": 2279,
-     "downloads": 24547,
+     "likes": 2335,
+     "downloads": 29753,
      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 4597,
-     "downloads": 134345,
+     "likes": 4651,
+     "downloads": 152991,
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
      "id": "meta-models/Muse-Glimmer-1.5-30B",
      "task": "image-text-to-text",
-     "likes": 1379,
-     "downloads": 24309,
+     "likes": 1435,
+     "downloads": 36579,
      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 11163,
-     "downloads": 455790,
+     "likes": 11223,
+     "downloads": 475674,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-    },
-    {
-     "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-     "task": "image-text-to-text",
-     "likes": 830,
-     "downloads": 6537,
-     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
     },
     {
      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
      "task": "text-generation",
-     "likes": 770,
-     "downloads": 7907,
+     "likes": 806,
+     "downloads": 11344,
      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    },
+    {
+     "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+     "task": "image-text-to-text",
+     "likes": 844,
+     "downloads": 7771,
+     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
     },
     {
      "id": "apple/FLiTo",
      "task": "image-to-3d",
-     "likes": 796,
-     "downloads": 0,
+     "likes": 819,
+     "downloads": 68196,
      "url": "https://huggingface.co/apple/FLiTo"
     },
     {
      "id": "LoyalAI/loyal-6gb",
      "task": "text-generation",
-     "likes": 769,
-     "downloads": 302373,
+     "likes": 791,
+     "downloads": 340642,
      "url": "https://huggingface.co/LoyalAI/loyal-6gb"
     },
     {
      "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
      "task": "image-text-to-text",
-     "likes": 673,
-     "downloads": 1540448,
+     "likes": 694,
+     "downloads": 2018639,
      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
     },
     {
      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 4653,
-     "downloads": 16469910,
+     "likes": 4684,
+     "downloads": 17052958,
      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    },
+    {
+     "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+     "task": "image-text-to-text",
+     "likes": 774,
+     "downloads": 2160199,
+     "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
     },
     {
      "id": "Lightricks/LTX-2.5",
      "task": "image-to-video",
-     "likes": 16724,
-     "downloads": 3497587,
+     "likes": 16772,
+     "downloads": 3546168,
      "url": "https://huggingface.co/Lightricks/LTX-2.5"
-    },
-    {
-     "id": "unsloth/Qwen4-35B-A3B-GGUF",
-     "task": "image-text-to-text",
-     "likes": 4570,
-     "downloads": 40032138,
-     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     }
    ],
    "source": "Hugging Face",
    "url": "https://huggingface.co/models?sort=trending"
   },
   "arxiv": {
-   "today": 0,
+   "today": 688,
    "history": [
     [
      "2026-12-01",
@@ -1226,7 +1226,7 @@
     ],
     [
      "2026-12-22",
-     315
+     688
     ]
    ],
    "categories": "cs.AI, cs.LG, cs.CL",
@@ -1244,6 +1244,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-22T09:32:01+00:00",
- "generated_at": "2026-12-22T09:32:01+00:00"
+ "fetched_at": "2026-12-22T17:13:42+00:00",
+ "generated_at": "2026-12-22T17:13:42+00:00"
 }
