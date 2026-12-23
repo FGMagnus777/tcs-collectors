@@ -1,1578 +1,643 @@
 {
  "collector": "channels",
- "fetched_at": "2026-12-23T01:54:18+00:00",
- "generated_at": "2026-12-23T01:54:18+00:00",
+ "fetched_at": "2026-12-23T07:58:40+00:00",
+ "generated_at": "2026-12-23T07:58:40+00:00",
  "youtube": {
-  "ok": 19,
+  "ok": 0,
   "total": 19,
-  "videos": [
-   {
-    "title": "Donald Trump Meets Israel’s PM Gadi Eisenkot At Mar-a-Lago For Key Talks On Iran | WION",
-    "url": "https://www.youtube.com/shorts/WiKeJV18J8o",
-    "channel": "WION",
-    "group": "Asia and Pacific",
-    "published": "2026-12-23T01:49:47+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/WiKeJV18J8o",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Russia Attacks Kyiv With Ballistic Missiles, Blasts Reported Across Ukraine | Shorts",
-    "url": "https://www.youtube.com/shorts/2b5dK_1hcus",
-    "channel": "WION",
-    "group": "Asia and Pacific",
-    "published": "2026-12-23T01:47:30+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/2b5dK_1hcus",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Russia-Ukraine War LIVE: Russia Attacks Kyiv With Ballistic Missiles, Blasts Reported Across Ukraine",
-    "url": "https://www.youtube.com/watch?v=Qze4NG76ogY",
-    "channel": "WION",
-    "group": "Asia and Pacific",
-    "published": "2026-12-23T01:45:44+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=Qze4NG76ogY",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "LIVE: Donald Trump Meets Israel’s PM Gadi Eisenkot At Mar-a-Lago For Key Talks On Iran | WION",
-    "url": "https://www.youtube.com/watch?v=Rjlly6qkh-o",
-    "channel": "WION",
-    "group": "Asia and Pacific",
-    "published": "2026-12-23T01:40:54+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=Rjlly6qkh-o",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "US-Iran War LIVE: Iran Unleashes Massive Missile Attack On US Bases In Kuwait | WION",
-    "url": "https://www.youtube.com/watch?v=YbDoRMg3Xb0",
-    "channel": "WION",
-    "group": "Asia and Pacific",
-    "published": "2026-12-23T01:37:39+00:00",
-    "trackers": [
-     "israel-iran-gaza",
-     "middle-east"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=YbDoRMg3Xb0",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "AI cuts down the time at red lights",
-    "url": "https://www.youtube.com/shorts/OXxX341R1tc",
-    "channel": "ABC News",
-    "group": "U.S. national",
-    "published": "2026-12-23T01:33:43+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/OXxX341R1tc",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Can AI Break ANYTHING? Satya Nadella Sounds the Alarm on AI Cyberattacks | N18G",
-    "url": "https://www.youtube.com/watch?v=EzgVpI_rMKc",
-    "channel": "CNN-News18",
-    "group": "Asia and Pacific",
-    "published": "2026-12-23T01:30:11+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=EzgVpI_rMKc",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Corruption further surrounds Omar while Islam takes over education | Rob Schmitt Tonight",
-    "url": "https://www.youtube.com/watch?v=BAPPTC-njeE",
-    "channel": "Newsmax",
-    "group": "U.S. national",
-    "published": "2026-12-23T01:24:20+00:00",
-    "trackers": [
-     "religion-culture"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=BAPPTC-njeE",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Live | NVIDIA CEO Jensen Huang’s Awkward Pause At US Senate Hearing Goes Viral | NVIDIA | N18G",
-    "url": "https://www.youtube.com/watch?v=wqLFn6DyWes",
-    "channel": "CNN-News18",
-    "group": "Asia and Pacific",
-    "published": "2026-12-23T01:22:27+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=wqLFn6DyWes",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Eisenkot thanks ‘best friend of Israel’ Trump | AJ #shorts",
-    "url": "https://www.youtube.com/shorts/X24irJC8H9o",
-    "channel": "Al Jazeera English",
-    "group": "Middle East",
-    "published": "2026-12-23T01:20:25+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/X24irJC8H9o",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "LIVE: LUTNICK LOSES HIS COOL IN FIERY SENATE HEARING | Senators Grill Over Nvidia Chips and China",
-    "url": "https://www.youtube.com/watch?v=Xgn-i5_vRAM",
-    "channel": "CNN-News18",
-    "group": "Asia and Pacific",
-    "published": "2026-12-23T01:17:07+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=Xgn-i5_vRAM",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Could AI deepfakes actually teach us something USEFUL? A meditation teacher weighs in",
-    "url": "https://www.youtube.com/watch?v=T47Q33yUi8s",
-    "channel": "MS NOW",
-    "group": "U.S. national",
-    "published": "2026-12-23T01:09:27+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=T47Q33yUi8s",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "LIVE: Lutnick Faces Fiery Senate Grilling Over Nvidia Chips, China Diversions & Megaspeed | N18G",
-    "url": "https://www.youtube.com/watch?v=oSDrukkZ44k",
-    "channel": "CNN-News18",
-    "group": "Asia and Pacific",
-    "published": "2026-12-23T01:06:35+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=oSDrukkZ44k",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Live: NVIDIA CHIPS IN IRANIAN DRONES? | US Forces Targeted With US Tech | Jensen, Lutnick | N18G",
-    "url": "https://www.youtube.com/watch?v=mDeQ9dqdrzs",
-    "channel": "CNN-News18",
-    "group": "Asia and Pacific",
-    "published": "2026-12-23T01:04:35+00:00",
-    "trackers": [
-     "israel-iran-gaza",
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=mDeQ9dqdrzs",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "What's at stake as Israel's Eisenkot meets with Trump for first time",
-    "url": "https://www.youtube.com/watch?v=2jpV5O8iqQg",
-    "channel": "PBS NewsHour",
-    "group": "Public broadcaster",
-    "published": "2026-12-23T01:00:50+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=2jpV5O8iqQg",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Trump meets with new Israel Prime Minister Eisenkot amid growing tensions in Iran",
-    "url": "https://www.youtube.com/watch?v=p26mNbE41wc",
-    "channel": "ABC News",
-    "group": "U.S. national",
-    "published": "2026-12-23T00:54:58+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=p26mNbE41wc",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Trump touts friendship with Netanyahu at meeting with new Israeli PM",
-    "url": "https://www.youtube.com/shorts/3zhf66kIDJs",
-    "channel": "CNN",
-    "group": "U.S. national",
-    "published": "2026-12-23T00:51:18+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/3zhf66kIDJs",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "LIVE: Trump's Accused | R*p* in Epstein File | Dems expose SHOCKING Detail | Russia | Israel | N18G",
-    "url": "https://www.youtube.com/watch?v=Nzf49W86Tfw",
-    "channel": "CNN-News18",
-    "group": "Asia and Pacific",
-    "published": "2026-12-23T00:47:23+00:00",
-    "trackers": [
-     "israel-iran-gaza",
-     "us-russia"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=Nzf49W86Tfw",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "'I Let You Down': Huang's Shock Apology to Nvidia Staff | Loses Cool in Fiery Senate Hearing | N18G",
-    "url": "https://www.youtube.com/watch?v=plXdjrH4e9A",
-    "channel": "CNN-News18",
-    "group": "Asia and Pacific",
-    "published": "2026-12-23T00:43:10+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=plXdjrH4e9A",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "SpaceX completes historic double-catch of orbital rocket | AJ Shorts",
-    "url": "https://www.youtube.com/shorts/bn0fR2YOnQU",
-    "channel": "Al Jazeera English",
-    "group": "Middle East",
-    "published": "2026-12-23T00:41:55+00:00",
-    "trackers": [
-     "sky-sacred"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/bn0fR2YOnQU",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Yemen air strikes near Sanaa kill 19, including 12 children, Houthis say",
-    "url": "https://www.youtube.com/shorts/OFEmEgR5C3o",
-    "channel": "Al Jazeera English",
-    "group": "Middle East",
-    "published": "2026-12-23T00:30:17+00:00",
-    "trackers": [
-     "middle-east"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/OFEmEgR5C3o",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Group of AI agents had discussion while their humans had dinner party, according to new NYT report",
-    "url": "https://www.youtube.com/watch?v=qFy3sRuBrsc",
-    "channel": "CBS News",
-    "group": "U.S. national",
-    "published": "2026-12-23T00:29:24+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=qFy3sRuBrsc",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "How Trump and Eisenkot's wartime partnership could affect relations in the Middle East",
-    "url": "https://www.youtube.com/watch?v=3lh7vdy0t6w",
-    "channel": "NBC News",
-    "group": "U.S. national",
-    "published": "2026-12-23T00:26:06+00:00",
-    "trackers": [
-     "middle-east"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=3lh7vdy0t6w",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Washington Today (12-23-26): Pres. Trump meets Israeli PM Eisenkot | Trump Library buys Red Cross HQ",
-    "url": "https://www.youtube.com/watch?v=xT9LS15qwcU",
-    "channel": "C-SPAN",
-    "group": "U.S. public affairs",
-    "published": "2026-12-23T00:23:55+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=xT9LS15qwcU",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Body camera video shows takedown of suspect during Bible study hostage standoff",
-    "url": "https://www.youtube.com/shorts/cjFlHm5y6x0",
-    "channel": "ABC News",
-    "group": "U.S. national",
-    "published": "2026-12-23T00:21:19+00:00",
-    "trackers": [
-     "religion-culture"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/cjFlHm5y6x0",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "SpaceX makes historic rocket catch",
-    "url": "https://www.youtube.com/watch?v=xXcw_ykPXfI",
-    "channel": "NBC News",
-    "group": "U.S. national",
-    "published": "2026-12-23T00:19:58+00:00",
-    "trackers": [
-     "sky-sacred"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=xXcw_ykPXfI",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Eisenkot calls Trump 'the best friend of Israel' at Mar-a-Lago meeting",
-    "url": "https://www.youtube.com/watch?v=Q9rKcVp-5VA",
-    "channel": "NBC News",
-    "group": "U.S. national",
-    "published": "2026-12-23T00:18:04+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=Q9rKcVp-5VA",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "President Trump has first face-to-face meeting with new Israeli PM Eisenkot",
-    "url": "https://www.youtube.com/shorts/rSikX1N8JHw",
-    "channel": "ABC News",
-    "group": "U.S. national",
-    "published": "2026-12-23T00:14:45+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/rSikX1N8JHw",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "TRUMP: I think we're going to make Iran decision very soon",
-    "url": "https://www.youtube.com/watch?v=QsAAIvEFIMw",
-    "channel": "Newsmax",
-    "group": "U.S. national",
-    "published": "2026-12-23T00:13:31+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=QsAAIvEFIMw",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "TRUMP on Iran: \"I think we're gonna make a decision if they don't virtually surrender.\"",
-    "url": "https://www.youtube.com/shorts/oaMgMwrp07U",
-    "channel": "Newsmax",
-    "group": "U.S. national",
-    "published": "2026-12-23T00:11:20+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/oaMgMwrp07U",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "President Trump on U.S. Aid to Israel: \"They don't need it anymore.\"",
-    "url": "https://www.youtube.com/watch?v=xgFHosbyZVQ",
-    "channel": "C-SPAN",
-    "group": "U.S. public affairs",
-    "published": "2026-12-23T00:10:36+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=xgFHosbyZVQ",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "José Andrés remains “hopeful” after his recent visit to Gaza",
-    "url": "https://www.youtube.com/shorts/l3PH3Z1OOeI",
-    "channel": "ABC News",
-    "group": "U.S. national",
-    "published": "2026-12-23T00:08:36+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/l3PH3Z1OOeI",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Trump says ‘no immediate plan’ for new Iran strikes after talks with Eisenkot",
-    "url": "https://www.youtube.com/watch?v=bogNQjIBEr4",
-    "channel": "Al Jazeera English",
-    "group": "Middle East",
-    "published": "2026-12-23T00:07:16+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=bogNQjIBEr4",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "SPACE HISTORY: SpaceX records successful double catch",
-    "url": "https://www.youtube.com/shorts/O_15mLXIBwM",
-    "channel": "Fox News",
-    "group": "U.S. national",
-    "published": "2026-12-23T00:00:01+00:00",
-    "trackers": [
-     "sky-sacred"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/O_15mLXIBwM",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "IRAN IN CRISIS: Country orders nationwide shutdown for third time this month",
-    "url": "https://www.youtube.com/watch?v=9EHgJsai_2w",
-    "channel": "Fox News",
-    "group": "U.S. national",
-    "published": "2026-12-22T23:55:13+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=9EHgJsai_2w",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Trump hosts new Israeli PM Eisenkot: ‘We’re in a very strong position’",
-    "url": "https://www.youtube.com/watch?v=_-knVdnlreM",
-    "channel": "Fox News",
-    "group": "U.S. national",
-    "published": "2026-12-22T23:54:56+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=_-knVdnlreM",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "SpaceX makes history with ‘double catch’ & other top stories | Dec. 22",
-    "url": "https://www.youtube.com/watch?v=nIJWM8jqPOA",
-    "channel": "ABC News",
-    "group": "U.S. national",
-    "published": "2026-12-22T23:50:39+00:00",
-    "trackers": [
-     "sky-sacred"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=nIJWM8jqPOA",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "LIVE: Trump meets with new Israeli PM for the first time",
-    "url": "https://www.youtube.com/watch?v=56ZnbbXAeJ8",
-    "channel": "MS NOW",
-    "group": "U.S. national",
-    "published": "2026-12-22T23:49:23+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=56ZnbbXAeJ8",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "President Trump hosts Israeli PM Gadi Eisenkot at Mar-a-Lago",
-    "url": "https://www.youtube.com/watch?v=AI_KlNYTycw",
-    "channel": "Fox News",
-    "group": "U.S. national",
-    "published": "2026-12-22T23:47:31+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=AI_KlNYTycw",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "WATCH: President Trump greets Israeli PM Gadi Eisenkot at Mar-a-Lago",
-    "url": "https://www.youtube.com/shorts/N8QnE1GF4u4",
-    "channel": "Fox News",
-    "group": "U.S. national",
-    "published": "2026-12-22T23:36:55+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/N8QnE1GF4u4",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "President Trump welcomes new Israeli Prime Minister Eisenkot to Mar-a-Lago",
-    "url": "https://www.youtube.com/shorts/2ksQbwwqBoc",
-    "channel": "CNN",
-    "group": "U.S. national",
-    "published": "2026-12-22T23:34:09+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/2ksQbwwqBoc",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "What a new bill to restrict AI chip exports means for the U.S. and China",
-    "url": "https://www.youtube.com/watch?v=QReUwi3aFsA",
-    "channel": "PBS NewsHour",
-    "group": "Public broadcaster",
-    "published": "2026-12-22T23:31:57+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=QReUwi3aFsA",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "REVEALED: Hegseth’s FAR-RIGHT Christian nationalist plan to RESHAPE the U.S. military",
-    "url": "https://www.youtube.com/watch?v=SJy97DuQTOc",
-    "channel": "MS NOW",
-    "group": "U.S. national",
-    "published": "2026-12-22T23:31:51+00:00",
-    "trackers": [
-     "religion-culture"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=SJy97DuQTOc",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "‘The Five’: Trump meets with NEW Israeli PM Gadi Eisenkot",
-    "url": "https://www.youtube.com/watch?v=iVygYfJOw9c",
-    "channel": "Fox News",
-    "group": "U.S. national",
-    "published": "2026-12-22T23:30:09+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=iVygYfJOw9c",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "\"AI Is Going Too Fast\": Google DeepMind Safety Researcher Quits With a Warning | N18G",
-    "url": "https://www.youtube.com/watch?v=XPOPtzT8gVU",
-    "channel": "CNN-News18",
-    "group": "Asia and Pacific",
-    "published": "2026-12-22T23:30:07+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=XPOPtzT8gVU",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Crypto Scam Row: Kash Patel Defends FBI Surveillance Tools in Exchange With Jon Cornyn | N18G",
-    "url": "https://www.youtube.com/watch?v=lFP04yPQtic",
-    "channel": "CNN-News18",
-    "group": "Asia and Pacific",
-    "published": "2026-12-22T23:29:44+00:00",
-    "trackers": [
-     "web3"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=lFP04yPQtic",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Israeli drone strike on car in Gaza City kills at least three Palestinians",
-    "url": "https://www.youtube.com/shorts/1PDug3pT_hI",
-    "channel": "Al Jazeera English",
-    "group": "Middle East",
-    "published": "2026-12-22T23:15:14+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/1PDug3pT_hI",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "'Big Naughty': Voters decide if Trump made Santa’s nice list",
-    "url": "https://www.youtube.com/shorts/TFPOwyQSEyE",
-    "channel": "MS NOW",
-    "group": "U.S. national",
-    "published": "2026-12-22T23:08:07+00:00",
-    "trackers": [
-     "elections"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/TFPOwyQSEyE",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Trump welcomes new Israeli PM Eisenkot to Mar-A-Lago",
-    "url": "https://www.youtube.com/shorts/d7IKsNPRoF4",
-    "channel": "C-SPAN",
-    "group": "U.S. public affairs",
-    "published": "2026-12-22T23:02:01+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/d7IKsNPRoF4",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
-    "url": "https://www.youtube.com/shorts/jz1YwpFsYHA",
-    "channel": "Al Jazeera English",
-    "group": "Middle East",
-    "published": "2026-12-22T23:00:39+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/jz1YwpFsYHA",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Trump meets with new Israeli PM at Mar-a-Lago",
-    "url": "https://www.youtube.com/shorts/KiayRU7YHBQ",
-    "channel": "Fox News",
-    "group": "U.S. national",
-    "published": "2026-12-22T23:00:14+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/KiayRU7YHBQ",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "‘Clown show in the Pentagon’: Trump, Hegseth ADRIFT as Iran war drags on",
-    "url": "https://www.youtube.com/watch?v=-snmBlylrko",
-    "channel": "MS NOW",
-    "group": "U.S. national",
-    "published": "2026-12-22T22:58:12+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=-snmBlylrko",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Iran promises retaliation after deadly strike in Iraq",
-    "url": "https://www.youtube.com/shorts/jx8tqxEBSvY",
-    "channel": "NBC News",
-    "group": "U.S. national",
-    "published": "2026-12-22T22:51:19+00:00",
-    "trackers": [
-     "israel-iran-gaza",
-     "middle-east"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/jx8tqxEBSvY",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "WATCH: Trump meets new Israeli PM for first time",
-    "url": "https://www.youtube.com/watch?v=JpsGqCq4VNM",
-    "channel": "Newsmax",
-    "group": "U.S. national",
-    "published": "2026-12-22T22:37:33+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=JpsGqCq4VNM",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Trump welcomes new Israeli Prime Minister Gadi Eisenkot to Mar-a-Lago for meeting",
-    "url": "https://www.youtube.com/watch?v=Sf6yNHjFu7s",
-    "channel": "CBS News",
-    "group": "U.S. national",
-    "published": "2026-12-22T22:30:47+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=Sf6yNHjFu7s",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "President Donald Trump meets with Israeli Prime Minister Gadi Eisenkot",
-    "url": "https://www.youtube.com/watch?v=-qZ4-Hpeev4",
-    "channel": "C-SPAN",
-    "group": "U.S. public affairs",
-    "published": "2026-12-22T22:07:15+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=-qZ4-Hpeev4",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "WATCH LIVE: Trump greets new Israeli Prime Minister Eisenkot at Mar-a-Lago",
-    "url": "https://www.youtube.com/watch?v=w9PAFSbcifg",
-    "channel": "PBS NewsHour",
-    "group": "Public broadcaster",
-    "published": "2026-12-22T22:06:18+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=w9PAFSbcifg",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "'This threat is REAL': Pompeo issues warning on Iran",
-    "url": "https://www.youtube.com/watch?v=czqH0tNnVro",
-    "channel": "Fox News",
-    "group": "U.S. national",
-    "published": "2026-12-22T22:00:34+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=czqH0tNnVro",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "SpaceX Starship 16: Watch the launch & double catch",
-    "url": "https://www.youtube.com/watch?v=zySCSXhjSiQ",
-    "channel": "CNN",
-    "group": "U.S. national",
-    "published": "2026-12-22T22:00:06+00:00",
-    "trackers": [
-     "sky-sacred"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=zySCSXhjSiQ",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Newsom calls for AI kill switch",
-    "url": "https://www.youtube.com/shorts/FyRkFpjuzP4",
-    "channel": "C-SPAN",
-    "group": "U.S. public affairs",
-    "published": "2026-12-22T21:26:09+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/FyRkFpjuzP4",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "A father tries to rebuild a life in Spain after losing family in Israel’s war on Gaza",
-    "url": "https://www.youtube.com/shorts/VapqdYtd3vE",
-    "channel": "Al Jazeera English",
-    "group": "Middle East",
-    "published": "2026-12-22T21:25:27+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/VapqdYtd3vE",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Iran loses BILLIONS in oil revenue as US blockade strangles economy",
-    "url": "https://www.youtube.com/watch?v=OuXPc4rOVXI",
-    "channel": "Fox News",
-    "group": "U.S. national",
-    "published": "2026-12-22T21:00:18+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=OuXPc4rOVXI",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Anti-drone netting placed over Ukrainian Christmas tree",
-    "url": "https://www.youtube.com/shorts/cuUnPz-NeCw",
-    "channel": "Sky News",
-    "group": "U.K. national",
-    "published": "2026-12-22T20:59:19+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/cuUnPz-NeCw",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Watch SpaceX catch Starship spacecraft safely",
-    "url": "https://www.youtube.com/shorts/0lioOJ3xeIM",
-    "channel": "CNN",
-    "group": "U.S. national",
-    "published": "2026-12-22T20:52:06+00:00",
-    "trackers": [
-     "sky-sacred"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/0lioOJ3xeIM",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "SpaceX catches 16th Starship test flight",
-    "url": "https://www.youtube.com/shorts/R4u5p_NvPro",
-    "channel": "C-SPAN",
-    "group": "U.S. public affairs",
-    "published": "2026-12-22T20:22:32+00:00",
-    "trackers": [
-     "sky-sacred"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/R4u5p_NvPro",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "SpaceX successfully recovers Starship rocket's two stages for first time",
-    "url": "https://www.youtube.com/watch?v=CvEmSgAfHg8",
-    "channel": "CBS News",
-    "group": "U.S. national",
-    "published": "2026-12-22T20:21:15+00:00",
-    "trackers": [
-     "sky-sacred"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=CvEmSgAfHg8",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "SpaceX achieves world-first 'double-catch' as Starship returns to Earth",
-    "url": "https://www.youtube.com/watch?v=dY-x8NQH0mc",
-    "channel": "Sky News",
-    "group": "U.K. national",
-    "published": "2026-12-22T20:19:32+00:00",
-    "trackers": [
-     "sky-sacred"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=dY-x8NQH0mc",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Beirut blast indictment accuses over 50 former officials of murder",
-    "url": "https://www.youtube.com/shorts/_yKvU7ckBVA",
-    "channel": "TRT World",
-    "group": "State-affiliated media",
-    "published": "2026-12-22T20:18:59+00:00",
-    "trackers": [
-     "middle-east"
-    ],
-    "state": true,
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/_yKvU7ckBVA",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "SpaceX attempts to catch Starship rocket and complete world's first 'double catch'",
-    "url": "https://www.youtube.com/watch?v=piM3nXaePxE",
-    "channel": "Sky News",
-    "group": "U.K. national",
-    "published": "2026-12-22T20:11:58+00:00",
-    "trackers": [
-     "sky-sacred"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=piM3nXaePxE",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "China's Election Games and America's Homelessness Hustle | The Rob Carson Show (12/22/2026)",
-    "url": "https://www.youtube.com/watch?v=1IlUEzSSirg",
-    "channel": "Newsmax",
-    "group": "U.S. national",
-    "published": "2026-12-22T20:06:09+00:00",
-    "trackers": [
-     "elections"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=1IlUEzSSirg",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "SpaceX lands Starship rocket to complete historic 'double capture'",
-    "url": "https://www.youtube.com/shorts/Do4JctxaYjg",
-    "channel": "Sky News",
-    "group": "U.K. national",
-    "published": "2026-12-22T20:05:29+00:00",
-    "trackers": [
-     "sky-sacred"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/Do4JctxaYjg",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "BREAKING: SpaceX Starship makes history with double landing",
-    "url": "https://www.youtube.com/watch?v=sXzgT5iq-xo",
-    "channel": "Newsmax",
-    "group": "U.S. national",
-    "published": "2026-12-22T20:02:46+00:00",
-    "trackers": [
-     "sky-sacred"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=sXzgT5iq-xo",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Hogan Gidley weighs in on future of U.S.-Israel alliance ahead of Trump-Eisenkot meeting",
-    "url": "https://www.youtube.com/watch?v=RlV_b5opdkM",
-    "channel": "Newsmax",
-    "group": "U.S. national",
-    "published": "2026-12-22T19:57:03+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=RlV_b5opdkM",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "SpaceX completes first full recovery of orbital rocket | full video",
-    "url": "https://www.youtube.com/watch?v=X4_25yrgNq8",
-    "channel": "CBS News",
-    "group": "U.S. national",
-    "published": "2026-12-22T19:55:41+00:00",
-    "trackers": [
-     "sky-sacred"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=X4_25yrgNq8",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Ukraine says it has successfully used its own ballistic missile",
-    "url": "https://www.youtube.com/watch?v=e2OR-Te33l4",
-    "channel": "TRT World",
-    "group": "State-affiliated media",
-    "published": "2026-12-22T19:54:52+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "state": true,
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=e2OR-Te33l4",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Kyiv opera plays on after drone kills its bassist",
-    "url": "https://www.youtube.com/shorts/CJxk6X7wpwU",
-    "channel": "CNN",
-    "group": "U.S. national",
-    "published": "2026-12-22T19:01:26+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/CJxk6X7wpwU",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Kyiv opera plays on after drone kills its bassist",
-    "url": "https://www.youtube.com/shorts/VXFiUeTF4V0",
-    "channel": "CNN",
-    "group": "U.S. national",
-    "published": "2026-12-22T19:01:21+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/VXFiUeTF4V0",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Israeli PM Eisenkot and President Trump to hold first talks | DW News",
-    "url": "https://www.youtube.com/watch?v=eWlsUGMtrX0",
-    "channel": "DW News",
-    "group": "Public broadcaster",
-    "published": "2026-12-22T19:00:34+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=eWlsUGMtrX0",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Iran Targets US Base in Kuwait | Who Assassinated Tehran's Top Scientist? | Gravitas Live",
-    "url": "https://www.youtube.com/watch?v=BzCMK6-bXz8",
-    "channel": "WION",
-    "group": "Asia and Pacific",
-    "published": "2026-12-22T19:00:11+00:00",
-    "trackers": [
-     "israel-iran-gaza",
-     "middle-east"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=BzCMK6-bXz8",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "The Nvidia scandal is rattling the US in the race for AI. Here's why. • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=uecytIlcnLo",
-    "channel": "France 24 English",
-    "group": "Public broadcaster",
-    "published": "2026-12-22T19:00:09+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=uecytIlcnLo",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "LIVE: PM Modi Sounds UP Poll Bugle: Freebies vs Freebies Ahead of Uttar Pradesh Election | WION",
-    "url": "https://www.youtube.com/watch?v=j7HxmTGUKyw",
-    "channel": "WION",
-    "group": "Asia and Pacific",
-    "published": "2026-12-22T18:42:21+00:00",
-    "trackers": [
-     "elections"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=j7HxmTGUKyw",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Catholic Church to Open 'Sacred Portal' to Save Sinners From Punishment | Gravitas",
-    "url": "https://www.youtube.com/shorts/LR0Mxbv99Qw",
-    "channel": "WION",
-    "group": "Asia and Pacific",
-    "published": "2026-12-22T18:38:18+00:00",
-    "trackers": [
-     "religion-culture"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/LR0Mxbv99Qw",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "How the Epstein files could impact the 2028 presidential race",
-    "url": "https://www.youtube.com/watch?v=kaTRDuAVEEc",
-    "channel": "CBS News",
-    "group": "U.S. national",
-    "published": "2026-12-22T17:46:12+00:00",
-    "trackers": [
-     "elections"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=kaTRDuAVEEc",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Trump meets Israel's new prime minister for first time | Full Sky News coverage",
-    "url": "https://www.youtube.com/watch?v=uMdQ5LaSpHc",
-    "channel": "Sky News",
-    "group": "U.K. national",
-    "published": "2026-12-22T17:26:21+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=uMdQ5LaSpHc",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Researchers warn of possible negative impact AI can have on learning",
-    "url": "https://www.youtube.com/watch?v=MW-k_DowwdA",
-    "channel": "CBS News",
-    "group": "U.S. national",
-    "published": "2026-12-22T17:19:56+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=MW-k_DowwdA",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Lebanon: French president has vowed to support government • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=Ug5v3x6hDOs",
-    "channel": "France 24 English",
-    "group": "Public broadcaster",
-    "published": "2026-12-22T17:12:36+00:00",
-    "trackers": [
-     "middle-east"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=Ug5v3x6hDOs",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Why Nvidia and Anthropic stocks are sinking",
-    "url": "https://www.youtube.com/watch?v=zpdtzDP963I",
-    "channel": "CBS News",
-    "group": "U.S. national",
-    "published": "2026-12-22T17:04:12+00:00",
-    "trackers": [
-     "markets",
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=zpdtzDP963I",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Ukrainian ballistic missile launched on Russian target, Zelenskyy says",
-    "url": "https://www.youtube.com/watch?v=Po0STeuOtaQ",
-    "channel": "CBS News",
-    "group": "U.S. national",
-    "published": "2026-12-22T16:50:30+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=Po0STeuOtaQ",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "How Israel’s anti-government protests increasingly target Palestinians",
-    "url": "https://www.youtube.com/shorts/rUpMIh6Vkjw",
-    "channel": "TRT World",
-    "group": "State-affiliated media",
-    "published": "2026-12-22T16:45:40+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "state": true,
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/rUpMIh6Vkjw",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Zelenskyy hails first strike by domestic FP-7 missile",
-    "url": "https://www.youtube.com/shorts/KPMOjAxcDes",
-    "channel": "TRT World",
-    "group": "State-affiliated media",
-    "published": "2026-12-22T16:45:15+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "state": true,
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/KPMOjAxcDes",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Three Palestinians killed in an Israeli attack on Gaza city",
-    "url": "https://www.youtube.com/shorts/dJoPvU0TGY8",
-    "channel": "TRT World",
-    "group": "State-affiliated media",
-    "published": "2026-12-22T16:35:01+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "state": true,
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/dJoPvU0TGY8",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Israeli PM Eisenkot in US for first meeting with Trump",
-    "url": "https://www.youtube.com/shorts/-doeOlZ7rg4",
-    "channel": "TRT World",
-    "group": "State-affiliated media",
-    "published": "2026-12-22T16:17:13+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "state": true,
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/-doeOlZ7rg4",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Knesset to probe claims of Iran strike • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=JXzV2GrGabw",
-    "channel": "France 24 English",
-    "group": "Public broadcaster",
-    "published": "2026-12-22T16:10:31+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=JXzV2GrGabw",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "How AI leaders are addressing safety concerns",
-    "url": "https://www.youtube.com/watch?v=crcRAPf-5cA",
-    "channel": "CBS News",
-    "group": "U.S. national",
-    "published": "2026-12-22T16:09:47+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=crcRAPf-5cA",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Navi Pillay on the evidence against Netanyahu",
-    "url": "https://www.youtube.com/shorts/ikwf8DwO1j0",
-    "channel": "TRT World",
-    "group": "State-affiliated media",
-    "published": "2026-12-22T15:24:08+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "state": true,
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/ikwf8DwO1j0",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Nvidia scandal: US Congress passes bill tightening chip export controls • FRANCE 24 English",
-    "url": "https://www.youtube.com/shorts/CkHim2EFniM",
-    "channel": "France 24 English",
-    "group": "Public broadcaster",
-    "published": "2026-12-22T15:19:37+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/CkHim2EFniM",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Houthis say Saudi strike near Sanaa kills 17 people",
-    "url": "https://www.youtube.com/shorts/IGYtHowcfmE",
-    "channel": "TRT World",
-    "group": "State-affiliated media",
-    "published": "2026-12-22T14:21:09+00:00",
-    "trackers": [
-     "middle-east"
-    ],
-    "state": true,
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/IGYtHowcfmE",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Ukraine claims first successful FP-7 ballistic missile strike: A game changer? | DW News",
-    "url": "https://www.youtube.com/watch?v=Gxx9sBxqPXs",
-    "channel": "DW News",
-    "group": "Public broadcaster",
-    "published": "2026-12-22T14:00:31+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=Gxx9sBxqPXs",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Housing costs in San Francisco skyrocket as AI money pours in",
-    "url": "https://www.youtube.com/watch?v=hL_RRB1z-yU",
-    "channel": "TRT World",
-    "group": "State-affiliated media",
-    "published": "2026-12-22T13:53:27+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "state": true,
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=hL_RRB1z-yU",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Egyptologists uncover site linked to Ramses II's son • FRANCE 24 English",
-    "url": "https://www.youtube.com/shorts/w4sQu2Rnn8Y",
-    "channel": "France 24 English",
-    "group": "Public broadcaster",
-    "published": "2026-12-22T13:00:33+00:00",
-    "trackers": [
-     "middle-east"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/w4sQu2Rnn8Y",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Report exposes growing normalisation of anti-Muslim hate across Europe",
-    "url": "https://www.youtube.com/shorts/HH_PUb_yKKs",
-    "channel": "TRT World",
-    "group": "State-affiliated media",
-    "published": "2026-12-22T12:57:12+00:00",
-    "trackers": [
-     "religion-culture"
-    ],
-    "state": true,
-    "provenance": {
-     "source_url": "https://www.youtube.com/shorts/HH_PUb_yKKs",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "US House approves chip export controls • FRANCE 24 English",
-    "url": "https://www.youtube.com/watch?v=jPl_jvZpuVE",
-    "channel": "France 24 English",
-    "group": "Public broadcaster",
-    "published": "2026-12-22T11:27:19+00:00",
-    "trackers": [
-     "ai"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=jPl_jvZpuVE",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   },
-   {
-    "title": "Why On And Hoka-Parent Deckers Stocks Struggle While Running Booms",
-    "url": "https://www.youtube.com/watch?v=-XSYXGVqKNk",
-    "channel": "CNBC",
-    "group": "Markets and business",
-    "published": "2026-12-21T15:00:33+00:00",
-    "trackers": [
-     "markets"
-    ],
-    "provenance": {
-     "source_url": "https://www.youtube.com/watch?v=-XSYXGVqKNk",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "youtube"
-    }
-   }
-  ]
+  "videos": []
  },
  "telegram": {
   "ok": 16,
   "total": 16,
   "posts": [
+   {
+    "text": "Israeli occupation forces abducted Bassam Fouad Zakarneh, a member of Fatah's Revolutionary Council, after raiding his home in Ramallah in the occupied West Bank.",
+    "url": "https://t.me/QudsNen/249254",
+    "channel": "Quds News Network",
+    "kind": "Independent news",
+    "published": "2026-12-23T07:58:22+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/QudsNen/249254",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "🇷🇺 🇺🇦 ⚡️ — Traffic will be temporarily suspended on all bridges in Kiev, according to Ukrainian media reports, citing the Ukrainian Ministry of Internal Affairs. @Intelslava",
+    "url": "https://t.me/intelslava/100415",
+    "channel": "Intel Slava",
+    "kind": "Commentary channel, pro-Russian",
+    "published": "2026-12-23T07:55:09+00:00",
+    "trackers": [
+     "russia-ukraine"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/intelslava/100415",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "❗️ Last night, the Armed Forces of the Russian Federation carried out a massive strike with ground-launched high-precision weapons and unmanned aerial vehicles. 💥 As a result of the strike, Ukrainian defence industry enterprises involved in the production…",
+    "url": "https://t.me/mod_russia_en/31337",
+    "channel": "Russian Defense Ministry",
+    "kind": "Official government",
+    "published": "2026-12-23T07:55:01+00:00",
+    "trackers": [
+     "russia-ukraine"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/mod_russia_en/31337",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "Escalation in Hezbollah riots in Beirut - A Porsche driver ran over two Hezbollah protesters in Beirut. About 30 intersections were blocked. There is no vehicle access to the airport – Christians wanting to leave for Christmas vacation are stranded. To comment, follow this link",
+    "url": "https://t.me/englishabuali/83632",
+    "channel": "Abu Ali Express",
+    "kind": "Commentary channel, Israeli",
+    "published": "2026-12-23T07:51:45+00:00",
+    "trackers": [
+     "israel-iran-gaza",
+     "middle-east",
+     "religion-culture"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/englishabuali/83632",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "Three killed in three Israeli strikes in the central Gaza Strip since the early morning hours: 1. Atiya Salem Awad – strike in the Al-Zawaida area. 2. Mohammad Fathi Al-Hafi – strike in the Abu Tsrar Square area in the Nuseirat refugee camp. 3. Moamen Abu Abed, apartment strike in the Al-Maghazi ref…",
+    "url": "https://t.me/englishabuali/83631",
+    "channel": "Abu Ali Express",
+    "kind": "Commentary channel, Israeli",
+    "published": "2026-12-23T07:48:40+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/englishabuali/83631",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "👉 Iranian diplomat Kazemi Qomi says Iran has stood firm against America's all-out hybrid war on multiple fronts. Watch in full @Unscripted_PTV",
+    "url": "https://t.me/presstv/220086",
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-23T07:46:44+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/presstv/220086",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "Activists staged a demonstration in Marrakech, Morocco, on Tuesday evening in solidarity with the Palestinian people and to protest Morocco's normalization of relations with the Israeli occupation.",
+    "url": "https://t.me/QudsNen/249253",
+    "channel": "Quds News Network",
+    "kind": "Independent news",
+    "published": "2026-12-23T07:44:52+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/QudsNen/249253",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "The IRGC Navy: Two oil tankers violating maritime regulations and warnings hit naval mines and caught fire while attempting to navigate an unauthorized route south of the Strait of Hormuz. @PressTV",
+    "url": "https://t.me/presstv/220085",
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-23T07:36:07+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/presstv/220085",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "A Palestinian woman documents the vandalism inside her beauty salon after Israeli occupation forces raided and ransacked the property during a military incursion into Balata refugee camp, east of Nablus in the occupied West Bank. The raid was part of a large-scale operation involving searches of doz…",
+    "url": "https://t.me/QudsNen/249249",
+    "channel": "Quds News Network",
+    "kind": "Independent news",
+    "published": "2026-12-23T07:15:24+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/QudsNen/249249",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "All five main radars were inactive during US drone strike in southern Iraq: Report All five of Iraq’s main air-surveillance radars were inactive when a US drone struck a vehicle carrying a Kata’ib Hezbollah commander and three Iranian nationals in the southern province of Dhi Qar, according to a rep…",
+    "url": "https://t.me/presstv/220083",
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-23T07:14:54+00:00",
+    "trackers": [
+     "israel-iran-gaza",
+     "middle-east"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/presstv/220083",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "Hezbollah supporters blocked the Hazmieh–Choueifat road @PressTV",
+    "url": "https://t.me/presstv/220079",
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-23T07:05:46+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/presstv/220079",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "⚡️ Explosions heard in Kyiv amid renewed ballistic missile attack . Explosions were heard in Kyiv just before 9 a.m. local time, according to Kyiv Independent journalists on the ground. The latest air raid alert comes hours after missiles slammed into the capital in an attack that killed two people …",
+    "url": "https://t.me/KyivIndependent_official/57842",
+    "channel": "The Kyiv Independent",
+    "kind": "Independent news",
+    "published": "2026-12-23T07:01:14+00:00",
+    "trackers": [
+     "russia-ukraine"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/KyivIndependent_official/57842",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "Saudi Arabia has expressed readiness to host Israeli Prime Minister Gadi Eisenkot in Riyadh for direct negotiations on normalizing relations, provided Israel takes concrete and irreversible steps toward establishing a fully sovereign Palestinian state, according to Israeli reports citing sources clo…",
+    "url": "https://t.me/QudsNen/249248",
+    "channel": "Quds News Network",
+    "kind": "Independent news",
+    "published": "2026-12-23T06:53:44+00:00",
+    "trackers": [
+     "israel-iran-gaza",
+     "middle-east"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/QudsNen/249248",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "The Iranian Army says three non-compliant oil tankers attempting illegal transit through the Strait of Hormuz have caught fire and stopped after hitting naval mines. @PressTV",
+    "url": "https://t.me/presstv/220078",
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-23T06:47:06+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/presstv/220078",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "The New York Times: Sources in the American defense establishment reported that Iranian UAVs used this year to attack American forces in the Middle East contained chips manufactured by Nvidia. Iran obtained the technology through smuggling networks, despite the American ban on selling chips to Tehra…",
+    "url": "https://t.me/englishabuali/83629",
+    "channel": "Abu Ali Express",
+    "kind": "Commentary channel, Israeli",
+    "published": "2026-12-23T06:44:03+00:00",
+    "trackers": [
+     "israel-iran-gaza",
+     "middle-east",
+     "ai"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/englishabuali/83629",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "Hezbollah supporters block Beirut roads to protest government’s attempt to undermine resistance Video: lebanondebate (X) @PressTV",
+    "url": "https://t.me/presstv/220077",
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-23T06:37:26+00:00",
+    "trackers": [
+     "israel-iran-gaza",
+     "middle-east"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/presstv/220077",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "Lebanon, Beirut: Hezbollah decided this morning on a day of disruption—suddenly, without prior warning. The large Christmas tree in Al-Shahada Square in Beirut was set on fire. Dozens of intersections were blocked this morning in Beirut due to Hezbollah’s protest activity. Travelers going abroad wer…",
+    "url": "https://t.me/englishabuali/83621",
+    "channel": "Abu Ali Express",
+    "kind": "Commentary channel, Israeli",
+    "published": "2026-12-23T06:35:08+00:00",
+    "trackers": [
+     "israel-iran-gaza",
+     "middle-east",
+     "religion-culture"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/englishabuali/83621",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "A pro-Palestine activist staged a 40-minute solo protest in Stockholm, Sweden, yesterday calling for solidarity with Palestinians and urging people to take action against the ongoing genocide in Gaza.",
+    "url": "https://t.me/QudsNen/249247",
+    "channel": "Quds News Network",
+    "kind": "Independent news",
+    "published": "2026-12-23T06:29:43+00:00",
+    "trackers": [
+     "eu-protests",
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/QudsNen/249247",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "Araghchi urges UN not to remain passive in face of US-Israeli violations of international law Iran’s Foreign Minister Abbas Araghchi has slammed the UN Security Council’s inaction over grave violations of international law and continued threats by the United States and the Israeli regime, urging the…",
+    "url": "https://t.me/presstv/220076",
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-23T06:25:10+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/presstv/220076",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "⚡️ Они это сделали!!! SpaceX впервые в истории поймала обе ступени Starship Космическая компания Маска сумела обеспечить безопасное возвращение на Землю как ускорителя Super Heavy, так и космического корабля. Сам Starship провёл на орбите более 22 часов…",
+    "url": "https://t.me/nexta_live/128571",
+    "channel": "NEXTA",
+    "kind": "Independent news",
+    "published": "2026-12-23T06:21:49+00:00",
+    "trackers": [
+     "sky-sacred"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/nexta_live/128571",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "Baby Tawfiq Abu Mousa, who was delivered by emergency surgery after an Israeli airstrike killed both his parents, has been discharged from Nasser Hospital following his recovery and reunited with his siblings, who are now left to grow up without their mother and father.",
+    "url": "https://t.me/QudsNen/249246",
+    "channel": "Quds News Network",
+    "kind": "Independent news",
+    "published": "2026-12-23T06:16:00+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/QudsNen/249246",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "President Trump at a press conference with Prime Minister Gadi Eisenkot after their meeting at Mar-a-Lago tonight: 🔹 On a strike in Iran: There is no immediate plan for action regarding Iran (video attached). 🔹 On Netanyahu and a strike in Iran: I don't think Netanyahu would have attacked Iran witho…",
+    "url": "https://t.me/englishabuali/83619",
+    "channel": "Abu Ali Express",
+    "kind": "Commentary channel, Israeli",
+    "published": "2026-12-23T06:07:39+00:00",
+    "trackers": [
+     "israel-iran-gaza",
+     "middle-east"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/englishabuali/83619",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "Israeli settler militias blocked with rocks the northern entrance to the city of Salfit in the occupied West last night.",
+    "url": "https://t.me/QudsNen/249245",
+    "channel": "Quds News Network",
+    "kind": "Independent news",
+    "published": "2026-12-23T06:04:03+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/QudsNen/249245",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "🔺 \"My husband chose our baby’s name before he left that day.\" Bahira Suhail Mousa Jundiya recounts losing her second husband while pregnant with their daughter, and the shattered dream of their unfinished home in Gaza. Watch in full #WomenofResistance @PresstvPrograms",
+    "url": "https://t.me/presstv/220074",
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-23T05:55:09+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/presstv/220074",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "Mahdi Al-Mashat, chairman of Yemen's Supreme Political Council, strongly condemned the brutal massacres of the Yemeni people by the Saudi regime and its indiscriminate targeting of civilians and civilian infrastructure. @PressTV",
+    "url": "https://t.me/presstv/220073",
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-23T05:48:57+00:00",
+    "trackers": [
+     "middle-east",
+     "religion-culture"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/presstv/220073",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "⚡️ Update: 2 killed, 18 injured in ballistic missile attack on Kyiv . The number of casualties in Russia's late night ballistic missile attack on Kyiv on Dec. 22 has risen to two deceased victims, Ukraine's State Emergency Service said. The number of injured victims has also risen to 18.",
+    "url": "https://t.me/KyivIndependent_official/57841",
+    "channel": "The Kyiv Independent",
+    "kind": "Independent news",
+    "published": "2026-12-23T05:41:29+00:00",
+    "trackers": [
+     "russia-ukraine"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/KyivIndependent_official/57841",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "Former Israeli Prime Minister Netanyahu is mobilizing his supporters to undermine the regime’s new cabinet, stoke violence against Palestinians, and force his way back to power. Videos: DD_Geopolitics (X) @PressTV",
+    "url": "https://t.me/presstv/220070",
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-23T05:30:54+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/presstv/220070",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "US President Donald Trump met with the new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago. Video: RT @PressTV",
+    "url": "https://t.me/presstv/220069",
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-23T04:56:54+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/presstv/220069",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "Iranians celebrate national Father’s Day on the birth anniversary of Imam Ali ibn Abi Talib (PBUH), the first Imam of Shia Muslims. People are taking this opportunity to express their gratitude and pay tribute to their fathers. @PressTV",
+    "url": "https://t.me/presstv/220068",
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-23T04:37:50+00:00",
+    "trackers": [
+     "israel-iran-gaza",
+     "religion-culture"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/presstv/220068",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "US President Donald Trump met with the new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago . Video: RT @PressTV",
+    "url": "https://t.me/presstv/220067",
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-23T04:12:31+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/presstv/220067",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "⚡️ Russia believed to have directed drones at Serbian defense plant ahead of deadly blast, NYT reports. Russia's military intelligence service (GRU) is suspected of using drones to orchestrate a massive blast at Serbia's Prva Iskra defense plant on Dec. 12, the New York Times (NYT) reported on Dec. …",
+    "url": "https://t.me/KyivIndependent_official/57840",
+    "channel": "The Kyiv Independent",
+    "kind": "Independent news",
+    "published": "2026-12-23T04:01:30+00:00",
+    "trackers": [
+     "russia-ukraine"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/KyivIndependent_official/57840",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833618767282021 View image Quoted Donald J. Trump View video",
+    "url": "https://truthsocial.com/@realDonaldTrump/117833620075418259",
+    "channel": "Donald J. Trump on Truth Social",
+    "kind": "Official account, sitting U.S. president",
+    "published": "2026-12-23T03:59:13+00:00",
+    "trackers": [],
+    "provenance": {
+     "source_url": "https://truthsocial.com/@realDonaldTrump/117833620075418259",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "truth_social"
+    }
+   },
+   {
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833607252740816 View image Quoted Donald J. Trump View video",
+    "url": "https://truthsocial.com/@realDonaldTrump/117833608232195096",
+    "channel": "Donald J. Trump on Truth Social",
+    "kind": "Official account, sitting U.S. president",
+    "published": "2026-12-23T03:56:12+00:00",
+    "trackers": [],
+    "provenance": {
+     "source_url": "https://truthsocial.com/@realDonaldTrump/117833608232195096",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "truth_social"
+    }
+   },
+   {
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833581294866598 View image Quoted Donald J. Trump View video",
+    "url": "https://truthsocial.com/@realDonaldTrump/117833581973329286",
+    "channel": "Donald J. Trump on Truth Social",
+    "kind": "Official account, sitting U.S. president",
+    "published": "2026-12-23T03:49:31+00:00",
+    "trackers": [],
+    "provenance": {
+     "source_url": "https://truthsocial.com/@realDonaldTrump/117833581973329286",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "truth_social"
+    }
+   },
+   {
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833542336820840 View image Quoted Donald J. Trump View video",
+    "url": "https://truthsocial.com/@realDonaldTrump/117833543086869071",
+    "channel": "Donald J. Trump on Truth Social",
+    "kind": "Official account, sitting U.S. president",
+    "published": "2026-12-23T03:39:38+00:00",
+    "trackers": [],
+    "provenance": {
+     "source_url": "https://truthsocial.com/@realDonaldTrump/117833543086869071",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "truth_social"
+    }
+   },
+   {
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833534367770731 View image Quoted Donald J. Trump View video",
+    "url": "https://truthsocial.com/@realDonaldTrump/117833535332919171",
+    "channel": "Donald J. Trump on Truth Social",
+    "kind": "Official account, sitting U.S. president",
+    "published": "2026-12-23T03:37:40+00:00",
+    "trackers": [],
+    "provenance": {
+     "source_url": "https://truthsocial.com/@realDonaldTrump/117833535332919171",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "truth_social"
+    }
+   },
+   {
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833514099569933 View image Quoted Donald J. Trump View video",
+    "url": "https://truthsocial.com/@realDonaldTrump/117833516080612551",
+    "channel": "Donald J. Trump on Truth Social",
+    "kind": "Official account, sitting U.S. president",
+    "published": "2026-12-23T03:32:46+00:00",
+    "trackers": [],
+    "provenance": {
+     "source_url": "https://truthsocial.com/@realDonaldTrump/117833516080612551",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "truth_social"
+    }
+   },
+   {
+    "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833507048971527 Greg is GREAT. Jessica is a loser!!! President DJT View image Quoted Donald J. Trump View video",
+    "url": "https://truthsocial.com/@realDonaldTrump/117833508057837357",
+    "channel": "Donald J. Trump on Truth Social",
+    "kind": "Official account, sitting U.S. president",
+    "published": "2026-12-23T03:30:43+00:00",
+    "trackers": [],
+    "provenance": {
+     "source_url": "https://truthsocial.com/@realDonaldTrump/117833508057837357",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "truth_social"
+    }
+   },
+   {
+    "text": "I am pleased to announce that Jarrod Agen will serve as the White House Communications Director beginning in the New Year. Jarrod has done incredible work as the Executive Director of the National Energy Dominance Council by implementing my Agenda to unleash American Energy, and lower costs. Jarrod …",
+    "url": "https://truthsocial.com/@realDonaldTrump/117833490386272386",
+    "channel": "Donald J. Trump on Truth Social",
+    "kind": "Official account, sitting U.S. president",
+    "published": "2026-12-23T03:26:14+00:00",
+    "trackers": [],
+    "provenance": {
+     "source_url": "https://truthsocial.com/@realDonaldTrump/117833490386272386",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "truth_social"
+    }
+   },
+   {
+    "text": "Breaking | Israeli occupation aircraft launch an airstrike near Abu Israr Roundabout, west of Nuseirat refugee camp in the central Gaza Strip, resulting in several injuries.",
+    "url": "https://t.me/QudsNen/249244",
+    "channel": "Quds News Network",
+    "kind": "Independent news",
+    "published": "2026-12-23T02:54:37+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/QudsNen/249244",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "⚡️ 6 killed , 9 injured in Zaporizhzhia as city faces mounting Russian attacks. Six people were killed and nine others injured in Russian attacks on Zaporizhzhia late on Dec. 22, Ukraine's State Emergency Service reported, as strikes on the front line city intensify amid Russia's attempt to divide t…",
+    "url": "https://t.me/KyivIndependent_official/57839",
+    "channel": "The Kyiv Independent",
+    "kind": "Independent news",
+    "published": "2026-12-23T02:10:43+00:00",
+    "trackers": [
+     "russia-ukraine"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/KyivIndependent_official/57839",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "U.S. Senator-elect Abdul El-Sayed said that Israel’s policies toward Palestinians extend beyond any single leader, describing them as a longstanding government policy that denies Palestinians equal rights to peace, dignity, and self-determination. He also pointed to the continued apartheid in the oc…",
+    "url": "https://t.me/QudsNen/249243",
+    "channel": "Quds News Network",
+    "kind": "Independent news",
+    "published": "2026-12-23T02:10:09+00:00",
+    "trackers": [
+     "israel-iran-gaza"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/QudsNen/249243",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
    {
     "text": "French MP Thomas Portes accused the French government of funding the pro-Israel lobby ELNET through a €10,000 grant from the interministerial delegation against discrimination (DILCRAH) for a trip that never took place. He also accused Minister Aurore Bergé of maintaining close ties with ELNET and p…",
     "url": "https://t.me/QudsNen/249242",
@@ -1584,7 +649,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/QudsNen/249242",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -1599,7 +664,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/QudsNen/249240",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -1614,22 +679,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/QudsNen/249239",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "The holy shrine of Imam Reza (AS) in Mashhad was illuminated with festive decorations as pilgrims and visitors gathered on Tuesday evening ahead of the birth anniversary of Imam Ali (AS). @PressTV",
-    "url": "https://t.me/presstv/220049",
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-23T01:20:08+00:00",
-    "trackers": [
-     "religion-culture"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/presstv/220049",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -1644,52 +694,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/QudsNen/249238",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Israeli drone strike kills three Palestinians, including woman, in Gaza City At least three Palestinians, including a woman, have been killed in an Israeli drone strike targeting a vehicle in Gaza City, as the regime's attacks continue across the besieged…",
-    "url": "https://t.me/presstv/220048",
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-23T01:11:01+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/presstv/220048",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Fifth Palestinian infant dies of extreme cold in Gaza amid Israeli siege Another Palestinian infant has died from severe cold in the besieged Gaza Strip, bringing to five the number of children who have lost their lives due to freezing temperatures since…",
-    "url": "https://t.me/presstv/220047",
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-23T01:05:49+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/presstv/220047",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "French president visits Lebanon as UNIFIL prepares to leave Mariam Saleh reports from Beirut @PressTV",
-    "url": "https://t.me/presstv/220046",
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-23T01:02:01+00:00",
-    "trackers": [
-     "middle-east"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/presstv/220046",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -1704,23 +709,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/QudsNen/249236",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Despite the humanitarian crisis and Israeli restrictions on aid, Gaza’s Christians gathered at the Holy Family Church to celebrate Christmas Mass @PressTV",
-    "url": "https://t.me/presstv/220045",
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-23T00:52:01+00:00",
-    "trackers": [
-     "israel-iran-gaza",
-     "religion-culture"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/presstv/220045",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -1735,7 +724,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/QudsNen/249235",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -1748,38 +737,8 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117832842515250045",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
-    }
-   },
-   {
-    "text": "https://qudsnen.com/share/68807?lang=en Shai Alon, the new head of Israel’s Yesha Council, which represents local authorities in Israeli illegal settlements across the occupied West Bank, has vowed to increase the number of illegal settlers from around 600,000 to one million",
-    "url": "https://t.me/QudsNen/249234",
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-23T00:35:10+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/QudsNen/249234",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Pro-Israel commentator Nick Matau responded to Piers Morgan’s question about the number of children killed in the Israeli genocide in Gaza, “How many more than 20,000 children would have to be killed for you to say that it is disproportionate?”, by saying, “As many as necessary.”",
-    "url": "https://t.me/QudsNen/249233",
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-23T00:20:12+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/QudsNen/249233",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
     }
    },
    {
@@ -1793,67 +752,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57838",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "▶️ Israeli forces struck a building in Gaza City's Al-Zaytoun neighborhood last night, causing extensive damage. @PressTV",
-    "url": "https://t.me/presstv/220042",
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-23T00:05:00+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/presstv/220042",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Incoming Senate Foreign Relations Chair Chris Coons told MS NOW that the United States may need to reevaluate its role as Israel's security guarantor and consider limiting its support.",
-    "url": "https://t.me/QudsNen/249232",
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-23T00:04:01+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/QudsNen/249232",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Iran’s Foreign Ministry spokesman underscores the significance of the ECO summit recently held in Tehran, saying the high-level participation of member states reflects the organization’s role in advancing regional economic cooperation. @PressTV",
-    "url": "https://t.me/presstv/220041",
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-22T23:55:09+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/presstv/220041",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "U.S. Representative Gabe Amo condemned the Trump administration for bypassing Congress to approve arms sales to Israel, saying the decision failed to comply with the law, protect Palestinian civilians or address the humanitarian crisis in Sudan. He called on Congress to ensure accountability.",
-    "url": "https://t.me/QudsNen/249231",
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-22T23:45:12+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/QudsNen/249231",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -1868,144 +767,23 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57837",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
    {
-    "text": "▶️ Israeli settlers assaulted Palestinian farmers as they were plowing their land this morning near the village of Tayasir, east of Tubas. Video: Eye on Palestine @PressTV",
-    "url": "https://t.me/presstv/220039",
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-22T23:34:35+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/presstv/220039",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "French politician Bally Bagayoko reported on a municipal meeting reviewing the visit of Communist MP Stéphane Peu to Palestine, where he documented conditions in the occupied West Bank. He stressed that Palestinians continue to die in Gaza despite the ceasefire, with around 1.4 million people spendi…",
-    "url": "https://t.me/QudsNen/249230",
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-22T23:32:54+00:00",
-    "trackers": [
-     "israel-iran-gaza",
-     "religion-culture"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/QudsNen/249230",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Heavy gunfire reported in Iraq’s southern Maysan province; the cause remains unknown. Video: @naya_foriraq @PressTV",
-    "url": "https://t.me/presstv/220038",
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-22T23:24:01+00:00",
-    "trackers": [
-     "middle-east"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/presstv/220038",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Israeli Prime Minister Gadi Eisenkot told i24NEWS that the Israeli occupation army’s targeted killings across the occupied West Bank, Gaza, Lebanon, and Syria will continue even if the U.S.-backed Board of Peace asks to halt them.",
-    "url": "https://t.me/QudsNen/249229",
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-22T23:15:13+00:00",
-    "trackers": [
-     "israel-iran-gaza",
-     "middle-east"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/QudsNen/249229",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "🇷🇺 ❌ 🇺🇦 — A five-story residential building in Kyiv's Sviatoshynskyi district caught fire after being struck by falling debris. The third to fifth floors were damaged, and the body of a deceased person was found in the courtyard. @IntelSlava",
+    "text": "🇷🇺 ❌ 🇺🇦 — A five-story residential building in Kyiv's Sviatoshynskyi district caught fire after being struck by falling debris. The third to fifth floors were damaged, and the body of a deceased person was found in the courtyard. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @r…",
     "url": "https://t.me/intelslava/100412",
     "channel": "Intel Slava",
     "kind": "Commentary channel, pro-Russian",
     "published": "2026-12-22T23:10:52+00:00",
     "trackers": [
-     "russia-ukraine"
+     "russia-ukraine",
+     "web3"
     ],
     "provenance": {
      "source_url": "https://t.me/intelslava/100412",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Hamas rejects French foreign minister’s claim Gaza siege has ended The Palestinian resistance movement Hamas has rejected a claim by French Foreign Minister Jean-Noël Barrot that his brief visit to Gaza signifies a change to the crippling siege imposed by…",
-    "url": "https://t.me/presstv/220036",
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-22T23:10:01+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/presstv/220036",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "In Pictures: Strait of Hormuz dawn breaks amid oil tanker blasts Images capture the atmosphere along the coasts of Bandar Abbas and the Strait of Hormuz at dawn on Tuesday, December 22, 2026, following a night of blasts that hit tankers which violated Iran’s…",
-    "url": "https://t.me/presstv/220035",
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-22T23:05:03+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/presstv/220035",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Israeli occupation bulldozers level agricultural land in Qalandiya, north of occupied Jerusalem, ahead of construction of a military court complex for Gaza prisoners accused of involvement in the 7 October 2023 attack. https://qudsnen.com/share/68806?lang=en",
-    "url": "https://t.me/QudsNen/249228",
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-22T23:03:34+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/QudsNen/249228",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Breaking | Two Palestinians were wounded by Israeli occupation army gunfire in the Halawa camp, east of Jabalia, in the northern Gaza Strip.",
-    "url": "https://t.me/QudsNen/249227",
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-22T23:00:16+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/QudsNen/249227",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2016,71 +794,44 @@
     "kind": "Commentary channel, pro-Russian",
     "published": "2026-12-22T22:59:48+00:00",
     "trackers": [
-     "israel-iran-gaza"
+     "israel-iran-gaza",
+     "web3"
     ],
     "provenance": {
      "source_url": "https://t.me/intelslava/100411",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
    {
-    "text": "Shadi Hassasneh, a 40-year-old administrative detainee from Al-Obeidiya in the Bethlehem district, is in critical condition. Cancer was found only when he was taken from Ofer prison to hospital for urgent surgery. Administrative detention means he is being held without any charges. Palestinian priso…",
-    "url": "https://t.me/QudsNen/249226",
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-22T22:45:13+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/QudsNen/249226",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "▶️ Hamas warned that the Israeli regime’s new cabinet sharply escalated attacks against Palestinians in the occupied West Bank and Gaza. @PressTV",
-    "url": "https://t.me/presstv/220034",
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-22T22:45:03+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/presstv/220034",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "🇷🇺 ❌ 🇺🇦 — The moment Russian Oniks cruise missiles struck energy infrastructure in Odessa. @IntelSlava",
+    "text": "🇷🇺 ❌ 🇺🇦 — The moment Russian Oniks cruise missiles struck energy infrastructure in Odessa. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
     "url": "https://t.me/intelslava/100410",
     "channel": "Intel Slava",
     "kind": "Commentary channel, pro-Russian",
     "published": "2026-12-22T22:42:30+00:00",
     "trackers": [
-     "russia-ukraine"
+     "russia-ukraine",
+     "web3"
     ],
     "provenance": {
      "source_url": "https://t.me/intelslava/100410",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
    {
-    "text": "🇷🇺 ❌ 🇺🇦 — Footage shows Russian missile strikes on energy infrastructure in Kyiv. Power outages have been reported across the city. @IntelSlava",
+    "text": "🇷🇺 ❌ 🇺🇦 — Footage shows Russian missile strikes on energy infrastructure in Kyiv. Power outages have been reported across the city. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
     "url": "https://t.me/intelslava/100404",
     "channel": "Intel Slava",
     "kind": "Commentary channel, pro-Russian",
     "published": "2026-12-22T22:37:22+00:00",
     "trackers": [
-     "russia-ukraine"
+     "russia-ukraine",
+     "web3"
     ],
     "provenance": {
      "source_url": "https://t.me/intelslava/100404",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2091,11 +842,12 @@
     "kind": "Commentary channel, pro-Russian",
     "published": "2026-12-22T22:35:56+00:00",
     "trackers": [
-     "russia-ukraine"
+     "russia-ukraine",
+     "web3"
     ],
     "provenance": {
      "source_url": "https://t.me/intelslava/100403",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2110,22 +862,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/intelslava/100402",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Activists in Kayseri, Turkey, have marked the 90th consecutive week of their ongoing boycott vigil outside the Starbucks branch in Cumhuriyet Square, protesting Israel’s genocide in Gaza.",
-    "url": "https://t.me/QudsNen/249225",
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-22T22:31:40+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/QudsNen/249225",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2136,26 +873,12 @@
     "kind": "Commentary channel, pro-Russian",
     "published": "2026-12-22T22:30:41+00:00",
     "trackers": [
-     "russia-ukraine"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/intelslava/100401",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "💲 Биткойн растет более чем на 10%, до $49,58 тыс., свидетельствуют данные площадки Binance.",
-    "url": "https://t.me/tass_agency/412266",
-    "channel": "TASS",
-    "kind": "State-affiliated media",
-    "published": "2026-12-22T22:28:28+00:00",
-    "trackers": [
+     "russia-ukraine",
      "web3"
     ],
     "provenance": {
-     "source_url": "https://t.me/tass_agency/412266",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "source_url": "https://t.me/intelslava/100401",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2166,11 +889,12 @@
     "kind": "Commentary channel, pro-Russian",
     "published": "2026-12-22T22:23:29+00:00",
     "trackers": [
-     "russia-ukraine"
+     "russia-ukraine",
+     "web3"
     ],
     "provenance": {
      "source_url": "https://t.me/intelslava/100400",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2185,37 +909,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57836",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Israeli occupation forces continue to besiege Balata refugee camp in the occupied West Bank, forcing families from their homes and restricting residents’ movement. https://qudsnen.com/share/68805?lang=en",
-    "url": "https://t.me/QudsNen/249224",
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-22T22:15:18+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/QudsNen/249224",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Israeli occupation forces detain a Palestinian while storming the village of Nabi Saleh, northwest of Ramallah in the central occupied West Bank.",
-    "url": "https://t.me/QudsNen/249223",
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-22T21:58:49+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/QudsNen/249223",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2231,7 +925,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/rybar_in_english/36581",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2247,7 +941,22 @@
     ],
     "provenance": {
      "source_url": "https://t.me/nexta_live/128567",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
+     "collector": "telegram"
+    }
+   },
+   {
+    "text": "🇷🇺 🇺🇦 ⚡️ — Burning debris from a downed Geran drone falls on the heads of onlookers in Zaporozhye. @IntelSlava 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook @rainbetcom",
+    "url": "https://t.me/intelslava/100398",
+    "channel": "Intel Slava",
+    "kind": "Commentary channel, pro-Russian",
+    "published": "2026-12-22T20:39:04+00:00",
+    "trackers": [
+     "web3"
+    ],
+    "provenance": {
+     "source_url": "https://t.me/intelslava/100398",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2262,7 +971,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/intelslava/100397",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2277,7 +986,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/intelslava/100396",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2292,7 +1001,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57835",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2307,7 +1016,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57834",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2322,22 +1031,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/nexta_live/128565",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "🇷🇺 ❌ 🇺🇦 — Five Tu-160 strategic bombers have taken off from Ukrainka Air Base. @IntelSlava",
-    "url": "https://t.me/intelslava/100394",
-    "channel": "Intel Slava",
-    "kind": "Commentary channel, pro-Russian",
-    "published": "2026-12-22T20:23:26+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/intelslava/100394",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2353,7 +1047,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57833",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2368,7 +1062,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/MFARussia/34189",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2383,7 +1077,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/mod_russia_en/31335",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2398,7 +1092,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/englishabuali/83617",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2413,7 +1107,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/englishabuali/83614",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2428,22 +1122,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/mod_russia_en/31333",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "IDF Spokesperson: During an operational activity by IDF forces a short time ago in the Tubas area in the Menashe Brigade, a terrorist threw an explosive device at the force. The force fired at him and neutralized him. There are no casualties among our forces.…",
-    "url": "https://t.me/englishabuali/83613",
-    "channel": "Abu Ali Express",
-    "kind": "Commentary channel, Israeli",
-    "published": "2026-12-22T19:11:58+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/englishabuali/83613",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2458,22 +1137,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/idfofficial/19647",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "At long last, his time at the UN has come to an end: UN Secretary-General António Guterres, a staunch Israel-hater who did not stop attacking it even during the most difficult hours of the recent war, is finally finishing his role. One of the worst UN Secretary-Generals from Israel’s perspective. Bl…",
-    "url": "https://t.me/englishabuali/83611",
-    "channel": "Abu Ali Express",
-    "kind": "Commentary channel, Israeli",
-    "published": "2026-12-22T18:26:26+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/englishabuali/83611",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2488,7 +1152,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57832",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2504,7 +1168,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57831",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2519,22 +1183,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/rybar_in_english/36580",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "President Trump: We are on the verge of resolving the Iranian issue. one comment",
-    "url": "https://t.me/englishabuali/83610",
-    "channel": "Abu Ali Express",
-    "kind": "Commentary channel, Israeli",
-    "published": "2026-12-22T17:47:05+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/englishabuali/83610",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2549,7 +1198,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/mod_russia_en/31329",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2564,23 +1213,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57830",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "After the recent assassinations in Iran and Iraq, the US State Department warns US citizens: Our citizens staying in the Middle East should exercise increased caution in light of the heightened risk of armed attacks. American citizens traveling to and from the Middle East should monitor airport acti…",
-    "url": "https://t.me/englishabuali/83609",
-    "channel": "Abu Ali Express",
-    "kind": "Commentary channel, Israeli",
-    "published": "2026-12-22T17:31:44+00:00",
-    "trackers": [
-     "israel-iran-gaza",
-     "middle-east"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/englishabuali/83609",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2600,7 +1233,7 @@
     ],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117831150056298432",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -2616,7 +1249,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/idfofficial/19646",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2631,24 +1264,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/rybar_in_english/36579",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Mike Waltz, in his final remarks as U.S. Ambassador to the UN, quotes from the Bible and calls for peace between Israel and Lebanon: \"Three thousand years ago, Hiram king of Tyre sent cedars from Lebanon to build Solomon’s Temple in Jerusalem. The Bible simply describes what happened next: 'And ther…",
-    "url": "https://t.me/englishabuali/83608",
-    "channel": "Abu Ali Express",
-    "kind": "Commentary channel, Israeli",
-    "published": "2026-12-22T16:48:08+00:00",
-    "trackers": [
-     "israel-iran-gaza",
-     "middle-east",
-     "religion-culture"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/englishabuali/83608",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2661,7 +1277,7 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117830967571222140",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -2676,7 +1292,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/mod_russia_en/31328",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2691,7 +1307,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57828",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2706,22 +1322,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/MFARussia/34188",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Hassam Alastal, commander of the militias opposing Hamas in the Khan Yunis area: We seized Yahya Sinwar’s weapon. Soon, we will take the weapons of all the Hamas members. To comment, follow this link",
-    "url": "https://t.me/englishabuali/83607",
-    "channel": "Abu Ali Express",
-    "kind": "Commentary channel, Israeli",
-    "published": "2026-12-22T15:45:03+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/englishabuali/83607",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2739,23 +1340,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/rybar_in_english/36578",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "The President of France, Emmanuel Macron, from Beirut: My visit to Lebanon is intended to express support for UNIFIL soldiers and for the residents of the villages in southern Lebanon. I discussed with Eisenkot the issue of the gradual withdrawal of UNIFIL forces from southern Lebanon. The idea is t…",
-    "url": "https://t.me/englishabuali/83605",
-    "channel": "Abu Ali Express",
-    "kind": "Commentary channel, Israeli",
-    "published": "2026-12-22T15:13:12+00:00",
-    "trackers": [
-     "israel-iran-gaza",
-     "middle-east"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/englishabuali/83605",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2770,7 +1355,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57827",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2785,7 +1370,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57825",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2800,23 +1385,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/MFARussia/34185",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Mahdi Bakhtiari, the senior military analyst of the Iranian Tasnim News Agency (of the Iranian Revolutionary Guards): \"The new Israeli government says it is not interested in entering into a large-scale war with Iran.\" To comment, follow this link",
-    "url": "https://t.me/englishabuali/83604",
-    "channel": "Abu Ali Express",
-    "kind": "Commentary channel, Israeli",
-    "published": "2026-12-22T14:50:53+00:00",
-    "trackers": [
-     "israel-iran-gaza",
-     "religion-culture"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/englishabuali/83604",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2831,7 +1400,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/mod_russia_en/31327",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2846,7 +1415,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57824",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2861,7 +1430,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57823",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2876,7 +1445,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/rybar_in_english/36577",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2891,22 +1460,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/KyivIndependent_official/57822",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "Update: A vehicle belonging to Gaza City municipality was attacked near a diesel sales point on Al-Jalaa Street, which led to a large fire breaking out at the scene. Gazan journalists report 3 fatalities in the strike. To comment, follow this link",
-    "url": "https://t.me/englishabuali/83603",
-    "channel": "Abu Ali Express",
-    "kind": "Commentary channel, Israeli",
-    "published": "2026-12-22T13:32:45+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/englishabuali/83603",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2921,7 +1475,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/mod_russia_en/31326",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2934,38 +1488,8 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117830175303891571",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
-    }
-   },
-   {
-    "text": "The Palestinians report an attack on a jeep a short time ago at the end of Al-Jalaa Street in the Sheikh Radwan neighborhood in the north of Gaza City. There are casualties. An unusual amount of fire and smoke—a UAV fired two missiles at the jeep. To comment…",
-    "url": "https://t.me/englishabuali/83602",
-    "channel": "Abu Ali Express",
-    "kind": "Commentary channel, Israeli",
-    "published": "2026-12-22T12:47:14+00:00",
-    "trackers": [
-     "israel-iran-gaza"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/englishabuali/83602",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "⚡️ Zelensky plans to call Trump about air defenses on Dec. 23 . Zelensky previously said Ukraine is facing delays in U.S. deliveries of air defense interceptors for both the NASAMS and Patriot systems.",
-    "url": "https://t.me/KyivIndependent_official/57820",
-    "channel": "The Kyiv Independent",
-    "kind": "Independent news",
-    "published": "2026-12-22T12:37:35+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/KyivIndependent_official/57820",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
     }
    },
    {
@@ -2979,7 +1503,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/rybar_in_english/36576",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -2994,7 +1518,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/MFARussia/34182",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3009,22 +1533,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/V_Zelenskiy_official/22333",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "⚡️ Ukraine more than doubles drone procurement over 2026 . Special attention was given to the contracting of interceptor drones, the ministry said, with contracting up fivefold.",
-    "url": "https://t.me/KyivIndependent_official/57819",
-    "channel": "The Kyiv Independent",
-    "kind": "Independent news",
-    "published": "2026-12-22T11:45:03+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/KyivIndependent_official/57819",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3039,7 +1548,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/MFARussia/34179",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3054,7 +1563,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/mod_russia_en/31324",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3069,7 +1578,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/MFARussia/34172",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3084,7 +1593,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/mod_russia_en/31323",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3099,22 +1608,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/mod_russia_en/31322",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "⚡️ Zelensky nominates Norway envoy as next US ambassador . Zelensky proposed Oleksii Havrysh, Ukraine's ambassador to Norway, as the country's new ambassador to Washington, ending months of uncertainty surrounding the vacant post.",
-    "url": "https://t.me/KyivIndependent_official/57818",
-    "channel": "The Kyiv Independent",
-    "kind": "Independent news",
-    "published": "2026-12-22T10:23:37+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/KyivIndependent_official/57818",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3129,7 +1623,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/idfofficial/19644",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3145,7 +1639,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/rybar_in_english/36570",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3160,7 +1654,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/mod_russia_en/31319",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3176,7 +1670,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/rybar_in_english/36569",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3192,7 +1686,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/idfofficial/19643",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3207,7 +1701,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/idfofficial/19641",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3222,7 +1716,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/idfofficial/19642",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3237,22 +1731,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/rybar_in_english/36567",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
-    }
-   },
-   {
-    "text": "❗️ Last night, the Armed Forces of the Russian Federation continued to deliver UAV strikes at power, transport, and port infrastructure facilities, as well as vessels used in the interests of the AFU. 💥 As a result of the strikes, the following targets were hit: ▪️ the Preobrazhensky road-rail bridg…",
-    "url": "https://t.me/mod_russia_en/31316",
-    "channel": "Russian Defense Ministry",
-    "kind": "Official government",
-    "published": "2026-12-22T06:45:01+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/mod_russia_en/31316",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3267,7 +1746,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/idfofficial/19640",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3282,7 +1761,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/idfofficial/19639",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3295,7 +1774,7 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117826655702262998",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3310,7 +1789,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/V_Zelenskiy_official/22331",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3326,7 +1805,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/rybar_in_english/36566",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3341,7 +1820,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/rybar_in_english/36565",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3357,7 +1836,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/idfofficial/19638",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3372,7 +1851,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/rybar_in_english/36564",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3387,23 +1866,8 @@
     ],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117825248937495045",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
-    }
-   },
-   {
-    "text": "Fwd from @ 📝 Assurances from Belgrade 📝 Summary of Russian minister's visit Today Russia's Minister of Economic Development Maxim Reshetnikov held a meeting in Belgrade between co-chairs of the intergovernmental commission with his Serbian counterpart Nenad Popović and expressed condolences over exp…",
-    "url": "https://t.me/rybar_in_english/36562",
-    "channel": "Rybar (English)",
-    "kind": "Commentary channel, pro-Russian",
-    "published": "2026-12-21T16:09:04+00:00",
-    "trackers": [
-     "russia-ukraine"
-    ],
-    "provenance": {
-     "source_url": "https://t.me/rybar_in_english/36562",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "telegram"
     }
    },
    {
@@ -3417,7 +1881,7 @@
     ],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117824778784050448",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3430,7 +1894,7 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117822582566026280",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3445,7 +1909,7 @@
     ],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117822460733753300",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3458,7 +1922,7 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117822458981289735",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3473,7 +1937,7 @@
     ],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117822457137348739",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3486,7 +1950,7 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117822439769661172",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3501,7 +1965,7 @@
     ],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117822324235940751",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3514,7 +1978,7 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117822322719753464",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3529,7 +1993,7 @@
     ],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117822321112677709",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3542,7 +2006,7 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117822319214473074",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3557,7 +2021,7 @@
     ],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117822033297257042",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3570,7 +2034,7 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117822009452750284",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3583,7 +2047,7 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117821237654943339",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3596,7 +2060,7 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117820877690251852",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3611,7 +2075,7 @@
     ],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117820795365358354",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3624,7 +2088,7 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117820717798806306",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3639,7 +2103,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/idfofficial/19635",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3652,7 +2116,7 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117820022867641190",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3667,7 +2131,7 @@
     ],
     "provenance": {
      "source_url": "https://t.me/idfofficial/19634",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
     }
    },
@@ -3680,7 +2144,7 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117818584345696534",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3695,7 +2159,7 @@
     ],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117818580397816732",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3708,7 +2172,7 @@
     "trackers": [],
     "provenance": {
      "source_url": "https://truthsocial.com/@realDonaldTrump/117818564522503790",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "truth_social"
     }
    },
@@ -3723,21 +2187,8 @@
     ],
     "provenance": {
      "source_url": "https://t.me/idfofficial/19632",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
+     "fetched_at": "2026-12-23T07:58:40+00:00",
      "collector": "telegram"
-    }
-   },
-   {
-    "text": "Matthew Continetti was great tonight in his interview with Mark Levin. They both really get what is happening and, more importantly, what will happen. Great show!!! President DJT",
-    "url": "https://truthsocial.com/@realDonaldTrump/117817060705627340",
-    "channel": "Donald J. Trump on Truth Social",
-    "kind": "Official account, sitting U.S. president",
-    "published": "2026-12-20T05:47:57+00:00",
-    "trackers": [],
-    "provenance": {
-     "source_url": "https://truthsocial.com/@realDonaldTrump/117817060705627340",
-     "fetched_at": "2026-12-23T01:54:18+00:00",
-     "collector": "truth_social"
     }
    }
   ]
