@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-25",
-     278.79
+     278.8
     ]
    ],
    "source": "DefiLlama",
@@ -968,18 +968,18 @@
     ],
     [
      "2026-12-25",
-     60.86
+     61.46
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1832.3,
-   "change_24h": 0.11,
+   "market_cap_usd_b": 1836.1,
+   "change_24h": -0.93,
    "btc_dominance": 54.5,
-   "eth_dominance": 10.5,
-   "as_of": "2026-12-25T06:39:14+00:00",
+   "eth_dominance": 10.6,
+   "as_of": "2026-12-25T14:20:44+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,86 +1068,86 @@
     {
      "id": "meta-models/Muse-Glimmer-1.5-30B",
      "task": "image-text-to-text",
-     "likes": 1832,
-     "downloads": 54301,
+     "likes": 1866,
+     "downloads": 64525,
      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
     },
     {
      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
      "task": "image-text-to-text",
-     "likes": 2713,
-     "downloads": 38728,
+     "likes": 2732,
+     "downloads": 47052,
      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
-    },
-    {
-     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-     "task": "image-text-to-text",
-     "likes": 5035,
-     "downloads": 195267,
-     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
      "task": "text-generation",
-     "likes": 1043,
-     "downloads": 16410,
+     "likes": 1068,
+     "downloads": 18818,
      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
     },
     {
-     "id": "Qwen/Qwen4-35B-A3B",
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 11640,
-     "downloads": 516189,
-     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+     "likes": 5066,
+     "downloads": 210061,
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
      "id": "zai-org/GLM-5.4",
      "task": "text-generation",
-     "likes": 806,
-     "downloads": 4275,
+     "likes": 828,
+     "downloads": 9103,
      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+     "id": "Qwen/Qwen4-35B-A3B",
+     "task": "image-text-to-text",
+     "likes": 11680,
+     "downloads": 536454,
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
      "task": "image-text-to-text",
-     "likes": 928,
-     "downloads": 2784389,
+     "likes": 943,
+     "downloads": 3129709,
      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
-    },
-    {
-     "id": "apple/FLiTo",
-     "task": "image-to-3d",
-     "likes": 1004,
-     "downloads": 83371,
-     "url": "https://huggingface.co/apple/FLiTo"
     },
     {
      "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 1053,
-     "downloads": 3311434,
+     "likes": 1078,
+     "downloads": 3696798,
      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
     },
     {
-     "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-     "task": "image-text-to-text",
-     "likes": 979,
-     "downloads": 9847,
-     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+     "id": "apple/FLiTo",
+     "task": "image-to-3d",
+     "likes": 1011,
+     "downloads": 91089,
+     "url": "https://huggingface.co/apple/FLiTo"
     },
     {
      "id": "Lightricks/LTX-2.5",
      "task": "image-to-video",
-     "likes": 17178,
-     "downloads": 3709219,
+     "likes": 17216,
+     "downloads": 3746539,
      "url": "https://huggingface.co/Lightricks/LTX-2.5"
     },
     {
-     "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-     "task": "",
-     "likes": 584,
-     "downloads": 3033715,
-     "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF"
+     "id": "FermionResearch/Neutrino-2",
+     "task": "text-generation",
+     "likes": 370,
+     "downloads": 5666,
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+    },
+    {
+     "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+     "task": "image-text-to-text",
+     "likes": 452,
+     "downloads": 737113,
+     "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"
     }
    ],
    "source": "Hugging Face",
@@ -1256,6 +1256,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-25T06:38:52+00:00",
- "generated_at": "2026-12-25T06:38:52+00:00"
+ "fetched_at": "2026-12-25T14:16:50+00:00",
+ "generated_at": "2026-12-25T14:16:50+00:00"
 }
