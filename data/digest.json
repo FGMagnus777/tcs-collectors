@@ -1,38 +1,38 @@
 {
- "run_id": "20261225T002621Z",
- "started_at": "2026-12-25T00:26:21+00:00",
- "finished_at": "2026-12-25T00:29:12+00:00",
- "duration_s": 170.7,
+ "run_id": "20261225T063852Z",
+ "started_at": "2026-12-25T06:38:52+00:00",
+ "finished_at": "2026-12-25T06:46:41+00:00",
+ "duration_s": 469.2,
  "gate": {
   "full_run": true,
-  "gdelt_ran": false
+  "gdelt_ran": true
  },
  "collectors": {
   "headlines": {
    "ok": true,
-   "count": 2261,
-   "new": 208,
+   "count": 2228,
+   "new": 202,
    "file": "headlines.json",
-   "feeds_ok": 295,
+   "feeds_ok": 296,
    "feeds_total": 297,
-   "seconds": 71.8
+   "seconds": 49.9
   },
   "channels": {
    "ok": true,
-   "count": 193,
-   "new": 56,
+   "count": 126,
+   "new": 28,
    "file": "channels.json",
-   "telegram_posts": 125,
+   "telegram_posts": 123,
    "telegram_channels_ok": 16,
-   "youtube_videos": 68,
-   "youtube_channels_ok": 19,
+   "youtube_videos": 3,
+   "youtube_channels_ok": 1,
    "truth_social_ok": true,
-   "seconds": 4.5
+   "seconds": 2.7
   },
   "social": {
    "ok": true,
-   "count": 116,
-   "new": 27,
+   "count": 110,
+   "new": 23,
    "file": "social.json",
    "bluesky_queries_ok": 54,
    "forum_sources_ok": {
@@ -40,12 +40,12 @@
     "Lobsters": 25,
     "Lemmy news@lemmy.world": 15,
     "Lemmy technology@lemmy.world": 15,
-    "Lemmy worldnews@lemmy.ml": 15,
-    "Lemmy europe@feddit.org": 9,
+    "Lemmy worldnews@lemmy.ml": 14,
+    "Lemmy europe@feddit.org": 4,
     "Lemmy science@lemmy.world": 8
    },
    "mastodon_links": 20,
-   "seconds": 68.5
+   "seconds": 70.0
   },
   "attention": {
    "ok": true,
@@ -55,8 +55,8 @@
    "wikipedia_ok": 62,
    "mastodon_ok": 35,
    "gdelt_ok": 7,
-   "gdelt_ran": false,
-   "seconds": 24.2
+   "gdelt_ran": true,
+   "seconds": 345.2
   },
   "tech": {
    "ok": true,
@@ -82,7 +82,7 @@
     "BNO": 58.81,
     "GLD": 332.44,
     "ITA": 75.85,
-    "BTC-USD": 49163.55
+    "BTC-USD": 49685.55
    },
    "seconds": 0.3
   },
@@ -93,297 +93,276 @@
    "file": "elections.json",
    "early_vote_ok": true,
    "early_voted": 67653833,
-   "seconds": 0.8
+   "seconds": 0.6
   }
  },
  "new_items": {
   "headlines": [
-   "10981a3c3d74",
-   "a4609c626854",
-   "7668c7c250c9",
-   "b0c87d1166a4",
-   "15453cd818d7",
-   "bf3011e380c8",
-   "09958573be26",
-   "8383149d9da7",
-   "344f12f20a5a",
-   "df58530bf56e",
-   "ca1e693d1d01",
-   "9269c8a292e1",
-   "bbd5ca444bae",
-   "0124715bc5cd",
-   "bda40e88c8c3",
-   "0360ec306026",
-   "caa370896daa",
-   "775504c07e20",
-   "7fdf04a124f2",
-   "a5e8fc21f4d6",
-   "f58161d5dcc3",
-   "a63c294af540",
-   "ec3213c6f6e0",
-   "8b80f2166368",
-   "56f4fd3348b2",
-   "7ed803065c24",
-   "ac9c3054c6f0",
-   "3300d39d9bdd",
-   "38d805d501bf",
-   "f986ef3c02ab",
-   "57c52748be1f",
-   "b96498ad9178",
-   "e8f02501c664",
-   "a868f6e51413",
-   "875d3bf13497",
-   "671f975d4f1e",
-   "caedd6142894",
-   "15502a7cf28b",
-   "d76eef45c02f",
-   "439c20f8b5b9",
-   "1137861457b8",
-   "cd7d4009b208",
-   "9af5f6b11101",
-   "e88a7c426bfe",
-   "4b0b5b227002",
-   "f50627210905",
-   "69b7b4d94c50",
-   "eaf6dd9a89a8",
-   "dd01e358dc2d",
-   "69a41aeca61e"
+   "c794ff3fa35b",
+   "3a4768d4549f",
+   "e3f2aa7a51fa",
+   "4d5c77cb93bd",
+   "7d4b7945b90f",
+   "12ac370e2dc4",
+   "9aa7a22040a9",
+   "9b11b2518d87",
+   "5142c98a24e1",
+   "ad904b1f1c86",
+   "099b6ea7aece",
+   "31f53be5b08b",
+   "0ad03a3020ab",
+   "dd4bcc4b26d2",
+   "58dc445a27d7",
+   "3c709b5ac386",
+   "746881407b7f",
+   "895dbfbb5b37",
+   "aeb5796f59fd",
+   "d99ae5105d69",
+   "0dce4b46281a",
+   "be4da0385779",
+   "fa1af7138c42",
+   "9296437259ec",
+   "7b60cd3b23c3",
+   "8b59ab229c33",
+   "c4c536e3ed74",
+   "e94ea5773e9b",
+   "304ffa53bdc9",
+   "111d48801d49",
+   "1a19415f8c1c",
+   "0eba47765146",
+   "83f8fc5c3a17",
+   "cd2f4a61d790",
+   "c5cd5ab3b54b",
+   "19c21a178303",
+   "53526bc3449d",
+   "b1d333e6777d",
+   "15d853c2fd91",
+   "a79beec828dd",
+   "9fab9b86ca01",
+   "1af3cc9882a9",
+   "71f3c9f1c9e0",
+   "aa154dcd75db",
+   "1a9ed53b6d02",
+   "aaa59698d487",
+   "bf54bcd33449",
+   "dc70a97bc3fa",
+   "067fb50a1b27",
+   "ae18cba4da1c"
   ],
   "telegram": [
-   "https://t.me/intelslava/100582",
-   "https://t.me/QudsNen/249438",
-   "https://truthsocial.com/@realDonaldTrump/117844033745177599",
-   "https://t.me/QudsNen/249437",
-   "https://t.me/QudsNen/249436",
-   "https://t.me/presstv/220319",
-   "https://t.me/presstv/220318",
-   "https://t.me/presstv/220317",
-   "https://t.me/presstv/220316",
-   "https://t.me/QudsNen/249434",
-   "https://t.me/QudsNen/249433",
-   "https://t.me/presstv/220314",
-   "https://t.me/presstv/220313",
-   "https://t.me/presstv/220312",
-   "https://t.me/QudsNen/249432",
-   "https://t.me/QudsNen/249431",
-   "https://t.me/QudsNen/249430",
-   "https://t.me/presstv/220309",
-   "https://t.me/tass_agency/412593",
-   "https://t.me/presstv/220308",
-   "https://t.me/QudsNen/249429",
-   "https://t.me/presstv/220307",
-   "https://t.me/presstv/220306",
-   "https://t.me/QudsNen/249428",
-   "https://t.me/presstv/220304",
-   "https://t.me/intelslava/100574",
-   "https://t.me/presstv/220302",
-   "https://t.me/QudsNen/249427",
-   "https://t.me/presstv/220301",
-   "https://t.me/MFARussia/34235",
-   "https://t.me/QudsNen/249426",
-   "https://t.me/rybar_in_english/36643",
-   "https://t.me/QudsNen/249425",
-   "https://t.me/intelslava/100573",
-   "https://t.me/QudsNen/249424",
-   "https://t.me/intelslava/100570"
+   "https://t.me/rybar_in_english/36646",
+   "https://t.me/presstv/220340",
+   "https://t.me/QudsNen/249445",
+   "https://t.me/presstv/220339",
+   "https://t.me/idfofficial/19657",
+   "https://t.me/rybar_in_english/36645",
+   "https://t.me/QudsNen/249442",
+   "https://t.me/presstv/220338",
+   "https://t.me/presstv/220336",
+   "https://t.me/tass_agency/412617",
+   "https://t.me/presstv/220334",
+   "https://t.me/presstv/220333",
+   "https://t.me/presstv/220332",
+   "https://t.me/presstv/220331",
+   "https://t.me/presstv/220330",
+   "https://t.me/presstv/220329",
+   "https://t.me/presstv/220328",
+   "https://t.me/presstv/220327",
+   "https://t.me/presstv/220326",
+   "https://t.me/presstv/220325",
+   "https://t.me/presstv/220324",
+   "https://t.me/QudsNen/249441",
+   "https://t.me/presstv/220323",
+   "https://t.me/QudsNen/249440",
+   "https://t.me/QudsNen/249439",
+   "https://t.me/presstv/220322"
   ],
   "youtube": [
-   "https://www.youtube.com/watch?v=vuaXnOBJ0P0",
-   "https://www.youtube.com/watch?v=VmDgJwQ7zQI",
-   "https://www.youtube.com/watch?v=0aSVqlLqNx8",
-   "https://www.youtube.com/watch?v=3KC_ebRju94",
-   "https://www.youtube.com/watch?v=dZDz1dD-5yk",
-   "https://www.youtube.com/watch?v=4b_DQ-aouC8",
-   "https://www.youtube.com/watch?v=r99CMzKadck",
-   "https://www.youtube.com/watch?v=Sf4o_IplUGc",
-   "https://www.youtube.com/shorts/BU6BeROprkM",
-   "https://www.youtube.com/watch?v=Atxz_FUyS9o",
-   "https://www.youtube.com/shorts/jdoOVyY_XM4",
-   "https://www.youtube.com/shorts/sjawQZGvujo",
-   "https://www.youtube.com/shorts/P3wrrvkY3HE",
-   "https://www.youtube.com/watch?v=9sbe_KPGxlE",
-   "https://www.youtube.com/shorts/B4gIh7AdrQU",
-   "https://www.youtube.com/shorts/3PfbGbMxJko",
-   "https://www.youtube.com/shorts/wYge_NndUyE",
-   "https://www.youtube.com/watch?v=CVZSy9O62HI",
-   "https://www.youtube.com/shorts/R2A6c3VzrXw",
-   "https://www.youtube.com/watch?v=N6jdIM8CQCw"
+   "https://www.youtube.com/shorts/OBFKuu5HyiE",
+   "https://www.youtube.com/watch?v=z-_HDsLf0a8"
   ],
   "forums": [
-   "https://news.ycombinator.com/item?id=51041924",
-   "https://news.ycombinator.com/item?id=51043296",
-   "https://news.ycombinator.com/item?id=51043148",
-   "https://news.ycombinator.com/item?id=51042528",
-   "https://news.ycombinator.com/item?id=51023662",
-   "https://news.ycombinator.com/item?id=51021064",
-   "https://news.ycombinator.com/item?id=51043687",
-   "https://news.ycombinator.com/item?id=51024401",
-   "https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing",
-   "https://lobste.rs/s/dwk7u1/roc_is_sans_io",
-   "https://lobste.rs/s/vzghrd/airdrop_me_if_you_can",
-   "https://lobste.rs/s/de2kev/thea1200_from_power_user_s_perspective",
-   "https://lobste.rs/s/aawbfo/what_if_i_told_you_matrix_can_be_100",
-   "https://lobste.rs/s/qigwbm/new_floating_point_parsing_formatting",
-   "https://lobste.rs/s/5ndm0d/ai_agents_look_lot_like_malware",
-   "https://infosec.pub/post/56650014",
-   "https://infosec.pub/post/56650573",
-   "https://infosec.pub/post/56646418",
-   "https://lemmy.zip/post/77528379",
-   "https://lemmy.ml/post/57011585",
-   "https://lemmy.ml/post/57014593",
-   "https://kbin.earth/m/worldnews@lemmy.ml/t/3504956",
-   "https://lemmy.ml/post/57015634",
-   "https://lemmy.org/post/6679246",
-   "https://lemmy.world/post/56154826",
-   "https://feddit.online/c/science@lemmy.world/p/2224419/an-erosion-of-science-editor-resigned-after-journal-published-paper-authored-by-river",
-   "https://feddit.online/c/science@lemmy.world/p/2224417/mind-boggling-author-appears-to-have-peer-reviewed-his-own-paper"
+   "https://news.ycombinator.com/item?id=51046440",
+   "https://news.ycombinator.com/item?id=51045612",
+   "https://news.ycombinator.com/item?id=51045551",
+   "https://news.ycombinator.com/item?id=51044928",
+   "https://news.ycombinator.com/item?id=51045685",
+   "https://news.ycombinator.com/item?id=51045657",
+   "https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde",
+   "https://lobste.rs/s/rov17e/scheme_index_r7rs_large_srfis",
+   "https://lobste.rs/s/zkkjzg/irc_docs_links",
+   "https://lobste.rs/s/qfsoht/writing_asan_runtime_zig_0",
+   "https://infosec.pub/post/56655590",
+   "https://lemmy.world/post/56165054",
+   "https://infosec.pub/post/56652917",
+   "https://lemmy.dbzer0.com/post/80446426",
+   "https://lemmy.world/post/56146464",
+   "https://lemmy.world/post/56153099",
+   "https://lemmy.world/post/56136311",
+   "https://lemmy.world/post/56135915",
+   "https://lemmy.dbzer0.com/post/80448618",
+   "https://lemmy.world/post/56169220",
+   "https://lemmy.org/post/6680868",
+   "https://lemmy.ml/post/57018551",
+   "https://sopuli.xyz/post/56495018"
   ]
  },
  "material": {
   "new_official_telegram": [
    {
-    "channel": "Intel Slava",
+    "channel": "Rybar (English)",
     "kind": "Commentary channel, pro-Russian",
-    "published": "2026-12-25T00:24:17+00:00",
-    "text": "✝️ 🙏 And it came to pass in those days, that there went out a decree from Caesar Augustus, that all the world should be taxed. (And this taxing was first made w",
-    "url": "https://t.me/intelslava/100582"
-   },
-   {
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-25T00:15:11+00:00",
-    "text": "American political commentator Cenk Uygur criticized U.S. efforts to shield Israel from UN resolutions condemning its alleged war crimes, questioning why Washin",
-    "url": "https://t.me/QudsNen/249438"
-   },
-   {
-    "channel": "Donald J. Trump on Truth Social",
-    "kind": "Official account, sitting U.S. president",
-    "published": "2026-12-25T00:07:33+00:00",
-    "text": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional N",
-    "url": "https://truthsocial.com/@realDonaldTrump/117844033745177599"
-   },
-   {
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-24T23:54:29+00:00",
-    "text": "Israeli occupation forces storm the Khillet al-Amoud neighborhood in the city of Nablus, northern occupied West Bank.",
-    "url": "https://t.me/QudsNen/249437"
-   },
-   {
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-24T23:45:11+00:00",
-    "text": "British MP Adnan Hussain described the situation in Gaza as a horrific, man-made disaster, stressing that none of the tragedies were inevitable and that they co",
-    "url": "https://t.me/QudsNen/249436"
+    "published": "2026-12-25T06:24:55+00:00",
+    "text": "⚡️ Two Majors #Summary as of the morning of December 25, 2026 ▪️ The Supreme Commander stated yesterday that the Christmas truce is generally being observed by ",
+    "url": "https://t.me/rybar_in_english/36646"
    },
    {
     "channel": "Press TV",
     "kind": "State-affiliated media",
-    "published": "2026-12-24T23:40:07+00:00",
-    "text": "Yemenis left with permanent disabilities struggle to rebuild their lives after Saudi attacks Haitham al-Ansi reports from Sana'a @PressTV",
-    "url": "https://t.me/presstv/220319"
-   },
-   {
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-24T23:20:12+00:00",
-    "text": "🔴 Suspected US strike targets 2 Kata'ib Hezbollah vehicles in Al-Jurf, casualties reported. 🔺 5 People were reportedly killed in the airstrike. Video: Sabereen ",
-    "url": "https://t.me/presstv/220318"
-   },
-   {
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-24T23:10:10+00:00",
-    "text": "Yemeni Armed Forces capture strategic positions in southwestern Ta’izz The latest advance covers Al-Maqab, Ameeqah and Mahzaf, extending to Mount Mahroum and th",
-    "url": "https://t.me/presstv/220317"
-   },
-   {
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-24T23:00:41+00:00",
-    "text": "Iran FM: ‘No sanction, no pressure can make us surrender’ Araghchi called the US economic pressure a failed policy that Washington had tested over the past 47 y",
-    "url": "https://t.me/presstv/220316"
+    "published": "2026-12-25T06:21:12+00:00",
+    "text": "British illegal sanctions push another Iranian bank toward insolvency Sara Vivacqua reports from London. @PressTV",
+    "url": "https://t.me/presstv/220340"
    },
    {
     "channel": "Quds News Network",
     "kind": "Independent news",
-    "published": "2026-12-24T22:50:19+00:00",
-    "text": "Independent political and military affairs analyst Matthew Hoh suggests that the Eisenkot-led government would likely seek to improve its international image by",
-    "url": "https://t.me/QudsNen/249434"
-   },
-   {
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-24T22:43:01+00:00",
-    "text": "Extremist Israeli settlers storm the Nab’a Ghazal al-Farsiya Palestinian community in the northern Jordan Valley, in the occupied West Bank.",
-    "url": "https://t.me/QudsNen/249433"
+    "published": "2026-12-25T06:20:30+00:00",
+    "text": "Activists in Tampere, Finland, lit candles in solidarity with Palestine on Christmas Day, calling on the world not to forget Palestinians, including Gaza's Chri",
+    "url": "https://t.me/QudsNen/249445"
    },
    {
     "channel": "Press TV",
     "kind": "State-affiliated media",
-    "published": "2026-12-24T22:40:36+00:00",
-    "text": "Muslims join Christians in celebrating Christmas across Iran The growing participation of non-Christian Iranians in Christmas celebrations in recent years has r",
-    "url": "https://t.me/presstv/220314"
+    "published": "2026-12-25T06:11:17+00:00",
+    "text": "🔴 Iran's FM Araghchi holds a press briefing in Tashkent, Uzbekistan: 🔺 Iran-Uzbekistan ties can serve as a model for lasting regional cooperation 🔺 Joint cooper",
+    "url": "https://t.me/presstv/220339"
    },
    {
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-24T22:30:49+00:00",
-    "text": "🇮🇷 Highlights from the IRGC’s Christmas and New Year message to the American people: 🔹 “While you celebrate Christmas, Palestinian children are dying from hunge",
-    "url": "https://t.me/presstv/220313"
+    "channel": "Israel Defense Forces",
+    "kind": "Official government",
+    "published": "2026-12-25T06:11:10+00:00",
+    "text": "Attached is an IDF announcement regarding the summary of the investigation into the circumstances surrounding the death of Staff Sergeant Tamir Nimrodi: https:/",
+    "url": "https://t.me/idfofficial/19657"
    },
    {
-    "channel": "Press TV",
-    "kind": "State-affiliated media",
-    "published": "2026-12-24T22:19:02+00:00",
-    "text": "Israeli rabbi calls for ‘horrific massacre’ of French people to fuel anti-Muslim hatred: Report This comes as undercover recordings expose an Israeli far-right ",
-    "url": "https://t.me/presstv/220312"
-   },
-   {
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-24T22:16:54+00:00",
-    "text": "Extremist Israeli settlers storm the front of a Palestinian family's home in Masafer Yatta, south of Hebron in the occupied West Bank.",
-    "url": "https://t.me/QudsNen/249432"
+    "channel": "Rybar (English)",
+    "kind": "Commentary channel, pro-Russian",
+    "published": "2026-12-25T06:04:06+00:00",
+    "text": "• Fwd from @ 📝 Drones with a catch 📝 In Warsaw, they decided that the best defense of the eastern border is to quickly hand over money to the military-industria",
+    "url": "https://t.me/rybar_in_english/36645"
    },
    {
     "channel": "Quds News Network",
     "kind": "Independent news",
-    "published": "2026-12-24T22:08:52+00:00",
-    "text": "Breaking | Israeli occupation forces detain several Palestinians near the Al-Arroub refugee camp, north of Hebron in the occupied West Bank.",
-    "url": "https://t.me/QudsNen/249431"
-   },
-   {
-    "channel": "Quds News Network",
-    "kind": "Independent news",
-    "published": "2026-12-24T22:03:44+00:00",
-    "text": "Extremist Israeli settlers attack Palestinian vehicles as they pass through the Ein Siniya checkpoint, north of Ramallah in the occupied West Bank.",
-    "url": "https://t.me/QudsNen/249430"
+    "published": "2026-12-25T06:03:50+00:00",
+    "text": "Israeli bulldozers uproot hundreds of fruit-bearing trees, including olive and avocado trees, in the agricultural plains of Deir al-Ghusun, north of Tulkarm in ",
+    "url": "https://t.me/QudsNen/249442"
    },
    {
     "channel": "Press TV",
     "kind": "State-affiliated media",
-    "published": "2026-12-24T22:00:48+00:00",
-    "text": "Pezeshkian, Macron discuss Iran-France ties, regional developments in phone call The conversation follows France’s recent rejection of a return to war in the re",
-    "url": "https://t.me/presstv/220309"
+    "published": "2026-12-25T05:49:13+00:00",
+    "text": "“The dishonesty here by our government ... is astounding to me.” Former US Defense Secretary Chuck Hagel slams the government for concealing the damage caused b",
+    "url": "https://t.me/presstv/220338"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-25T05:14:54+00:00",
+    "text": "A black mourning flag was raised at the holy shrine of Imam Reza (AS) in Mashhad, northeastern Iran, to mark the anniversary of Lady Zaynab’s (SA) passing. @Pre",
+    "url": "https://t.me/presstv/220336"
    },
    {
     "channel": "TASS",
     "kind": "State-affiliated media",
-    "published": "2026-12-24T21:56:01+00:00",
-    "text": "SpaceX заявила о масштабном несанкционированном использовании Starlink украинскими БПЛА. Об этом говорится в заявлении, опубликованном на сайте компании. Для пр",
-    "url": "https://t.me/tass_agency/412593"
+    "published": "2026-12-25T05:00:25+00:00",
+    "text": "Главные новости к этому часу: ▪️ В ДНР сообщили о двух атаках ВСУ во время рождественского перемирия. ▪️ США продадут странам НАТО ракеты для Patriot с целью пе",
+    "url": "https://t.me/tass_agency/412617"
    },
    {
     "channel": "Press TV",
     "kind": "State-affiliated media",
-    "published": "2026-12-24T21:50:21+00:00",
-    "text": "Iran, Uzbekistan explore new trade corridors as Araghchi visits Tashkent The discussions place particular emphasis on transport connectivity, trade and investme",
-    "url": "https://t.me/presstv/220308"
+    "published": "2026-12-25T04:49:09+00:00",
+    "text": "IRGC brings down 61st US MQ-9 drone after 90-minute electronic warfare op The IRGC says it intercepted communications revealing the US military deliberately des",
+    "url": "https://t.me/presstv/220334"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-25T04:44:43+00:00",
+    "text": "🔺 \"He would be crazy to launch a war,\" says Helena Cobban, noting that Trump disregarded advice before attacking Iran, which has since demonstrated the resilien",
+    "url": "https://t.me/presstv/220333"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-25T04:40:14+00:00",
+    "text": "Gaza families urge UN action against Israeli travel restrictions Dozens of Palestinian families stranded in the Gaza Strip have staged a sit-in at Nasser Medica",
+    "url": "https://t.me/presstv/220332"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-25T04:19:58+00:00",
+    "text": "December 25 marks the third martyrdom anniversary of the Iranian military advisor in Syria, Seyyed Razi Mousavi, who was assassinated by the Israeli regime in D",
+    "url": "https://t.me/presstv/220331"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-25T03:57:44+00:00",
+    "text": "Hague-based tribunal orders US to pay Iran $228 million-plus in compensation The Hague-based Iran-US Claims Tribunal has ordered the United States to pay Iran m",
+    "url": "https://t.me/presstv/220330"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-25T03:40:07+00:00",
+    "text": "Bayt Lahm celebrates Christmas amid Israeli occupation restrictions Bayt Lahm revives Christmas celebrations amid the ongoing devastation of Israeli incursions ",
+    "url": "https://t.me/presstv/220329"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-25T03:20:02+00:00",
+    "text": "🔴 Iranian Navy: 🔺 Another violating oil tanker, sailing through the Strait of Hormuz in disregard of warnings and regulations, caught fire after striking a nava",
+    "url": "https://t.me/presstv/220328"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-25T03:02:21+00:00",
+    "text": "Iraqi leader stresses deep-rooted Iran ties, warns US seeks to plunge Iraq into civil war The head Iraq’s Badr Organization says the longstanding bonds between ",
+    "url": "https://t.me/presstv/220327"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-25T02:40:04+00:00",
+    "text": "Christmas celebrations lift spirits in Bayt Lahm amid struggle to recover from Israeli aggression While scaled-back celebrations resumed last year, the city is ",
+    "url": "https://t.me/presstv/220326"
+   },
+   {
+    "channel": "Press TV",
+    "kind": "State-affiliated media",
+    "published": "2026-12-25T02:10:05+00:00",
+    "text": "Iranian filmmaker Majid Majidi wins Best Director award at Kolkata Film Festival for 'Midday Meal' \"Midday Meal\" tells the story of Solan, a rural schoolteacher",
+    "url": "https://t.me/presstv/220325"
    }
   ],
   "collector_failures": [],
   "notes": [],
-  "headline_spikes": []
+  "headline_spikes": [
+   {
+    "tracker": "israel-iran-gaza",
+    "h24": 172,
+    "prev_h24": 156
+   },
+   {
+    "tracker": "ai",
+    "h24": 138,
+    "prev_h24": 124
+   }
+  ]
  }
 }
