@@ -1,7 +1,7 @@
 {
  "collector": "attention",
- "fetched_at": "2026-12-26T10:24:58+00:00",
- "generated_at": "2026-12-26T10:24:58+00:00",
+ "fetched_at": "2026-12-26T16:31:47+00:00",
+ "generated_at": "2026-12-26T16:31:47+00:00",
  "wikipedia": {
   "ok": 62,
   "total": 62,
@@ -4291,7 +4291,7 @@
     "LLM",
     "OpenAI"
    ],
-   "stories24": 194
+   "stories24": 187
   },
   "web3": {
    "queries": [
@@ -4475,18 +4475,6 @@
     "query": "Trump Putin",
     "series": [
      [
-      "20261216",
-      0.9216
-     ],
-     [
-      "20261217",
-      0.3933
-     ],
-     [
-      "20261219",
-      0.1587
-     ],
-     [
       "20261220",
       0.5417
      ],
@@ -4497,6 +4485,22 @@
      [
       "20261222",
       0.1917
+     ],
+     [
+      "20261223",
+      0.2326
+     ],
+     [
+      "20261224",
+      0.1832
+     ],
+     [
+      "20261225",
+      0.3847
+     ],
+     [
+      "20261226",
+      0.3652
      ]
     ]
    },
@@ -4523,7 +4527,7 @@
    }
   },
   "note": "Percent of all online news articles monitored by GDELT worldwide that match the query, daily average.",
-  "fetched_at": "2026-12-26T03:21:28+00:00"
+  "fetched_at": "2026-12-26T16:31:47+00:00"
  },
- "gdelt_ran": false
+ "gdelt_ran": true
 }
