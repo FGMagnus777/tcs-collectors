@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-26",
-     278.97
+     278.94
     ]
    ],
    "source": "DefiLlama",
@@ -968,24 +968,24 @@
     ],
     [
      "2026-12-26",
-     61.35
+     60.85
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1826.4,
-   "change_24h": -2.66,
-   "btc_dominance": 54.5,
-   "eth_dominance": 10.5,
-   "as_of": "2026-12-26T03:22:49+00:00",
+   "market_cap_usd_b": 1780.1,
+   "change_24h": -6.39,
+   "btc_dominance": 55.2,
+   "eth_dominance": 10.7,
+   "as_of": "2026-12-26T10:23:47+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
   "hacks": {
-   "total_usd_m": 6712.2,
-   "count": 151,
+   "total_usd_m": 6712.3,
+   "count": 152,
    "rows": [
     {
      "date": "2026-10-29",
@@ -1068,84 +1068,84 @@
     {
      "id": "meta-models/Muse-Glimmer-1.5-30B",
      "task": "image-text-to-text",
-     "likes": 1936,
+     "likes": 1959,
      "downloads": 64525,
      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
     },
     {
      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
      "task": "image-text-to-text",
-     "likes": 2782,
+     "likes": 2794,
      "downloads": 47052,
      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
      "id": "zai-org/GLM-5.4",
      "task": "text-generation",
-     "likes": 861,
+     "likes": 883,
      "downloads": 9103,
      "url": "https://huggingface.co/zai-org/GLM-5.4"
     },
     {
-     "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-     "task": "text-generation",
-     "likes": 1094,
-     "downloads": 18818,
-     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
-    },
-    {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 5111,
+     "likes": 5129,
      "downloads": 210061,
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 11733,
+     "likes": 11759,
      "downloads": 536454,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
+     "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+     "task": "text-generation",
+     "likes": 1103,
+     "downloads": 18818,
+     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    },
+    {
      "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
      "task": "image-text-to-text",
-     "likes": 964,
+     "likes": 974,
      "downloads": 3129709,
      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
     },
     {
      "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
      "task": "image-text-to-text",
-     "likes": 1107,
+     "likes": 1124,
      "downloads": 3696798,
      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
     },
     {
      "id": "FermionResearch/Neutrino-2",
      "task": "text-generation",
-     "likes": 439,
+     "likes": 462,
      "downloads": 5666,
      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
     },
     {
-     "id": "apple/FLiTo",
-     "task": "image-to-3d",
-     "likes": 1028,
-     "downloads": 91089,
-     "url": "https://huggingface.co/apple/FLiTo"
-    },
-    {
      "id": "Lightricks/LTX-2.5",
      "task": "image-to-video",
-     "likes": 17288,
+     "likes": 17320,
      "downloads": 3746539,
      "url": "https://huggingface.co/Lightricks/LTX-2.5"
     },
     {
+     "id": "apple/FLiTo",
+     "task": "image-to-3d",
+     "likes": 1035,
+     "downloads": 91089,
+     "url": "https://huggingface.co/apple/FLiTo"
+    },
+    {
      "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
      "task": "image-text-to-text",
-     "likes": 476,
+     "likes": 479,
      "downloads": 737113,
      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"
     }
@@ -1154,7 +1154,7 @@
    "url": "https://huggingface.co/models?sort=trending"
   },
   "arxiv": {
-   "today": 295,
+   "today": 0,
    "history": [
     [
      "2026-12-01",
@@ -1260,6 +1260,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-26T03:21:28+00:00",
- "generated_at": "2026-12-26T03:21:28+00:00"
+ "fetched_at": "2026-12-26T10:24:58+00:00",
+ "generated_at": "2026-12-26T10:24:58+00:00"
 }
