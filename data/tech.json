@@ -968,24 +968,24 @@
     ],
     [
      "2026-12-27",
-     61.35
+     61.53
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1808.5,
-   "change_24h": -2.01,
+   "market_cap_usd_b": 1803.5,
+   "change_24h": -2.32,
    "btc_dominance": 55.5,
    "eth_dominance": 10.8,
-   "as_of": "2026-12-27T16:58:32+00:00",
+   "as_of": "2026-12-27T21:19:09+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
   "hacks": {
    "total_usd_m": 6798.4,
-   "count": 155,
+   "count": 156,
    "rows": [
     {
      "date": "2026-10-29",
@@ -1068,86 +1068,86 @@
     {
      "id": "zai-org/GLM-5.4",
      "task": "text-generation",
-     "likes": 1013,
+     "likes": 1040,
      "downloads": 14124,
      "url": "https://huggingface.co/zai-org/GLM-5.4"
     },
     {
      "id": "meta-models/Muse-Glimmer-1.5-30B",
      "task": "image-text-to-text",
-     "likes": 2122,
+     "likes": 2145,
      "downloads": 83905,
      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
     },
     {
      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
      "task": "image-text-to-text",
-     "likes": 2909,
+     "likes": 2938,
      "downloads": 52407,
      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 11921,
+     "likes": 11946,
      "downloads": 567520,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 5278,
+     "likes": 5298,
      "downloads": 235891,
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
      "task": "text-generation",
-     "likes": 1192,
+     "likes": 1205,
      "downloads": 22136,
      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
     },
     {
      "id": "FermionResearch/Neutrino-2",
      "task": "text-generation",
-     "likes": 592,
+     "likes": 610,
      "downloads": 12050,
      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
     },
     {
+     "id": "TelegramMessenger/TinyASR",
+     "task": "automatic-speech-recognition",
+     "likes": 546,
+     "downloads": 0,
+     "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
      "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
      "task": "image-text-to-text",
-     "likes": 550,
+     "likes": 566,
      "downloads": 1166392,
      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"
     },
     {
      "id": "inclusionAI/Ling-3.3-flash",
      "task": "image-text-to-text",
-     "likes": 411,
+     "likes": 431,
      "downloads": 2934,
      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
     },
     {
-     "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-     "task": "image-text-to-text",
-     "likes": 1047,
-     "downloads": 3765139,
-     "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
-    },
-    {
      "id": "tencent/Hy4.1-flash",
      "task": "image-text-to-text",
-     "likes": 433,
+     "likes": 445,
      "downloads": 6320,
      "url": "https://huggingface.co/tencent/Hy4.1-flash"
     },
     {
-     "id": "Lightricks/LTX-2.5",
-     "task": "image-to-video",
-     "likes": 17546,
-     "downloads": 3776294,
-     "url": "https://huggingface.co/Lightricks/LTX-2.5"
+     "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+     "task": "image-text-to-text",
+     "likes": 1061,
+     "downloads": 3765139,
+     "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
     }
    ],
    "source": "Hugging Face",
@@ -1260,6 +1260,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-27T16:56:33+00:00",
- "generated_at": "2026-12-27T16:56:33+00:00"
+ "fetched_at": "2026-12-27T21:12:53+00:00",
+ "generated_at": "2026-12-27T21:12:53+00:00"
 }
