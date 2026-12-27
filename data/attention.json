@@ -1,7 +1,7 @@
 {
  "collector": "attention",
- "fetched_at": "2026-12-27T10:08:26+00:00",
- "generated_at": "2026-12-27T10:08:26+00:00",
+ "fetched_at": "2026-12-27T16:56:33+00:00",
+ "generated_at": "2026-12-27T16:56:33+00:00",
  "wikipedia": {
   "ok": 62,
   "total": 62,
@@ -4291,7 +4291,7 @@
     "LLM",
     "OpenAI"
    ],
-   "stories24": 203
+   "stories24": 200
   },
   "web3": {
    "queries": [
@@ -4312,7 +4312,7 @@
     "censorship",
     "surveillance"
    ],
-   "stories24": 2
+   "stories24": 1
   }
  },
  "gdelt": {
@@ -4545,5 +4545,5 @@
   "note": "Percent of all online news articles monitored by GDELT worldwide that match the query, daily average.",
   "fetched_at": "2026-12-27T10:08:26+00:00"
  },
- "gdelt_ran": true
+ "gdelt_ran": false
 }
