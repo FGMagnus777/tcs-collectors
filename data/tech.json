@@ -453,7 +453,7 @@
     ],
     [
      "2026-12-22",
-     278.89
+     278.88
     ],
     [
      "2026-12-23",
@@ -481,7 +481,7 @@
     ],
     [
      "2026-12-29",
-     278.72
+     278.73
     ]
    ],
    "source": "DefiLlama",
@@ -956,7 +956,7 @@
     ],
     [
      "2026-12-26",
-     61.29
+     61.3
     ],
     [
      "2026-12-27",
@@ -968,24 +968,24 @@
     ],
     [
      "2026-12-29",
-     60.23
+     59.93
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1771.6,
-   "change_24h": -1.83,
-   "btc_dominance": 55.2,
-   "eth_dominance": 10.8,
-   "as_of": "2026-12-29T09:25:35+00:00",
+   "market_cap_usd_b": 1788.5,
+   "change_24h": -3.2,
+   "btc_dominance": 54.2,
+   "eth_dominance": 10.5,
+   "as_of": "2026-12-29T17:36:53+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
   "hacks": {
-   "total_usd_m": 6800.1,
-   "count": 170,
+   "total_usd_m": 6806.8,
+   "count": 174,
    "rows": [
     {
      "date": "2026-10-29",
@@ -1068,93 +1068,93 @@
     {
      "id": "TelegramMessenger/TinyASR",
      "task": "automatic-speech-recognition",
-     "likes": 1315,
+     "likes": 1637,
      "downloads": 0,
      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
     },
     {
      "id": "zai-org/GLM-5.4",
      "task": "text-generation",
-     "likes": 1257,
-     "downloads": 16497,
+     "likes": 1284,
+     "downloads": 19682,
      "url": "https://huggingface.co/zai-org/GLM-5.4"
     },
     {
      "id": "meta-models/Muse-Glimmer-1.5-30B",
      "task": "image-text-to-text",
-     "likes": 2328,
-     "downloads": 90848,
+     "likes": 2354,
+     "downloads": 99263,
      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
     },
     {
      "id": "FermionResearch/Neutrino-2",
      "task": "text-generation",
-     "likes": 756,
-     "downloads": 14797,
+     "likes": 833,
+     "downloads": 17366,
      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 12204,
-     "downloads": 582664,
+     "likes": 12248,
+     "downloads": 600651,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
      "task": "image-text-to-text",
-     "likes": 3113,
-     "downloads": 55069,
+     "likes": 3133,
+     "downloads": 57587,
      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 5491,
-     "downloads": 246100,
+     "likes": 5524,
+     "downloads": 256332,
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
      "id": "neuphonic/neutts-mini-1",
      "task": "text-to-speech",
-     "likes": 654,
-     "downloads": 11747,
+     "likes": 696,
+     "downloads": 14764,
      "url": "https://huggingface.co/neuphonic/neutts-mini-1"
     },
     {
      "id": "inclusionAI/Ling-3.3-flash",
      "task": "image-text-to-text",
-     "likes": 552,
-     "downloads": 4141,
+     "likes": 561,
+     "downloads": 5308,
      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
     },
     {
      "id": "tencent/Hy4.1-flash",
      "task": "image-text-to-text",
-     "likes": 549,
-     "downloads": 7959,
+     "likes": 557,
+     "downloads": 9351,
      "url": "https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    {
+     "id": "sand-ai/MAGI-2",
+     "task": "text-to-video",
+     "likes": 442,
+     "downloads": 80,
+     "url": "https://huggingface.co/sand-ai/MAGI-2"
     },
     {
      "id": "Lightricks/LTX-2.5",
      "task": "image-to-video",
-     "likes": 17852,
-     "downloads": 3805272,
+     "likes": 17920,
+     "downloads": 3873117,
      "url": "https://huggingface.co/Lightricks/LTX-2.5"
-    },
-    {
-     "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-     "task": "text-generation",
-     "likes": 565,
-     "downloads": 148800,
-     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
     }
    ],
    "source": "Hugging Face",
    "url": "https://huggingface.co/models?sort=trending"
   },
   "arxiv": {
-   "today": 0,
+   "today": 600,
    "history": [
     [
      "2026-12-01",
@@ -1243,6 +1243,10 @@
     [
      "2026-12-26",
      295
+    ],
+    [
+     "2026-12-29",
+     600
     ]
    ],
    "categories": "cs.AI, cs.LG, cs.CL",
@@ -1260,6 +1264,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-29T09:26:44+00:00",
- "generated_at": "2026-12-29T09:26:44+00:00"
+ "fetched_at": "2026-12-29T17:27:33+00:00",
+ "generated_at": "2026-12-29T17:27:33+00:00"
 }

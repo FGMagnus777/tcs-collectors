@@ -1,7 +1,7 @@
 {
  "collector": "attention",
- "fetched_at": "2026-12-29T09:26:44+00:00",
- "generated_at": "2026-12-29T09:26:44+00:00",
+ "fetched_at": "2026-12-29T17:27:33+00:00",
+ "generated_at": "2026-12-29T17:27:33+00:00",
  "wikipedia": {
   "ok": 62,
   "total": 62,
@@ -709,14 +709,10 @@
       [
        "20261227",
        3609
-      ],
-      [
-       "20261228",
-       2104
       ]
      ],
-     "views_7d": 19407,
-     "change_7d": -10.4
+     "views_7d": 19987,
+     "change_7d": 5.4
     },
     {
      "title": "Cryptocurrency",
@@ -3611,14 +3607,10 @@
       [
        "20261227",
        3609
-      ],
-      [
-       "20261228",
-       2104
       ]
      ],
-     "views_7d": 19407,
-     "change_7d": -10.4
+     "views_7d": 19987,
+     "change_7d": 5.4
     },
     {
      "title": "Ethereum",
@@ -4291,7 +4283,7 @@
     "LLM",
     "OpenAI"
    ],
-   "stories24": 281
+   "stories24": 293
   },
   "web3": {
    "queries": [
@@ -4299,7 +4291,7 @@
     "crypto",
     "stablecoin"
    ],
-   "stories24": 9
+   "stories24": 10
   },
   "markets": {
    "queries": [
@@ -4312,7 +4304,7 @@
     "censorship",
     "surveillance"
    ],
-   "stories24": 2
+   "stories24": 0
   }
  },
  "gdelt": {
@@ -4322,16 +4314,8 @@
     "query": "BRICS",
     "series": [
      [
-      "20261220",
-      0.0781
-     ],
-     [
-      "20261221",
-      0.0255
-     ],
-     [
       "20261222",
-      0.0513
+      0.0823
      ],
      [
       "20261223",
@@ -4351,7 +4335,15 @@
      ],
      [
       "20261227",
-      0.107
+      0.0611
+     ],
+     [
+      "20261228",
+      0.0244
+     ],
+     [
+      "20261229",
+      0.0375
      ]
     ]
    },
@@ -4551,7 +4543,7 @@
    }
   },
   "note": "Percent of all online news articles monitored by GDELT worldwide that match the query, daily average.",
-  "fetched_at": "2026-12-29T01:26:44+00:00"
+  "fetched_at": "2026-12-29T17:27:33+00:00"
  },
  "gdelt_ran": true
 }
