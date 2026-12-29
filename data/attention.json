@@ -1,7 +1,7 @@
 {
  "collector": "attention",
- "fetched_at": "2026-12-29T17:27:33+00:00",
- "generated_at": "2026-12-29T17:27:33+00:00",
+ "fetched_at": "2026-12-29T22:46:45+00:00",
+ "generated_at": "2026-12-29T22:46:45+00:00",
  "wikipedia": {
   "ok": 62,
   "total": 62,
@@ -709,10 +709,14 @@
       [
        "20261227",
        3609
+      ],
+      [
+       "20261228",
+       2104
       ]
      ],
-     "views_7d": 19987,
-     "change_7d": 5.4
+     "views_7d": 19407,
+     "change_7d": -10.4
     },
     {
      "title": "Cryptocurrency",
@@ -3607,10 +3611,14 @@
       [
        "20261227",
        3609
+      ],
+      [
+       "20261228",
+       2104
       ]
      ],
-     "views_7d": 19987,
-     "change_7d": 5.4
+     "views_7d": 19407,
+     "change_7d": -10.4
     },
     {
      "title": "Ethereum",
@@ -4283,7 +4291,7 @@
     "LLM",
     "OpenAI"
    ],
-   "stories24": 293
+   "stories24": 296
   },
   "web3": {
    "queries": [
@@ -4291,20 +4299,20 @@
     "crypto",
     "stablecoin"
    ],
-   "stories24": 10
+   "stories24": 12
   },
   "markets": {
    "queries": [
     "stock market"
    ],
-   "stories24": 0
+   "stories24": 1
   },
   "democracy": {
    "queries": [
     "censorship",
     "surveillance"
    ],
-   "stories24": 0
+   "stories24": 2
   }
  },
  "gdelt": {
@@ -4545,5 +4553,5 @@
   "note": "Percent of all online news articles monitored by GDELT worldwide that match the query, daily average.",
   "fetched_at": "2026-12-29T17:27:33+00:00"
  },
- "gdelt_ran": true
+ "gdelt_ran": false
 }
