@@ -4,10 +4,6 @@
    "unit": "USD billions",
    "points": [
     [
-     "2026-09-01",
-     298.05
-    ],
-    [
      "2026-09-02",
      298.12
     ],
@@ -482,6 +478,10 @@
     [
      "2026-12-29",
      278.75
+    ],
+    [
+     "2026-12-30",
+     278.66
     ]
    ],
    "source": "DefiLlama",
@@ -490,10 +490,6 @@
   "tvl": {
    "unit": "USD billions",
    "points": [
-    [
-     "2026-09-01",
-     83.09
-    ],
     [
      "2026-09-02",
      81.25
@@ -968,24 +964,28 @@
     ],
     [
      "2026-12-29",
-     59.67
+     60.58
+    ],
+    [
+     "2026-12-30",
+     59.91
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1784.8,
-   "change_24h": -3.55,
-   "btc_dominance": 54.3,
-   "eth_dominance": 10.5,
-   "as_of": "2026-12-29T22:47:39+00:00",
+   "market_cap_usd_b": 1786.3,
+   "change_24h": -3.8,
+   "btc_dominance": 54.2,
+   "eth_dominance": 10.6,
+   "as_of": "2026-12-30T03:08:21+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
   "hacks": {
-   "total_usd_m": 6806.8,
-   "count": 174,
+   "total_usd_m": 6802.7,
+   "count": 173,
    "rows": [
     {
      "date": "2026-10-29",
@@ -1068,84 +1068,84 @@
     {
      "id": "TelegramMessenger/TinyASR",
      "task": "automatic-speech-recognition",
-     "likes": 1868,
+     "likes": 2035,
      "downloads": 0,
      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
     },
     {
      "id": "zai-org/GLM-5.4",
      "task": "text-generation",
-     "likes": 1310,
+     "likes": 1347,
      "downloads": 19682,
      "url": "https://huggingface.co/zai-org/GLM-5.4"
     },
     {
      "id": "FermionResearch/Neutrino-2",
      "task": "text-generation",
-     "likes": 1002,
+     "likes": 1024,
      "downloads": 17366,
      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
     },
     {
      "id": "meta-models/Muse-Glimmer-1.5-30B",
      "task": "image-text-to-text",
-     "likes": 2385,
+     "likes": 2420,
      "downloads": 99263,
      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 12285,
+     "likes": 12323,
      "downloads": 600651,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
      "task": "image-text-to-text",
-     "likes": 3159,
+     "likes": 3182,
      "downloads": 57587,
      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
      "id": "neuphonic/neutts-mini-1",
      "task": "text-to-speech",
-     "likes": 740,
+     "likes": 789,
      "downloads": 14764,
      "url": "https://huggingface.co/neuphonic/neutts-mini-1"
     },
     {
-     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-     "task": "image-text-to-text",
-     "likes": 5548,
-     "downloads": 256332,
-     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-    },
-    {
-     "id": "tencent/Hy4.1-flash",
-     "task": "image-text-to-text",
-     "likes": 668,
-     "downloads": 9351,
-     "url": "https://huggingface.co/tencent/Hy4.1-flash"
-    },
-    {
-     "id": "inclusionAI/Ling-3.3-flash",
-     "task": "image-text-to-text",
-     "likes": 581,
-     "downloads": 5308,
-     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
-    },
-    {
      "id": "sand-ai/MAGI-2",
      "task": "text-to-video",
-     "likes": 482,
+     "likes": 526,
      "downloads": 80,
      "url": "https://huggingface.co/sand-ai/MAGI-2"
     },
     {
+     "id": "tencent/Hy4.1-flash",
+     "task": "image-text-to-text",
+     "likes": 690,
+     "downloads": 9351,
+     "url": "https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    {
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "task": "image-text-to-text",
+     "likes": 5568,
+     "downloads": 256332,
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+     "id": "inclusionAI/Ling-3.3-flash",
+     "task": "image-text-to-text",
+     "likes": 597,
+     "downloads": 5308,
+     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    },
+    {
      "id": "Lightricks/LTX-2.5",
      "task": "image-to-video",
-     "likes": 17985,
+     "likes": 18014,
      "downloads": 3873117,
      "url": "https://huggingface.co/Lightricks/LTX-2.5"
     }
@@ -1247,6 +1247,10 @@
     [
      "2026-12-29",
      600
+    ],
+    [
+     "2026-12-30",
+     600
     ]
    ],
    "categories": "cs.AI, cs.LG, cs.CL",
@@ -1264,6 +1268,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2026-12-29T22:46:45+00:00",
- "generated_at": "2026-12-29T22:46:45+00:00"
+ "fetched_at": "2026-12-30T03:07:11+00:00",
+ "generated_at": "2026-12-30T03:07:11+00:00"
 }
