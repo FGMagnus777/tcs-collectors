@@ -481,7 +481,7 @@
     ],
     [
      "2027-01-01",
-     278.12
+     278.14
     ]
    ],
    "source": "DefiLlama",
@@ -968,18 +968,18 @@
     ],
     [
      "2027-01-01",
-     60.85
+     60.75
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1820.7,
-   "change_24h": -4.74,
-   "btc_dominance": 54.2,
-   "eth_dominance": 10.8,
-   "as_of": "2027-01-01T15:58:31+00:00",
+   "market_cap_usd_b": 1777.3,
+   "change_24h": -4.75,
+   "btc_dominance": 53.7,
+   "eth_dominance": 10.7,
+   "as_of": "2027-01-01T21:49:35+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
@@ -1068,86 +1068,86 @@
     {
      "id": "TelegramMessenger/TinyASR",
      "task": "automatic-speech-recognition",
-     "likes": 4024,
+     "likes": 4164,
      "downloads": 284439,
      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
     },
     {
      "id": "openbmb/MiniCPM-o-5_5",
      "task": "any-to-any",
-     "likes": 1020,
+     "likes": 1061,
      "downloads": 6204,
      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 12767,
+     "likes": 12819,
      "downloads": 657885,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "sand-ai/MAGI-2",
      "task": "text-to-video",
-     "likes": 712,
+     "likes": 735,
      "downloads": 3198,
      "url": "https://huggingface.co/sand-ai/MAGI-2"
     },
     {
-     "id": "FermionResearch/Neutrino-2",
-     "task": "text-generation",
-     "likes": 1263,
-     "downloads": 22745,
-     "url": "https://huggingface.co/FermionResearch/Neutrino-2"
-    },
-    {
      "id": "neuphonic/neutts-mini-1",
      "task": "text-to-speech",
-     "likes": 1049,
+     "likes": 1076,
      "downloads": 24637,
      "url": "https://huggingface.co/neuphonic/neutts-mini-1"
     },
     {
-     "id": "meta-models/Muse-Glimmer-1.5-30B",
-     "task": "image-text-to-text",
-     "likes": 2627,
-     "downloads": 120281,
-     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+     "id": "FermionResearch/Neutrino-2",
+     "task": "text-generation",
+     "likes": 1280,
+     "downloads": 22745,
+     "url": "https://huggingface.co/FermionResearch/Neutrino-2"
     },
     {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 5499,
+     "likes": 5527,
      "downloads": 53237403,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
+     "id": "meta-models/Muse-Glimmer-1.5-30B",
+     "task": "image-text-to-text",
+     "likes": 2658,
+     "downloads": 120281,
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    },
+    {
      "id": "Lightricks/LTX-2.5",
      "task": "image-to-video",
-     "likes": 18374,
+     "likes": 18430,
      "downloads": 3978334,
      "url": "https://huggingface.co/Lightricks/LTX-2.5"
     },
     {
      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
      "task": "image-text-to-text",
-     "likes": 3330,
+     "likes": 3353,
      "downloads": 66182,
      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
-     "id": "zai-org/GLM-5.4",
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 1468,
-     "downloads": 28564,
-     "url": "https://huggingface.co/zai-org/GLM-5.4"
+     "likes": 5792,
+     "downloads": 289252,
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
-     "id": "inclusionAI/Ling-3.3-flash",
+     "id": "zai-org/GLM-5.4",
      "task": "image-text-to-text",
-     "likes": 675,
-     "downloads": 8451,
-     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+     "likes": 1481,
+     "downloads": 28564,
+     "url": "https://huggingface.co/zai-org/GLM-5.4"
     }
    ],
    "source": "Hugging Face",
@@ -1276,6 +1276,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2027-01-01T15:56:16+00:00",
- "generated_at": "2027-01-01T15:56:16+00:00"
+ "fetched_at": "2027-01-01T21:53:47+00:00",
+ "generated_at": "2027-01-01T21:53:47+00:00"
 }
