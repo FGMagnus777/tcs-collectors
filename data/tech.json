@@ -4,10 +4,6 @@
    "unit": "USD billions",
    "points": [
     [
-     "2026-09-04",
-     299.48
-    ],
-    [
      "2026-09-05",
      299.7
     ],
@@ -481,7 +477,11 @@
     ],
     [
      "2027-01-01",
-     278.14
+     278.13
+    ],
+    [
+     "2027-01-02",
+     278.37
     ]
    ],
    "source": "DefiLlama",
@@ -490,10 +490,6 @@
   "tvl": {
    "unit": "USD billions",
    "points": [
-    [
-     "2026-09-04",
-     84.45
-    ],
     [
      "2026-09-05",
      83.04
@@ -968,24 +964,28 @@
     ],
     [
      "2027-01-01",
-     60.75
+     59.3
+    ],
+    [
+     "2027-01-02",
+     59.04
     ]
    ],
    "source": "DefiLlama",
    "url": "https://defillama.com/"
   },
   "global": {
-   "market_cap_usd_b": 1777.3,
-   "change_24h": -4.75,
-   "btc_dominance": 53.7,
+   "market_cap_usd_b": 1767.3,
+   "change_24h": -5.33,
+   "btc_dominance": 53.8,
    "eth_dominance": 10.7,
-   "as_of": "2027-01-01T21:49:35+00:00",
+   "as_of": "2027-01-02T02:20:55+00:00",
    "source": "CoinGecko",
    "url": "https://www.coingecko.com/en/global-charts"
   },
   "hacks": {
    "total_usd_m": 6815.6,
-   "count": 181,
+   "count": 182,
    "rows": [
     {
      "date": "2026-10-29",
@@ -1068,86 +1068,86 @@
     {
      "id": "TelegramMessenger/TinyASR",
      "task": "automatic-speech-recognition",
-     "likes": 4164,
+     "likes": 4247,
      "downloads": 284439,
      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
     },
     {
      "id": "openbmb/MiniCPM-o-5_5",
      "task": "any-to-any",
-     "likes": 1061,
+     "likes": 1096,
      "downloads": 6204,
      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
     },
     {
      "id": "Qwen/Qwen4-35B-A3B",
      "task": "image-text-to-text",
-     "likes": 12819,
+     "likes": 12861,
      "downloads": 657885,
      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
      "id": "sand-ai/MAGI-2",
      "task": "text-to-video",
-     "likes": 735,
+     "likes": 760,
      "downloads": 3198,
      "url": "https://huggingface.co/sand-ai/MAGI-2"
     },
     {
      "id": "neuphonic/neutts-mini-1",
      "task": "text-to-speech",
-     "likes": 1076,
+     "likes": 1106,
      "downloads": 24637,
      "url": "https://huggingface.co/neuphonic/neutts-mini-1"
     },
     {
      "id": "FermionResearch/Neutrino-2",
      "task": "text-generation",
-     "likes": 1280,
+     "likes": 1300,
      "downloads": 22745,
      "url": "https://huggingface.co/FermionResearch/Neutrino-2"
     },
     {
      "id": "unsloth/Qwen4-35B-A3B-GGUF",
      "task": "image-text-to-text",
-     "likes": 5527,
+     "likes": 5555,
      "downloads": 53237403,
      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
      "id": "meta-models/Muse-Glimmer-1.5-30B",
      "task": "image-text-to-text",
-     "likes": 2658,
+     "likes": 2691,
      "downloads": 120281,
      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
     },
     {
      "id": "Lightricks/LTX-2.5",
      "task": "image-to-video",
-     "likes": 18430,
+     "likes": 18476,
      "downloads": 3978334,
      "url": "https://huggingface.co/Lightricks/LTX-2.5"
     },
     {
+     "id": "riverai-org/River-1-Base",
+     "task": "text-generation",
+     "likes": 420,
+     "downloads": 15,
+     "url": "https://huggingface.co/riverai-org/River-1-Base"
+    },
+    {
      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
      "task": "image-text-to-text",
-     "likes": 3353,
+     "likes": 3376,
      "downloads": 66182,
      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
      "task": "image-text-to-text",
-     "likes": 5792,
+     "likes": 5813,
      "downloads": 289252,
      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-    },
-    {
-     "id": "zai-org/GLM-5.4",
-     "task": "image-text-to-text",
-     "likes": 1481,
-     "downloads": 28564,
-     "url": "https://huggingface.co/zai-org/GLM-5.4"
     }
    ],
    "source": "Hugging Face",
@@ -1259,6 +1259,10 @@
     [
      "2027-01-01",
      289
+    ],
+    [
+     "2027-01-02",
+     289
     ]
    ],
    "categories": "cs.AI, cs.LG, cs.CL",
@@ -1276,6 +1280,6 @@
   "arxiv": true
  },
  "collector": "tech",
- "fetched_at": "2027-01-01T21:53:47+00:00",
- "generated_at": "2027-01-01T21:53:47+00:00"
+ "fetched_at": "2027-01-02T02:18:55+00:00",
+ "generated_at": "2027-01-02T02:18:55+00:00"
 }
